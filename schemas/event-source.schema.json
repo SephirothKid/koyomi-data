@@ -113,6 +113,19 @@
       "items": { "$ref": "#/definitions/team" }
     },
     "snooker_tournaments": { "type": "object", "additionalProperties": { "$ref": "#/definitions/snookerTournament" } },
+    "tennis_schedules": {
+      "type": "object",
+      "description": "按整站事件 ID 保存的官方单打正赛档案，供详情页使用。",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["men", "women"],
+        "properties": {
+          "men": { "$ref": "#/definitions/tennisSinglesDraw" },
+          "women": { "$ref": "#/definitions/tennisSinglesDraw" }
+        },
+        "additionalProperties": false
+      }
+    },
     "sports_schedules": {
       "type": "object",
       "description": "按整站事件 ID 保存的官方逐场数据；详情页按比赛日分片加载，不复制到整站 iCal。",
@@ -369,6 +382,58 @@
             "additionalProperties": false
           }
         }
+      },
+      "additionalProperties": false
+    },
+    "tennisSinglesDraw": {
+      "type": "object",
+      "required": ["url", "matches"],
+      "properties": {
+        "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+        "matches": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 127,
+          "items": { "$ref": "#/definitions/tennisSinglesMatch" }
+        }
+      },
+      "additionalProperties": false
+    },
+    "tennisSinglesMatch": {
+      "type": "object",
+      "required": ["id", "date", "round", "players", "sets", "winner"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "date": { "type": "string", "format": "date" },
+        "round": { "type": "integer", "minimum": 1, "maximum": 7 },
+        "players": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "object",
+            "required": ["id", "name"],
+            "properties": {
+              "id": { "type": "string", "minLength": 1 },
+              "name": { "type": "string", "minLength": 1 },
+              "country": { "type": "string", "pattern": "^[A-Z]{3}$" },
+              "seed": { "type": "integer", "minimum": 1 }
+            },
+            "additionalProperties": false
+          }
+        },
+        "sets": { "type": "array", "maxItems": 5, "items": { "$ref": "#/definitions/tableTennisScore" } },
+        "score": { "$ref": "#/definitions/tableTennisScore" },
+        "tiebreaks": {
+          "type": "array",
+          "maxItems": 5,
+          "items": { "anyOf": [{ "type": "null" }, { "$ref": "#/definitions/tableTennisScore" }] }
+        },
+        "winner": { "enum": [0, 1] },
+        "court": { "type": "string", "minLength": 1 },
+        "outcome": { "enum": ["RET", "WO"] },
+        "next": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "format": "uri", "pattern": "^https://" }
       },
       "additionalProperties": false
     },
