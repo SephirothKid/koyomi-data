@@ -121,6 +121,7 @@
         "minProperties": 1,
         "properties": {
           "programme": { "$ref": "#/definitions/tennisProgramme" },
+          "session_schedule": { "$ref": "#/definitions/tennisSessionSchedule" },
           "singles": {
             "type": "object",
             "minProperties": 1,
@@ -435,13 +436,61 @@
       },
       "additionalProperties": false
     },
+    "tennisSessionSchedule": {
+      "type": "object",
+      "required": ["url", "timezone", "days"],
+      "properties": {
+        "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+        "timezone": { "type": "string", "minLength": 1 },
+        "days": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["date", "round", "sessions"],
+            "properties": {
+              "date": { "type": "string", "format": "date" },
+              "round": { "type": "integer", "minimum": 0, "maximum": 7 },
+              "sessions": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "required": ["time", "kind"],
+                  "properties": {
+                    "time": { "type": "string", "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$" },
+                    "kind": { "enum": ["day", "evening"] },
+                    "court": { "type": "string", "minLength": 1 },
+                    "match_count": { "type": "integer", "minimum": 1 }
+                  },
+                  "additionalProperties": false
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
     "tennisSinglesDraw": {
       "type": "object",
       "required": ["url"],
-      "oneOf": [{ "required": ["size"] }, { "required": ["matches"] }],
+      "oneOf": [
+        { "required": ["matches"], "not": { "anyOf": [{ "required": ["size"] }, { "required": ["bye_lines"] }] } },
+        { "required": ["size"], "properties": { "size": { "const": 128 } }, "not": { "anyOf": [{ "required": ["matches"] }, { "required": ["bye_lines"] }] } },
+        { "required": ["size", "bye_lines"], "properties": { "size": { "const": 96 } }, "not": { "required": ["matches"] } }
+      ],
       "properties": {
         "url": { "type": "string", "format": "uri", "pattern": "^https://" },
-        "size": { "const": 128 },
+        "size": { "enum": [96, 128] },
+        "bye_lines": {
+          "type": "array",
+          "minItems": 32,
+          "maxItems": 32,
+          "uniqueItems": true,
+          "items": { "type": "integer", "minimum": 1, "maximum": 128 }
+        },
         "matches": {
           "type": "array",
           "minItems": 1,
