@@ -506,7 +506,7 @@
       "properties": {
         "id": { "type": "string", "minLength": 1 },
         "date": { "type": "string", "format": "date" },
-        "round": { "type": "integer", "minimum": 1, "maximum": 7 },
+        "round": { "type": "integer", "minimum": 0, "maximum": 7, "description": "0 is a round-robin match. Rounds 1–7 are knockout rounds." },
         "players": {
           "type": "array",
           "minItems": 2,
