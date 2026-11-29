@@ -113,32 +113,31 @@
       "items": { "$ref": "#/definitions/team" }
     },
     "snooker_tournaments": { "type": "object", "additionalProperties": { "$ref": "#/definitions/snookerTournament" } },
-    "tennis_programmes": {
+    "tennis_editions": {
       "type": "object",
-      "description": "按整站事件 ID 保存主办方公布的分轮日程，资格赛为第 0 轮。",
+      "description": "按整站事件 ID 保存官方网球届次数据。",
       "additionalProperties": {
         "type": "object",
-        "required": ["url", "stages"],
+        "minProperties": 1,
         "properties": {
-          "url": { "type": "string", "format": "uri", "pattern": "^https://" },
-          "stages": {
-            "type": "array",
-            "minItems": 1,
-            "items": {
-              "type": "object",
-              "required": ["round", "date"],
-              "properties": {
-                "round": { "type": "integer", "minimum": 0, "maximum": 7 },
-                "date": { "type": "string", "format": "date" },
-                "end_date": { "type": "string", "format": "date" },
-                "discipline": { "enum": ["men", "women"] }
-              },
-              "additionalProperties": false
-            }
+          "programme": { "$ref": "#/definitions/tennisProgramme" },
+          "singles": {
+            "type": "object",
+            "minProperties": 1,
+            "properties": {
+              "men": { "$ref": "#/definitions/tennisSinglesDraw" },
+              "women": { "$ref": "#/definitions/tennisSinglesDraw" }
+            },
+            "additionalProperties": false
           }
         },
         "additionalProperties": false
       }
+    },
+    "tennis_programmes": {
+      "type": "object",
+      "description": "旧版逐轮日程快照。",
+      "additionalProperties": { "$ref": "#/definitions/tennisProgramme" }
     },
     "tennis_schedules": {
       "type": "object",
@@ -412,11 +411,37 @@
       },
       "additionalProperties": false
     },
-    "tennisSinglesDraw": {
+    "tennisProgramme": {
       "type": "object",
-      "required": ["url", "matches"],
+      "required": ["url", "stages"],
       "properties": {
         "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+        "provisional": { "type": "boolean" },
+        "stages": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["round", "date"],
+            "properties": {
+              "round": { "type": "integer", "minimum": 0, "maximum": 7 },
+              "date": { "type": "string", "format": "date" },
+              "end_date": { "type": "string", "format": "date" },
+              "discipline": { "enum": ["men", "women"] }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "tennisSinglesDraw": {
+      "type": "object",
+      "required": ["url"],
+      "oneOf": [{ "required": ["size"] }, { "required": ["matches"] }],
+      "properties": {
+        "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+        "size": { "const": 128 },
         "matches": {
           "type": "array",
           "minItems": 1,
@@ -428,7 +453,7 @@
     },
     "tennisSinglesMatch": {
       "type": "object",
-      "required": ["id", "date", "round", "players", "sets", "winner"],
+      "required": ["id", "round", "players", "sets", "winner"],
       "properties": {
         "id": { "type": "string", "minLength": 1 },
         "date": { "type": "string", "format": "date" },
