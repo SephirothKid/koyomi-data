@@ -113,6 +113,33 @@
       "items": { "$ref": "#/definitions/team" }
     },
     "snooker_tournaments": { "type": "object", "additionalProperties": { "$ref": "#/definitions/snookerTournament" } },
+    "tennis_programmes": {
+      "type": "object",
+      "description": "按整站事件 ID 保存主办方公布的分轮日程，资格赛为第 0 轮。",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["url", "stages"],
+        "properties": {
+          "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+          "stages": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["round", "date"],
+              "properties": {
+                "round": { "type": "integer", "minimum": 0, "maximum": 7 },
+                "date": { "type": "string", "format": "date" },
+                "end_date": { "type": "string", "format": "date" },
+                "discipline": { "enum": ["men", "women"] }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
     "tennis_schedules": {
       "type": "object",
       "description": "按整站事件 ID 保存的官方单打正赛档案，供详情页使用。",
