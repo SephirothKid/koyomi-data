@@ -1,0 +1,519 @@
+{
+  "id": "pc-game-pass",
+  "name": "PC Game Pass 下架提醒（美区）",
+  "category": "gaming",
+  "name_en": "Games Leaving PC Game Pass (US)",
+  "subcategory": "新游与优惠",
+  "subcategory_en": "Releases & Deals",
+  "description": "关注哪些游戏即将退出美区 PC Game Pass，以及会员游玩的截止日期。日程来自 Xbox Wire 美区公告。",
+  "description_en": "Confirmed dates for games leaving PC Game Pass, from the US Xbox Wire announcements.",
+  "source_url": "https://news.xbox.com/en-us/tag/xbox-game-pass/",
+  "icon": "gamepad-2",
+  "maintainer": "community",
+  "tags": [
+    "Xbox",
+    "Game Pass",
+    "PC",
+    "美区"
+  ],
+  "tags_en": [
+    "Xbox",
+    "Game Pass",
+    "PC",
+    "United States"
+  ],
+  "last_updated": "2026-11-29",
+  "events": [
+    {
+      "id": "pc-game-pass-2026-10-15-leaving",
+      "name": "PC Game Pass 会员游玩截止",
+      "name_en": "Games leaving PC Game Pass",
+      "date": "2026-10-15",
+      "timezone": "America/Los_Angeles",
+      "time_kind": "date",
+      "type": "deadline",
+      "year": 2026,
+      "description": "瘟疫传说：安魂曲、光与影：33号远征队、Crime Scene Cleaner、Donut County、暗邪西部、罗马之城 Nova Roma (游戏预览版)、超自然车旅、超级巴基球、The Casting of Frank Stone",
+      "description_en": "A Plague Tale: Requiem, Clair Obscur: Expedition 33, Crime Scene Cleaner, Donut County, Evil West, Nova Roma (Game Preview), Pacific Drive, Superball, The Casting of Frank Stone",
+      "url": "https://news.xbox.com/en-us/2026/10/07/xbox-game-pass-october-2026-wave-1/",
+      "status": "completed",
+      "last_verified": "2026-11-29",
+      "verified_by": "official",
+      "games": [
+        {
+          "title": "A Plague Tale: Requiem",
+          "title_en": "A Plague Tale: Requiem",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "瘟疫传说：安魂曲",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.4956.13537574391772742.e387dd56-e35c-40fb-bc0c-c0c1decef3a1.f27cfe2b-b8b2-47f3-a92e-0eebe096efa2?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9N97RC576957"
+        },
+        {
+          "title": "Clair Obscur: Expedition 33",
+          "title_en": "Clair Obscur: Expedition 33",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "光与影：33号远征队",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.55260.14322280443288156.27788484-2760-47f7-be0d-dd693682e016.c7b2322a-d6b0-4051-a58b-d0b11aa37b20?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9PPT8K6GQHRZ"
+        },
+        {
+          "title": "Crime Scene Cleaner",
+          "title_en": "Crime Scene Cleaner",
+          "platforms": [
+            "PC"
+          ],
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.62899.13641013102004887.bf107aae-94c4-457f-a84e-5bd21f71f809.e0e97ecd-de05-428b-8a35-d2cc77d7e574?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9NGZ1M3N98P2"
+        },
+        {
+          "title": "Donut County",
+          "title_en": "Donut County",
+          "platforms": [
+            "PC"
+          ],
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.9487.14011542784181932.80ac6320-df7b-4be6-9355-e9083a5d2063.bb7adc22-496e-4006-a148-669d0ac3898f?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9N6V2181GHLM"
+        },
+        {
+          "title": "Evil West",
+          "title_en": "Evil West",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "暗邪西部",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.3216.14176554647910182.b03fa26e-38ab-4eae-a31e-457e38d3b885.98515c15-2cca-42ec-ad44-9b778e4722f4?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9PC49MD70881"
+        },
+        {
+          "title": "Nova Roma (Game Preview)",
+          "title_en": "Nova Roma (Game Preview)",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "罗马之城 Nova Roma (游戏预览版)",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.38629.13514288515095406.cc3ca34d-704c-41f1-84c0-f3bbe3ce82ac.70ae0d17-df02-41a3-9cbd-a9c87176c566?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9NBNFBQ546DT"
+        },
+        {
+          "title": "Pacific Drive",
+          "title_en": "Pacific Drive",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "超自然车旅",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.9028.14342694787118182.96ac9113-88e6-4c27-822e-b852c773b5cc.479a98da-1b02-4315-86a1-a5df93ed489a?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9PNKG0WBL61W",
+          "source_url": "https://store.steampowered.com/app/1458140/?l=schinese"
+        },
+        {
+          "title": "Superball",
+          "title_en": "Superball",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "超级巴基球",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.3113.13984747577958597.df04f2f8-8a81-4234-bef6-009ef5b57397.e860947c-93b9-4b17-a647-4fb229311cac?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9N4M72L6KGC8"
+        },
+        {
+          "title": "The Casting of Frank Stone",
+          "title_en": "The Casting of Frank Stone",
+          "platforms": [
+            "PC"
+          ],
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.57876.14194909325684282.4555d428-db78-49a6-b09e-ad174d55ec29.fef64c0a-42a2-41ec-94db-06a33a017716?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9PG0PMB5Q0GT"
+        }
+      ]
+    },
+    {
+      "id": "pc-game-pass-2026-10-31-leaving",
+      "name": "PC Game Pass 会员游玩截止",
+      "name_en": "Games leaving PC Game Pass",
+      "date": "2026-10-31",
+      "timezone": "America/Los_Angeles",
+      "time_kind": "date",
+      "type": "deadline",
+      "year": 2026,
+      "description": "Day of the Tentacle Remastered、Dead Static Drive、深岩银河、Full Throttle Remastered、Grim Fandango Remastered、Lara Croft and the Temple of Osiris、乐高® 星球大战™：天行者传奇、战争传说、无主星渊",
+      "description_en": "Day of the Tentacle Remastered, Dead Static Drive, Deep Rock Galactic, Full Throttle Remastered, Grim Fandango Remastered, Lara Croft and the Temple of Osiris, Lego Star Wars: The Skywalker Saga, Wartales, Wildgate",
+      "url": "https://news.xbox.com/en-us/2026/10/20/xbox-game-pass-october-2026-wave-2/",
+      "status": "completed",
+      "last_verified": "2026-11-29",
+      "verified_by": "official",
+      "games": [
+        {
+          "title": "Day of the Tentacle Remastered",
+          "title_en": "Day of the Tentacle Remastered",
+          "platforms": [
+            "PC"
+          ],
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.45089.13659998887820416.ac97c487-e49c-4236-a48f-681c4095040e.9f593142-562b-48e6-9ab5-20ea48887200?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9NKK6CX54183"
+        },
+        {
+          "title": "Dead Static Drive",
+          "title_en": "Dead Static Drive",
+          "platforms": [
+            "PC"
+          ],
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.5403.13882054236358572.6bfd2436-1337-41ff-8bba-a695d6c3d9e9.dda501bf-b544-4d26-a7dd-abbe3ad6d733?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9MXWL7VJ2SJW"
+        },
+        {
+          "title": "Deep Rock Galactic",
+          "title_en": "Deep Rock Galactic",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "深岩银河",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.64496.13626568325427111.acf8bd0b-a403-422a-bfd4-5262a9b59ec2.a4caf3fb-c53b-4424-91a6-f6db3488a3c1?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9NHFVWX1V7QJ",
+          "source_url": "https://store.steampowered.com/app/548430/?l=schinese"
+        },
+        {
+          "title": "Full Throttle Remastered",
+          "title_en": "Full Throttle Remastered",
+          "platforms": [
+            "PC"
+          ],
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.39265.14598891268352765.09cb1dd7-f055-4038-983d-2721763eedbe.0e1db341-dc19-4da2-8a23-cc7a3476ee6b?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9P3ZRGNQVC7D"
+        },
+        {
+          "title": "Grim Fandango Remastered",
+          "title_en": "Grim Fandango Remastered",
+          "platforms": [
+            "PC"
+          ],
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.34679.14111995464148770.3579d82c-235a-4089-9783-e7a375fa5964.f96382d8-b498-4f7b-aedb-21a6378746cd?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9PC288TN7R8K"
+        },
+        {
+          "title": "Lara Croft and the Temple of Osiris",
+          "title_en": "Lara Croft and the Temple of Osiris",
+          "platforms": [
+            "PC"
+          ],
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.28930.66406861093311956.5a3a6cc5-ae0d-478d-aa71-eeec71b3768a.9075a65b-ad79-49b1-8aaf-6fb3bb771bb3?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/C3553MB4P5TT"
+        },
+        {
+          "title": "Lego Star Wars: The Skywalker Saga",
+          "title_en": "Lego Star Wars: The Skywalker Saga",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "乐高® 星球大战™：天行者传奇",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.55407.69776162813131649.5a0614cf-d90a-4580-90d2-d09e65459d75.05a242bb-5157-4c74-ab9f-718ee024e76f?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/BRMKDCZT0C4L"
+        },
+        {
+          "title": "Wartales",
+          "title_en": "Wartales",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "战争传说",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.55567.14440655325358467.0a9794a6-3645-4db4-a85e-c611d041111a.85dd1ece-9871-428e-bdef-f545c2c8425e?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9NWQ686JB33G",
+          "source_url": "https://store.steampowered.com/app/4165520/?l=schinese"
+        },
+        {
+          "title": "Wildgate",
+          "title_en": "Wildgate",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "无主星渊",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.38613.14011062654467580.dba38bbf-80c3-4aba-afd1-78d46abb6970.4d84c881-27c2-4b19-a64d-e13604baf39e?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9N6VS1BMZ3BW"
+        }
+      ]
+    },
+    {
+      "id": "pc-game-pass-2026-11-10-leaving",
+      "name": "PC Game Pass 会员游玩截止",
+      "name_en": "Games leaving PC Game Pass",
+      "date": "2026-11-10",
+      "timezone": "America/Los_Angeles",
+      "time_kind": "date",
+      "type": "deadline",
+      "year": 2026,
+      "description": "足球经理26、足球经理26主机版",
+      "description_en": "Football Manager 26, Football Manager 26 – Console Edition",
+      "url": "https://news.xbox.com/en-us/2026/10/20/xbox-game-pass-october-2026-wave-2/",
+      "status": "completed",
+      "last_verified": "2026-11-29",
+      "verified_by": "official",
+      "games": [
+        {
+          "title": "Football Manager 26",
+          "title_en": "Football Manager 26",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "足球经理26",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.16795.14159410862978133.08a7ac44-5c17-4c0d-a8d6-c3e247e74fcb.a9467371-4bb3-44ec-b989-4ed9a79314e9?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9PD0Z90216RJ"
+        },
+        {
+          "title": "Football Manager 26 – Console Edition",
+          "title_en": "Football Manager 26 – Console Edition",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "足球经理26主机版",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.63033.13754609462095808.6e939a74-099e-490d-b009-02e7105155bd.6e09f097-e938-4a50-85b4-6e14b4800029?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9NMNZ4CK59DM"
+        }
+      ]
+    },
+    {
+      "id": "pc-game-pass-2026-11-15-leaving",
+      "name": "PC Game Pass 会员游玩截止",
+      "name_en": "Games leaving PC Game Pass",
+      "date": "2026-11-15",
+      "timezone": "America/Los_Angeles",
+      "time_kind": "date",
+      "type": "deadline",
+      "year": 2026,
+      "description": "1000xResist、Barbie™ 马儿之旅、七龙珠 异战2、模拟消防英豪、Great God Grove、夜勤人、Pigeon Simulator、警察模拟器：巡警、遗物猎人传说、Total Chaos、林间暖巢、Wreckfest",
+      "description_en": "1000xResist, Barbie Horse Trails, Dragon Ball Xenoverse 2, Firefighting Simulator – The Squad, Great God Grove, Moonlighter, Pigeon Simulator, Police Simulator: Patrol Officers, Relic Hunters Legend, Total Chaos, Winter Burrow, Wreckfest",
+      "url": "https://news.xbox.com/en-us/2026/11/03/xbox-game-pass-november-2026-wave-1/",
+      "status": "completed",
+      "last_verified": "2026-11-29",
+      "verified_by": "official",
+      "games": [
+        {
+          "title": "1000xResist",
+          "title_en": "1000xResist",
+          "platforms": [
+            "PC"
+          ],
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.42712.13724740810259939.b66dd818-9d75-4097-b510-7e4f8f43131a.ac32cda4-2fd9-4049-a090-966d3ace3e22?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9NPDN9R45JX4"
+        },
+        {
+          "title": "Barbie Horse Trails",
+          "title_en": "Barbie Horse Trails",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "Barbie™ 马儿之旅",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.59736.13960600887743581.ba328299-e217-4554-95d0-597345e02b27.619fb50f-5c70-4233-b504-e5e7fdee4a5d?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9N21ZCV0JW6V"
+        },
+        {
+          "title": "Dragon Ball Xenoverse 2",
+          "title_en": "Dragon Ball Xenoverse 2",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "七龙珠 异战2",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.32513.63336639312113079.ceb7d6d9-5c03-4721-ab3f-09019902f961.e4eb532e-0d8b-41c0-ac6a-dbeb6ff4e9dd?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/BX03760D0QGN"
+        },
+        {
+          "title": "Firefighting Simulator – The Squad",
+          "title_en": "Firefighting Simulator – The Squad",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "模拟消防英豪",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.37983.13574093128038227.7f017f9d-a7e7-46d3-ac09-ad5cece1a687.d4771ae5-9b57-4a43-8021-142acfe2e595?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9NBZ7Z3JRXQ8",
+          "source_url": "https://store.steampowered.com/app/420560/?l=schinese"
+        },
+        {
+          "title": "Great God Grove",
+          "title_en": "Great God Grove",
+          "platforms": [
+            "PC"
+          ],
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.49217.13938047926882205.478db89a-539b-4b20-956d-db969f740012.51327afc-1102-47d8-8243-0a7e592ceb44?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9N36BLQF3FX6"
+        },
+        {
+          "title": "Moonlighter",
+          "title_en": "Moonlighter",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "夜勤人",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.27309.14078999020725962.f9f4d516-290a-4fec-820e-f71d575013d8.781a4a00-3d6d-477f-987a-a7b734ab1fd1?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9P8XJRLCLH2P",
+          "source_url": "https://store.steampowered.com/app/606150/?l=schinese"
+        },
+        {
+          "title": "Pigeon Simulator",
+          "title_en": "Pigeon Simulator",
+          "platforms": [
+            "PC"
+          ],
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.63629.14382953481681867.8b1ccf01-d587-4b7f-afbc-ee46cb87b3d4.69ed27fb-c1a2-4c19-a803-a9f289039e26?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9NRHQLZX3900"
+        },
+        {
+          "title": "Police Simulator: Patrol Officers",
+          "title_en": "Police Simulator: Patrol Officers",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "警察模拟器：巡警",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.26366.14523320294659833.0e9cb134-00a8-4d23-9793-93834d8d61ef.9b9e6bbe-69b3-4cd9-8509-3de264dfc1a2?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9P0NPLQ9P1DB",
+          "source_url": "https://store.steampowered.com/search/?l=schinese&term=Police+Simulator+Patrol+Officers"
+        },
+        {
+          "title": "Relic Hunters Legend",
+          "title_en": "Relic Hunters Legend",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "遗物猎人传说",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.37208.14097016447581693.ee94877f-b509-44d9-abed-33614d4bfc2b.bc2320d7-e0dd-4e46-91d9-33b920008b14?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9P81K2C8RBF4",
+          "source_url": "https://store.steampowered.com/app/633080/?l=schinese"
+        },
+        {
+          "title": "Total Chaos",
+          "title_en": "Total Chaos",
+          "platforms": [
+            "PC"
+          ],
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.28442.14224411830682092.a75ca261-09af-4d3c-9aa3-170861aaf880.9b048914-2a7a-4761-92ad-b34030a60d61?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9PHTX5QZ035T"
+        },
+        {
+          "title": "Winter Burrow",
+          "title_en": "Winter Burrow",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "林间暖巢",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.17059.13551922362408999.6a1ab142-ad0f-4a13-b0ba-9fcbb7182271.7ccb83f6-23a8-4dc2-af72-26b158ad9746?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9ND3HTTQ0GKB",
+          "source_url": "https://store.steampowered.com/app/3008740/?l=schinese"
+        },
+        {
+          "title": "Wreckfest",
+          "title_en": "Wreckfest",
+          "platforms": [
+            "PC"
+          ],
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.62864.13589258961846020.5e95ec4c-44cb-4b39-8217-927890b74c94.2db605c4-0ddc-4af6-a7fe-27fa24741872?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9NG06CSMM97P"
+        }
+      ]
+    },
+    {
+      "id": "pc-game-pass-2026-11-30-leaving",
+      "name": "PC Game Pass 会员游玩截止",
+      "name_en": "Games leaving PC Game Pass",
+      "date": "2026-11-30",
+      "timezone": "America/Los_Angeles",
+      "time_kind": "date",
+      "type": "deadline",
+      "year": 2026,
+      "description": "异形：坠入黑暗、驱灵者：新伊甸的幽灵、DreamWorks 盖比的娃娃屋：准备开派对、零世代、燃烧吧，蜘蛛2、胡闹搬家2、星际卡车司机、靠谱快递",
+      "description_en": "Aliens: Dark Descent, Banishers: Ghosts of New Eden, DreamWorks Gabby’s Dollhouse: Ready to Party, Generation Zero, Kill It With Fire! 2, Moving Out 2, Star Trucker, Totally Reliable Delivery Service",
+      "url": "https://news.xbox.com/en-us/2026/11/17/xbox-game-pass-november-2026-wave-2/",
+      "status": "confirmed",
+      "last_verified": "2026-11-29",
+      "verified_by": "official",
+      "games": [
+        {
+          "title": "Aliens: Dark Descent",
+          "title_en": "Aliens: Dark Descent",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "异形：坠入黑暗",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.59357.13898888461912760.834aa9dd-7399-4287-8be9-57be8cd1e516.f23d3596-4cc8-4c03-be15-1a37405ca63a?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9N1M64W9XZQ7"
+        },
+        {
+          "title": "Banishers: Ghosts of New Eden",
+          "title_en": "Banishers: Ghosts of New Eden",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "驱灵者：新伊甸的幽灵",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.37841.13657630976058747.9ef5e6b7-85d8-4766-8d40-394c59f5ad8f.fdc9e117-c9db-4f9e-8394-06693e430745?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9NKFS43DLFFL",
+          "source_url": "https://store.steampowered.com/app/1493640/?l=schinese"
+        },
+        {
+          "title": "DreamWorks Gabby’s Dollhouse: Ready to Party",
+          "title_en": "DreamWorks Gabby’s Dollhouse: Ready to Party",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "DreamWorks 盖比的娃娃屋：准备开派对",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.45016.13590480699430465.de074dfc-1014-4172-8fa7-28ca36b25c57.3428b717-e279-4ae0-9def-5996aadb743e?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9NFQ1XMXDLN6"
+        },
+        {
+          "title": "Generation Zero",
+          "title_en": "Generation Zero",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "零世代",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.25529.65743914527603622.b98c7b82-aeb0-44e7-8071-19a17867fd8c.10fd03c8-edbd-4389-964b-9b0a287945cc?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/C20WW4W29FQ1",
+          "source_url": "https://store.steampowered.com/app/704270/?l=schinese"
+        },
+        {
+          "title": "Kill It With Fire! 2",
+          "title_en": "Kill It With Fire! 2",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "燃烧吧，蜘蛛2",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.30617.13889690924508162.9345444b-8806-473d-9690-5adb9e55317b.5183b21d-d24d-4cbe-9aa6-4c16e0033151?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9MXHL3TT792F",
+          "source_url": "https://store.steampowered.com/app/2357000/?l=schinese"
+        },
+        {
+          "title": "Moving Out 2",
+          "title_en": "Moving Out 2",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "胡闹搬家2",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.52583.14092419520193072.64e53d99-3172-4ca7-856b-dd313b69b944.e83589b5-de0e-470f-80a6-21ea4709fe39?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9P88K6NQW12H",
+          "source_url": "https://store.steampowered.com/app/1641700/?l=schinese"
+        },
+        {
+          "title": "Star Trucker",
+          "title_en": "Star Trucker",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "星际卡车司机",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.44532.13821700683757810.93b2f721-fab5-4d3d-b441-a854a8efa421.7556908b-9456-422f-8836-10c24c5e5e2d?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9MT19Q3CRMQZ",
+          "source_url": "https://store.steampowered.com/app/2380050/?l=schinese"
+        },
+        {
+          "title": "Totally Reliable Delivery Service",
+          "title_en": "Totally Reliable Delivery Service",
+          "platforms": [
+            "PC"
+          ],
+          "title_zh": "靠谱快递",
+          "cover_url": "https://store-images.s-microsoft.com/image/apps.430.14481391283536320.2e278a9d-b63d-454a-a60e-ac81b25b445c.8b233a61-1f88-4fa2-9b47-4f02bebcd44c?w=96&h=144",
+          "store_url": "https://www.xbox.com/en-US/games/store/_/9NZG72SH3H4W",
+          "source_url": "https://store.epicgames.com/p/totally-reliable-delivery-service--deluxe-edition?lang=zh-CN"
+        }
+      ]
+    }
+  ]
+}

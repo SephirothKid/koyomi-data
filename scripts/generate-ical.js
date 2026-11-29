@@ -77,11 +77,13 @@ const SUBCATEGORY_MAP = {
   'lol-international': 'esports',
   'dota2-esports': 'esports',
   'valorant-esports': 'esports',
+  'vct-cn': 'esports',
   // astronomy (other)
   'astronomical-events': 'astronomy',
   // gacha (gaming)
   'genshin-impact': 'gacha',
   'honkai-star-rail': 'gacha',
+  'honkai-impact-3rd': 'gacha',
   'arknights': 'gacha',
   'fgo': 'gacha',
   'reverse1999': 'gacha',
@@ -93,6 +95,7 @@ const SUBCATEGORY_MAP = {
   'final-fantasy-xiv': 'updates',
   // platform (gaming)
   'epic-free': 'platform',
+  'pc-game-pass': 'platform',
   'steam-sales': 'platform',
   'console-showcases': 'platform',
 }
@@ -591,7 +594,7 @@ function createCalendar(source, events, options = {}) {
     let end
 
     if (hasTime) {
-      const startOnly = (event.game || event.scopeOnly || event.details?.snooker_match_id || source.id === 'worldcup-qualifiers-afc'
+      const startOnly = (event.game || event.scopeOnly || event.details?.snooker_match_id || source.id === 'worldcup-qualifiers-afc' || source.id === 'vct-cn'
         || (isPsPlus && event.type === 'deadline'))
         && !event.end_date && !event.endDate && !event.end_time && !event.endTime
       end = startOnly ? null : inferTimeKind(event) === 'datetime_range'
@@ -617,7 +620,8 @@ function createCalendar(source, events, options = {}) {
 
     // 构建描述内容
     const description = eventDescription(event, isEn)
-    const descParts = (source.id === 'final-fantasy-xiv' && description === rawEventName) || (isPsPlus && event.games?.length)
+    const descParts = (source.id === 'final-fantasy-xiv' && description === rawEventName)
+      || ((isPsPlus || source.id === 'pc-game-pass') && event.games?.length)
       ? [] : [description]
 
     // 比分信息
@@ -635,6 +639,7 @@ function createCalendar(source, events, options = {}) {
     if (event.games?.length) {
       const gamesLabel = source.id === 'rawg-releases'
         ? (isEn ? 'Releases this day:' : '当天发售：')
+        : source.id === 'pc-game-pass' ? (isEn ? 'Leaving PC Game Pass:' : '退出 PC Game Pass 的游戏：')
         : isPsPlus ? (isEn ? 'Monthly games:' : '本月游戏：') : (isEn ? 'Games this week:' : '本周游戏：')
       descParts.push(
         gamesLabel + '\n' + event.games.map((g, i) => {
@@ -664,7 +669,9 @@ function createCalendar(source, events, options = {}) {
     if (event.details && source.id !== 'final-fantasy-xiv') {
       const detailsForLocale = isEn ? (event.details_en ?? event.details) : event.details
       descParts.push(
-        Object.entries(detailsForLocale).filter(([key, value]) => !key.startsWith('bwf_') && !key.startsWith('snooker_') && (!isEn || (englishCopy(key) && englishCopy(String(value))))).map(([k, v]) => `${k}: ${v}`).join('\n')
+        Object.entries(detailsForLocale).filter(([key, value]) => !key.startsWith('bwf_') && !key.startsWith('snooker_')
+          && !['version_anchor_url', 'version_end_date'].includes(key)
+          && (!isEn || (englishCopy(key) && englishCopy(String(value))))).map(([k, v]) => `${k}: ${v}`).join('\n')
       )
     }
 

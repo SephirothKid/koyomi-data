@@ -310,7 +310,22 @@
           },
           "bracket": {
             "$ref": "#/definitions/esportsBracketMeta",
-            "description": "PandaScore 淘汰赛 bracket 元数据（LPL/KPL 等双败赛制）"
+            "description": "已核验的淘汰赛签位与晋级关系。"
+          },
+          "bracket_slots": {
+            "type": "array",
+            "minItems": 1,
+            "description": "赛事总览下面已公布签位但尚无开赛时刻的对阵，仅供晋级图使用。",
+            "items": {
+              "type": "object",
+              "required": ["stage", "bracket"],
+              "properties": {
+                "stage": { "type": "string", "minLength": 1 },
+                "bracket": { "$ref": "#/definitions/esportsBracketMeta" },
+                "teams": { "$ref": "#/properties/events/items/properties/teams" }
+              },
+              "additionalProperties": false
+            }
           },
           "games": {
             "type": "array",
@@ -1000,9 +1015,10 @@
       "properties": {
         "tournament_id": { "type": "string" },
         "panda_match_id": { "type": "string" },
-        "lane": { "type": "string", "enum": ["upper", "lower", "grand"] },
+        "lane": { "type": "string", "enum": ["upper", "middle", "lower", "grand"] },
         "round_key": { "type": "string" },
         "round_order": { "type": "integer", "minimum": 0 },
+        "column_index": { "type": "integer", "minimum": 0 },
         "slot_index": { "type": "integer", "minimum": 0 },
         "label": { "type": "string" },
         "label_en": { "type": "string" },
