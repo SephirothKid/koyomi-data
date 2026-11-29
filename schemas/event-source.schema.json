@@ -428,7 +428,18 @@
               "round": { "type": "integer", "minimum": 0, "maximum": 7 },
               "date": { "type": "string", "format": "date" },
               "end_date": { "type": "string", "format": "date" },
-              "discipline": { "enum": ["men", "women"] }
+              "discipline": { "enum": ["men", "women"] },
+              "start": {
+                "type": "object",
+                "required": ["time", "timezone", "timing", "url"],
+                "properties": {
+                  "time": { "type": "string", "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$" },
+                  "timezone": { "type": "string", "minLength": 1 },
+                  "timing": { "enum": ["scheduled", "not_before"] },
+                  "url": { "type": "string", "format": "uri", "pattern": "^https://" }
+                },
+                "additionalProperties": false
+              }
             },
             "additionalProperties": false
           }
