@@ -13,7 +13,7 @@
     },
     "fgo": {
       "category": "gaming",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "updated"
     },
     "tw-public-holidays": {
@@ -93,82 +93,82 @@
     },
     "bundesliga": {
       "category": "sports",
-      "checked_at": "2026-11-30",
-      "outcome": "updated"
+      "checked_at": "2026-12-01",
+      "outcome": "unchanged"
     },
     "cba": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "csl": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "epl": {
       "category": "sports",
-      "checked_at": "2026-11-30",
-      "outcome": "updated"
+      "checked_at": "2026-12-01",
+      "outcome": "unchanged"
     },
     "f1": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "updated"
     },
     "laliga": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "updated"
     },
     "ligue1": {
       "category": "sports",
-      "checked_at": "2026-11-30",
-      "outcome": "updated"
+      "checked_at": "2026-12-01",
+      "outcome": "unchanged"
     },
     "nba": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "updated"
     },
     "seriea": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "updated"
     },
     "australian-open": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "roland-garros": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "us-open": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "wimbledon": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "ucl": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "uecl": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "uel": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "worldcup": {
@@ -178,17 +178,18 @@
     },
     "arknights": {
       "category": "gaming",
-      "checked_at": "2026-11-30",
-      "outcome": "updated"
+      "checked_at": "2026-12-01",
+      "outcome": "unchanged"
     },
     "cs2-tournaments": {
       "category": "gaming",
       "checked_at": "2026-11-28",
-      "outcome": "updated"
+      "outcome": "skipped",
+      "last_error": "HTTP 429: https://api.pandascore.co/tournaments/22269/brackets?page%5Bnumber%5D=1&page%5Bsize%5D=100"
     },
     "epic-free": {
       "category": "gaming",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "kpl": {
@@ -210,32 +211,32 @@
     },
     "genshin-impact": {
       "category": "gaming",
-      "checked_at": "2026-11-30",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-01",
+      "outcome": "updated"
     },
     "honkai-star-rail": {
       "category": "gaming",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "updated"
     },
     "zenless-zone-zero": {
       "category": "gaming",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "updated"
     },
     "rawg-releases": {
       "category": "gaming",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "updated"
     },
     "steam-sales": {
       "category": "gaming",
-      "checked_at": "2026-11-30",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-01",
+      "outcome": "updated"
     },
     "wuthering-waves": {
       "category": "gaming",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "accounting-qualification": {
@@ -395,31 +396,29 @@
     },
     "beijing-marathon": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "shanghai-marathon": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "dota2-esports": {
       "category": "gaming",
-      "checked_at": "2026-11-22",
-      "outcome": "skipped",
-      "last_error": "HTTP 429: PandaScore /dota2/matches"
+      "checked_at": "2026-12-01",
+      "outcome": "updated"
     },
     "lol-international": {
       "category": "gaming",
-      "checked_at": "2026-11-25",
-      "outcome": "skipped",
-      "last_error": "HTTP 429: PandaScore /lol/leagues"
+      "checked_at": "2026-12-01",
+      "outcome": "updated"
     },
     "valorant-esports": {
       "category": "gaming",
       "checked_at": "2026-11-25",
       "outcome": "skipped",
-      "last_error": "HTTP 429: PandaScore /valorant/leagues"
+      "last_error": "HTTP 429: PandaScore /valorant/matches"
     },
     "mo-public-holidays": {
       "category": "holidays",
@@ -438,83 +437,84 @@
     },
     "ittf-majors": {
       "category": "sports",
-      "checked_at": "2026-11-30",
-      "outcome": "updated"
+      "checked_at": "2026-12-01",
+      "outcome": "unchanged"
     },
     "wtt": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "bwf-majors": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "bwf-world-tour": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "updated"
     },
     "motogp": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "wec": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "snooker-majors": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "wta": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "vnl-men": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "vnl-women": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "atp": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "shenzhen-marathon": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "xiamen-marathon": {
       "category": "sports",
       "checked_at": "2026-11-30",
-      "outcome": "unchanged"
+      "outcome": "skipped",
+      "last_error": "fetch failed: https://www.xmim.org/api/brand-website/website/getWebsiteTopDeatil (fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: www.xmim.org:443, timeout: 10000ms)); fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: www.xmim.org:443, timeout: 10000ms)"
     },
     "final-fantasy-xiv": {
       "category": "gaming",
-      "checked_at": "2026-11-30",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-01",
+      "outcome": "updated"
     },
     "love-and-deepspace": {
       "category": "gaming",
-      "checked_at": "2026-11-30",
-      "outcome": "updated"
+      "checked_at": "2026-12-01",
+      "outcome": "unchanged"
     },
     "reverse1999": {
       "category": "gaming",
-      "checked_at": "2026-11-30",
-      "outcome": "updated"
+      "checked_at": "2026-12-01",
+      "outcome": "unchanged"
     },
     "worldcup-qualifiers-afc": {
       "category": "sports",
@@ -523,17 +523,17 @@
     },
     "snooker-masters": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "updated"
     },
     "snooker-uk-championship": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "updated"
     },
     "snooker-world-championship": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "updated"
     },
     "hkdse": {
@@ -569,71 +569,74 @@
     "ps-plus-hk": {
       "category": "gaming",
       "checked_at": "2026-11-30",
-      "outcome": "updated"
+      "outcome": "failed",
+      "last_error": "No current PS Plus announcement matches the Hong Kong monthly lineup"
     },
     "guangzhou-marathon": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "hangzhou-marathon": {
       "category": "sports",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "ps-plus-jp": {
       "category": "gaming",
-      "checked_at": "2026-11-30",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-01",
+      "outcome": "updated"
     },
     "ps-plus-sg": {
       "category": "gaming",
       "checked_at": "2026-11-30",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "Previously verified PS Plus Singapore shop cutoff could not be revalidated"
     },
     "ps-plus-tw": {
       "category": "gaming",
       "checked_at": "2026-11-30",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "No current PS Plus announcement matches the Taiwan monthly lineup"
     },
     "ps-plus-us": {
       "category": "gaming",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "arknights-endfield": {
       "category": "gaming",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "infinity-nikki": {
       "category": "gaming",
-      "checked_at": "2026-11-30",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-01",
+      "outcome": "updated"
     },
     "neverness-to-everness": {
       "category": "gaming",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "updated"
     },
     "nikke-cn": {
       "category": "gaming",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "updated"
     },
     "honkai-impact-3rd": {
       "category": "gaming",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     },
     "pc-game-pass": {
       "category": "gaming",
-      "checked_at": "2026-11-30",
-      "outcome": "updated"
+      "checked_at": "2026-12-01",
+      "outcome": "unchanged"
     },
     "vct-cn": {
       "category": "gaming",
-      "checked_at": "2026-11-30",
+      "checked_at": "2026-12-01",
       "outcome": "unchanged"
     }
   }
