@@ -6055,7 +6055,7 @@
       "status": "confirmed",
       "year": 2027,
       "timezone": "Asia/Shanghai",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-12-02",
       "verified_by": "auto",
       "details": {
         "赛事": "VCT CN",
@@ -6806,7 +6806,1057 @@
           }
         }
       ]
+    },
+    {
+      "id": "vct-cn-t117286268620336463",
+      "name": "VCT CN 杯赛 1",
+      "name_en": "VCT CN Cup 1",
+      "date": "2027-05-04",
+      "end_date": "2027-05-16",
+      "time_kind": "date_range",
+      "type": "range",
+      "url": "https://valorantesports.com/en-US/event/117286268620336463",
+      "status": "confirmed",
+      "year": 2027,
+      "timezone": "Asia/Shanghai",
+      "last_verified": "2026-12-02",
+      "verified_by": "auto",
+      "details": {
+        "赛事": "VCT CN",
+        "赛季": "杯赛 1 2027",
+        "数据来源": "Riot Games"
+      },
+      "details_en": {
+        "Competition": "VCT CN",
+        "Series": "Cup 1 2027",
+        "Source": "Riot Games"
+      },
+      "bracket_slots": [
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286268620860752-117286268620991825",
+            "panda_match_id": "117286268621319506",
+            "lane": "upper",
+            "round_key": "upper_bracket_round_1",
+            "round_order": 0,
+            "slot_index": 0,
+            "column_index": 0,
+            "label": "Upper Bracket - Round 1 · M1",
+            "label_en": "Upper Bracket - Round 1 · M1",
+            "label_zh": "胜者组第 1 轮 · M1",
+            "previous_matches": []
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286268620860752-117286268620991825",
+            "panda_match_id": "117286268621319510",
+            "lane": "upper",
+            "round_key": "upper_bracket_round_1",
+            "round_order": 0,
+            "slot_index": 1,
+            "column_index": 0,
+            "label": "Upper Bracket - Round 1 · M2",
+            "label_en": "Upper Bracket - Round 1 · M2",
+            "label_zh": "胜者组第 1 轮 · M2",
+            "previous_matches": []
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286268620860752-117286268620991825",
+            "panda_match_id": "117286268621319514",
+            "lane": "upper",
+            "round_key": "upper_bracket_round_1",
+            "round_order": 0,
+            "slot_index": 2,
+            "column_index": 0,
+            "label": "Upper Bracket - Round 1 · M3",
+            "label_en": "Upper Bracket - Round 1 · M3",
+            "label_zh": "胜者组第 1 轮 · M3",
+            "previous_matches": []
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286268620860752-117286268620991825",
+            "panda_match_id": "117286268621319518",
+            "lane": "upper",
+            "round_key": "upper_bracket_round_1",
+            "round_order": 0,
+            "slot_index": 3,
+            "column_index": 0,
+            "label": "Upper Bracket - Round 1 · M4",
+            "label_en": "Upper Bracket - Round 1 · M4",
+            "label_zh": "胜者组第 1 轮 · M4",
+            "previous_matches": []
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286268620860752-117286268620991825",
+            "panda_match_id": "117286268621319522",
+            "lane": "upper",
+            "round_key": "upper_bracket_quarterfinals",
+            "round_order": 1,
+            "slot_index": 0,
+            "column_index": 1,
+            "label": "Upper Bracket - Quarterfinals · M5",
+            "label_en": "Upper Bracket - Quarterfinals · M5",
+            "label_zh": "胜者组八强赛 · M5",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286268621319506",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286268620860752-117286268620991825",
+            "panda_match_id": "117286268621319526",
+            "lane": "upper",
+            "round_key": "upper_bracket_quarterfinals",
+            "round_order": 1,
+            "slot_index": 1,
+            "column_index": 1,
+            "label": "Upper Bracket - Quarterfinals · M6",
+            "label_en": "Upper Bracket - Quarterfinals · M6",
+            "label_zh": "胜者组八强赛 · M6",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286268621319510",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286268620860752-117286268620991825",
+            "panda_match_id": "117286268621319530",
+            "lane": "upper",
+            "round_key": "upper_bracket_quarterfinals",
+            "round_order": 1,
+            "slot_index": 2,
+            "column_index": 1,
+            "label": "Upper Bracket - Quarterfinals · M7",
+            "label_en": "Upper Bracket - Quarterfinals · M7",
+            "label_zh": "胜者组八强赛 · M7",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286268621319514",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286268620860752-117286268620991825",
+            "panda_match_id": "117286268621319534",
+            "lane": "upper",
+            "round_key": "upper_bracket_quarterfinals",
+            "round_order": 1,
+            "slot_index": 3,
+            "column_index": 1,
+            "label": "Upper Bracket - Quarterfinals · M8",
+            "label_en": "Upper Bracket - Quarterfinals · M8",
+            "label_zh": "胜者组八强赛 · M8",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286268621319518",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286268620860752-117286268620991825",
+            "panda_match_id": "117286268621319538",
+            "lane": "upper",
+            "round_key": "upper_bracket_semifinals",
+            "round_order": 2,
+            "slot_index": 0,
+            "column_index": 2,
+            "label": "Upper Bracket - Semifinals · M13",
+            "label_en": "Upper Bracket - Semifinals · M13",
+            "label_zh": "胜者组半决赛 · M13",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286268621319522",
+                "type": "winner"
+              },
+              {
+                "panda_match_id": "117286268621319526",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286268620860752-117286268620991825",
+            "panda_match_id": "117286268621319542",
+            "lane": "upper",
+            "round_key": "upper_bracket_semifinals",
+            "round_order": 2,
+            "slot_index": 1,
+            "column_index": 2,
+            "label": "Upper Bracket - Semifinals · M14",
+            "label_en": "Upper Bracket - Semifinals · M14",
+            "label_zh": "胜者组半决赛 · M14",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286268621319530",
+                "type": "winner"
+              },
+              {
+                "panda_match_id": "117286268621319534",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286268620860752-117286268620991825",
+            "panda_match_id": "117286268621319546",
+            "lane": "lower",
+            "round_key": "lower_bracket_round_1",
+            "round_order": 0,
+            "slot_index": 0,
+            "column_index": 2,
+            "label": "Lower Bracket - Round 1 · M9",
+            "label_en": "Lower Bracket - Round 1 · M9",
+            "label_zh": "败者组第 1 轮 · M9",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286268621319506",
+                "type": "loser"
+              },
+              {
+                "panda_match_id": "117286268621319534",
+                "type": "loser"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286268620860752-117286268620991825",
+            "panda_match_id": "117286268621319550",
+            "lane": "lower",
+            "round_key": "lower_bracket_round_1",
+            "round_order": 0,
+            "slot_index": 1,
+            "column_index": 2,
+            "label": "Lower Bracket - Round 1 · M10",
+            "label_en": "Lower Bracket - Round 1 · M10",
+            "label_zh": "败者组第 1 轮 · M10",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286268621319510",
+                "type": "loser"
+              },
+              {
+                "panda_match_id": "117286268621319530",
+                "type": "loser"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286268620860752-117286268620991825",
+            "panda_match_id": "117286268621319554",
+            "lane": "lower",
+            "round_key": "lower_bracket_round_1",
+            "round_order": 0,
+            "slot_index": 2,
+            "column_index": 2,
+            "label": "Lower Bracket - Round 1 · M11",
+            "label_en": "Lower Bracket - Round 1 · M11",
+            "label_zh": "败者组第 1 轮 · M11",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286268621319514",
+                "type": "loser"
+              },
+              {
+                "panda_match_id": "117286268621319526",
+                "type": "loser"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286268620860752-117286268620991825",
+            "panda_match_id": "117286268621319558",
+            "lane": "lower",
+            "round_key": "lower_bracket_round_1",
+            "round_order": 0,
+            "slot_index": 3,
+            "column_index": 2,
+            "label": "Lower Bracket - Round 1 · M12",
+            "label_en": "Lower Bracket - Round 1 · M12",
+            "label_zh": "败者组第 1 轮 · M12",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286268621319518",
+                "type": "loser"
+              },
+              {
+                "panda_match_id": "117286268621319522",
+                "type": "loser"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286268620860752-117286268620991825",
+            "panda_match_id": "117286268621319562",
+            "lane": "upper",
+            "round_key": "upper_bracket_finals",
+            "round_order": 3,
+            "slot_index": 0,
+            "column_index": 3,
+            "label": "Upper Bracket - Finals · M19",
+            "label_en": "Upper Bracket - Finals · M19",
+            "label_zh": "胜者组决赛 · M19",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286268621319538",
+                "type": "winner"
+              },
+              {
+                "panda_match_id": "117286268621319542",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286268620860752-117286268620991825",
+            "panda_match_id": "117286268621319566",
+            "lane": "lower",
+            "round_key": "lower_bracket_round_2",
+            "round_order": 1,
+            "slot_index": 0,
+            "column_index": 3,
+            "label": "Lower Bracket - Round 2 · M15",
+            "label_en": "Lower Bracket - Round 2 · M15",
+            "label_zh": "败者组第 2 轮 · M15",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286268621319546",
+                "type": "winner"
+              },
+              {
+                "panda_match_id": "117286268621319550",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286268620860752-117286268620991825",
+            "panda_match_id": "117286268621319570",
+            "lane": "lower",
+            "round_key": "lower_bracket_round_2",
+            "round_order": 1,
+            "slot_index": 1,
+            "column_index": 3,
+            "label": "Lower Bracket - Round 2 · M16",
+            "label_en": "Lower Bracket - Round 2 · M16",
+            "label_zh": "败者组第 2 轮 · M16",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286268621319554",
+                "type": "winner"
+              },
+              {
+                "panda_match_id": "117286268621319558",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286268620860752-117286268620991825",
+            "panda_match_id": "117286268621319574",
+            "lane": "lower",
+            "round_key": "lower_bracket_quarterfinals",
+            "round_order": 2,
+            "slot_index": 0,
+            "column_index": 4,
+            "label": "Lower Bracket - Quarterfinals · M17",
+            "label_en": "Lower Bracket - Quarterfinals · M17",
+            "label_zh": "败者组八强赛 · M17",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286268621319538",
+                "type": "loser"
+              },
+              {
+                "panda_match_id": "117286268621319566",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286268620860752-117286268620991825",
+            "panda_match_id": "117286268621319578",
+            "lane": "lower",
+            "round_key": "lower_bracket_quarterfinals",
+            "round_order": 2,
+            "slot_index": 1,
+            "column_index": 4,
+            "label": "Lower Bracket - Quarterfinals · M18",
+            "label_en": "Lower Bracket - Quarterfinals · M18",
+            "label_zh": "败者组八强赛 · M18",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286268621319542",
+                "type": "loser"
+              },
+              {
+                "panda_match_id": "117286268621319570",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286268620860752-117286268620991825",
+            "panda_match_id": "117286268621319582",
+            "lane": "lower",
+            "round_key": "lower_bracket_semifinals",
+            "round_order": 3,
+            "slot_index": 0,
+            "column_index": 5,
+            "label": "Lower Bracket - Semifinals · M20",
+            "label_en": "Lower Bracket - Semifinals · M20",
+            "label_zh": "败者组半决赛 · M20",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286268621319574",
+                "type": "winner"
+              },
+              {
+                "panda_match_id": "117286268621319578",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286268620860752-117286268620991825",
+            "panda_match_id": "117286268621319586",
+            "lane": "lower",
+            "round_key": "lower_bracket_finals",
+            "round_order": 4,
+            "slot_index": 0,
+            "column_index": 6,
+            "label": "Lower Bracket - Finals · M21",
+            "label_en": "Lower Bracket - Finals · M21",
+            "label_zh": "败者组决赛 · M21",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286268621319562",
+                "type": "loser"
+              },
+              {
+                "panda_match_id": "117286268621319582",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286268620860752-117286268620991825",
+            "panda_match_id": "117286268621385128",
+            "lane": "grand",
+            "round_key": "finals",
+            "round_order": 0,
+            "slot_index": 0,
+            "column_index": 7,
+            "label": "Finals",
+            "label_en": "Finals",
+            "label_zh": "总决赛",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286268621319562",
+                "type": "winner"
+              },
+              {
+                "panda_match_id": "117286268621319586",
+                "type": "winner"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vct-cn-t117286335574568855",
+      "name": "VCT CN 杯赛 2",
+      "name_en": "VCT CN Cup 2",
+      "date": "2027-08-05",
+      "end_date": "2027-08-22",
+      "time_kind": "date_range",
+      "type": "range",
+      "url": "https://valorantesports.com/en-US/event/117286335574568855",
+      "status": "confirmed",
+      "year": 2027,
+      "timezone": "Asia/Shanghai",
+      "last_verified": "2026-12-02",
+      "verified_by": "auto",
+      "details": {
+        "赛事": "VCT CN",
+        "赛季": "杯赛 2 2027",
+        "数据来源": "Riot Games"
+      },
+      "details_en": {
+        "Competition": "VCT CN",
+        "Series": "Cup 2 2027",
+        "Source": "Riot Games"
+      },
+      "bracket_slots": [
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286335574896536-117286335574962073",
+            "panda_match_id": "117286335575093146",
+            "lane": "upper",
+            "round_key": "upper_bracket_round_1",
+            "round_order": 0,
+            "slot_index": 0,
+            "column_index": 0,
+            "label": "Upper Bracket - Round 1 · M1",
+            "label_en": "Upper Bracket - Round 1 · M1",
+            "label_zh": "胜者组第 1 轮 · M1",
+            "previous_matches": []
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286335574896536-117286335574962073",
+            "panda_match_id": "117286335575158686",
+            "lane": "upper",
+            "round_key": "upper_bracket_round_1",
+            "round_order": 0,
+            "slot_index": 1,
+            "column_index": 0,
+            "label": "Upper Bracket - Round 1 · M2",
+            "label_en": "Upper Bracket - Round 1 · M2",
+            "label_zh": "胜者组第 1 轮 · M2",
+            "previous_matches": []
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286335574896536-117286335574962073",
+            "panda_match_id": "117286335575158690",
+            "lane": "upper",
+            "round_key": "upper_bracket_round_1",
+            "round_order": 0,
+            "slot_index": 2,
+            "column_index": 0,
+            "label": "Upper Bracket - Round 1 · M3",
+            "label_en": "Upper Bracket - Round 1 · M3",
+            "label_zh": "胜者组第 1 轮 · M3",
+            "previous_matches": []
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286335574896536-117286335574962073",
+            "panda_match_id": "117286335575158694",
+            "lane": "upper",
+            "round_key": "upper_bracket_round_1",
+            "round_order": 0,
+            "slot_index": 3,
+            "column_index": 0,
+            "label": "Upper Bracket - Round 1 · M4",
+            "label_en": "Upper Bracket - Round 1 · M4",
+            "label_zh": "胜者组第 1 轮 · M4",
+            "previous_matches": []
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286335574896536-117286335574962073",
+            "panda_match_id": "117286335575158698",
+            "lane": "upper",
+            "round_key": "upper_bracket_quarterfinals",
+            "round_order": 1,
+            "slot_index": 0,
+            "column_index": 1,
+            "label": "Upper Bracket - Quarterfinals · M5",
+            "label_en": "Upper Bracket - Quarterfinals · M5",
+            "label_zh": "胜者组八强赛 · M5",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286335575093146",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286335574896536-117286335574962073",
+            "panda_match_id": "117286335575158702",
+            "lane": "upper",
+            "round_key": "upper_bracket_quarterfinals",
+            "round_order": 1,
+            "slot_index": 1,
+            "column_index": 1,
+            "label": "Upper Bracket - Quarterfinals · M6",
+            "label_en": "Upper Bracket - Quarterfinals · M6",
+            "label_zh": "胜者组八强赛 · M6",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286335575158686",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286335574896536-117286335574962073",
+            "panda_match_id": "117286335575158706",
+            "lane": "upper",
+            "round_key": "upper_bracket_quarterfinals",
+            "round_order": 1,
+            "slot_index": 2,
+            "column_index": 1,
+            "label": "Upper Bracket - Quarterfinals · M7",
+            "label_en": "Upper Bracket - Quarterfinals · M7",
+            "label_zh": "胜者组八强赛 · M7",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286335575158690",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286335574896536-117286335574962073",
+            "panda_match_id": "117286335575158710",
+            "lane": "upper",
+            "round_key": "upper_bracket_quarterfinals",
+            "round_order": 1,
+            "slot_index": 3,
+            "column_index": 1,
+            "label": "Upper Bracket - Quarterfinals · M8",
+            "label_en": "Upper Bracket - Quarterfinals · M8",
+            "label_zh": "胜者组八强赛 · M8",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286335575158694",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286335574896536-117286335574962073",
+            "panda_match_id": "117286335575158714",
+            "lane": "upper",
+            "round_key": "upper_bracket_semifinals",
+            "round_order": 2,
+            "slot_index": 0,
+            "column_index": 2,
+            "label": "Upper Bracket - Semifinals · M13",
+            "label_en": "Upper Bracket - Semifinals · M13",
+            "label_zh": "胜者组半决赛 · M13",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286335575158698",
+                "type": "winner"
+              },
+              {
+                "panda_match_id": "117286335575158702",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286335574896536-117286335574962073",
+            "panda_match_id": "117286335575158718",
+            "lane": "upper",
+            "round_key": "upper_bracket_semifinals",
+            "round_order": 2,
+            "slot_index": 1,
+            "column_index": 2,
+            "label": "Upper Bracket - Semifinals · M14",
+            "label_en": "Upper Bracket - Semifinals · M14",
+            "label_zh": "胜者组半决赛 · M14",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286335575158706",
+                "type": "winner"
+              },
+              {
+                "panda_match_id": "117286335575158710",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286335574896536-117286335574962073",
+            "panda_match_id": "117286335575158722",
+            "lane": "lower",
+            "round_key": "lower_bracket_round_1",
+            "round_order": 0,
+            "slot_index": 0,
+            "column_index": 2,
+            "label": "Lower Bracket - Round 1 · M9",
+            "label_en": "Lower Bracket - Round 1 · M9",
+            "label_zh": "败者组第 1 轮 · M9",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286335575093146",
+                "type": "loser"
+              },
+              {
+                "panda_match_id": "117286335575158710",
+                "type": "loser"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286335574896536-117286335574962073",
+            "panda_match_id": "117286335575158726",
+            "lane": "lower",
+            "round_key": "lower_bracket_round_1",
+            "round_order": 0,
+            "slot_index": 1,
+            "column_index": 2,
+            "label": "Lower Bracket - Round 1 · M10",
+            "label_en": "Lower Bracket - Round 1 · M10",
+            "label_zh": "败者组第 1 轮 · M10",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286335575158686",
+                "type": "loser"
+              },
+              {
+                "panda_match_id": "117286335575158706",
+                "type": "loser"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286335574896536-117286335574962073",
+            "panda_match_id": "117286335575158730",
+            "lane": "lower",
+            "round_key": "lower_bracket_round_1",
+            "round_order": 0,
+            "slot_index": 2,
+            "column_index": 2,
+            "label": "Lower Bracket - Round 1 · M11",
+            "label_en": "Lower Bracket - Round 1 · M11",
+            "label_zh": "败者组第 1 轮 · M11",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286335575158690",
+                "type": "loser"
+              },
+              {
+                "panda_match_id": "117286335575158702",
+                "type": "loser"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286335574896536-117286335574962073",
+            "panda_match_id": "117286335575158734",
+            "lane": "lower",
+            "round_key": "lower_bracket_round_1",
+            "round_order": 0,
+            "slot_index": 3,
+            "column_index": 2,
+            "label": "Lower Bracket - Round 1 · M12",
+            "label_en": "Lower Bracket - Round 1 · M12",
+            "label_zh": "败者组第 1 轮 · M12",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286335575158694",
+                "type": "loser"
+              },
+              {
+                "panda_match_id": "117286335575158698",
+                "type": "loser"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286335574896536-117286335574962073",
+            "panda_match_id": "117286335575158738",
+            "lane": "upper",
+            "round_key": "upper_bracket_finals",
+            "round_order": 3,
+            "slot_index": 0,
+            "column_index": 3,
+            "label": "Upper Bracket - Finals · M19",
+            "label_en": "Upper Bracket - Finals · M19",
+            "label_zh": "胜者组决赛 · M19",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286335575158714",
+                "type": "winner"
+              },
+              {
+                "panda_match_id": "117286335575158718",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286335574896536-117286335574962073",
+            "panda_match_id": "117286335575158742",
+            "lane": "lower",
+            "round_key": "lower_bracket_round_2",
+            "round_order": 1,
+            "slot_index": 0,
+            "column_index": 3,
+            "label": "Lower Bracket - Round 2 · M15",
+            "label_en": "Lower Bracket - Round 2 · M15",
+            "label_zh": "败者组第 2 轮 · M15",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286335575158722",
+                "type": "winner"
+              },
+              {
+                "panda_match_id": "117286335575158726",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286335574896536-117286335574962073",
+            "panda_match_id": "117286335575158746",
+            "lane": "lower",
+            "round_key": "lower_bracket_round_2",
+            "round_order": 1,
+            "slot_index": 1,
+            "column_index": 3,
+            "label": "Lower Bracket - Round 2 · M16",
+            "label_en": "Lower Bracket - Round 2 · M16",
+            "label_zh": "败者组第 2 轮 · M16",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286335575158730",
+                "type": "winner"
+              },
+              {
+                "panda_match_id": "117286335575158734",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286335574896536-117286335574962073",
+            "panda_match_id": "117286335575158750",
+            "lane": "lower",
+            "round_key": "lower_bracket_quarterfinals",
+            "round_order": 2,
+            "slot_index": 0,
+            "column_index": 4,
+            "label": "Lower Bracket - Quarterfinals · M17",
+            "label_en": "Lower Bracket - Quarterfinals · M17",
+            "label_zh": "败者组八强赛 · M17",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286335575158714",
+                "type": "loser"
+              },
+              {
+                "panda_match_id": "117286335575158742",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286335574896536-117286335574962073",
+            "panda_match_id": "117286335575158754",
+            "lane": "lower",
+            "round_key": "lower_bracket_quarterfinals",
+            "round_order": 2,
+            "slot_index": 1,
+            "column_index": 4,
+            "label": "Lower Bracket - Quarterfinals · M18",
+            "label_en": "Lower Bracket - Quarterfinals · M18",
+            "label_zh": "败者组八强赛 · M18",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286335575158718",
+                "type": "loser"
+              },
+              {
+                "panda_match_id": "117286335575158746",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286335574896536-117286335574962073",
+            "panda_match_id": "117286335575158758",
+            "lane": "lower",
+            "round_key": "lower_bracket_semifinals",
+            "round_order": 3,
+            "slot_index": 0,
+            "column_index": 5,
+            "label": "Lower Bracket - Semifinals · M20",
+            "label_en": "Lower Bracket - Semifinals · M20",
+            "label_zh": "败者组半决赛 · M20",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286335575158750",
+                "type": "winner"
+              },
+              {
+                "panda_match_id": "117286335575158754",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286335574896536-117286335574962073",
+            "panda_match_id": "117286335575158762",
+            "lane": "lower",
+            "round_key": "lower_bracket_finals",
+            "round_order": 4,
+            "slot_index": 0,
+            "column_index": 6,
+            "label": "Lower Bracket - Finals · M21",
+            "label_en": "Lower Bracket - Finals · M21",
+            "label_zh": "败者组决赛 · M21",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286335575158738",
+                "type": "loser"
+              },
+              {
+                "panda_match_id": "117286335575158758",
+                "type": "winner"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "Knockouts",
+          "bracket": {
+            "tournament_id": "riot-117286335574896536-117286335574962073",
+            "panda_match_id": "117286335575158768",
+            "lane": "grand",
+            "round_key": "finals",
+            "round_order": 0,
+            "slot_index": 0,
+            "column_index": 7,
+            "label": "Finals",
+            "label_en": "Finals",
+            "label_zh": "总决赛",
+            "previous_matches": [
+              {
+                "panda_match_id": "117286335575158738",
+                "type": "winner"
+              },
+              {
+                "panda_match_id": "117286335575158762",
+                "type": "winner"
+              }
+            ]
+          }
+        }
+      ]
     }
   ],
-  "last_updated": "2026-11-29"
+  "last_updated": "2026-12-02"
 }
