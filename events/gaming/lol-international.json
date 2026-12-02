@@ -36,7 +36,7 @@
       "description_en": "First Stand · 2026 · Bilibili Gaming vs BNK FEARX",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -73,6 +73,18 @@
         "Stage": "Group A",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "20315",
+        "panda_match_id": "1384017",
+        "lane": "upper",
+        "round_key": "match",
+        "round_order": 99,
+        "slot_index": 0,
+        "label": "淘汰赛",
+        "label_en": "Playoff match",
+        "label_zh": "淘汰赛",
+        "previous_matches": []
       }
     },
     {
@@ -89,7 +101,7 @@
       "description_en": "First Stand · 2026 · G2 Esports vs Team Secret Whales",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -126,6 +138,18 @@
         "Stage": "Group A",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "20315",
+        "panda_match_id": "1384018",
+        "lane": "upper",
+        "round_key": "match",
+        "round_order": 99,
+        "slot_index": 0,
+        "label": "淘汰赛",
+        "label_en": "Playoff match",
+        "label_zh": "淘汰赛",
+        "previous_matches": []
       }
     },
     {
@@ -142,7 +166,7 @@
       "description_en": "First Stand · 2026 · Gen.G vs JD Gaming",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -179,6 +203,18 @@
         "Stage": "Group B",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "20316",
+        "panda_match_id": "1384019",
+        "lane": "upper",
+        "round_key": "match",
+        "round_order": 99,
+        "slot_index": 0,
+        "label": "淘汰赛",
+        "label_en": "Playoff match",
+        "label_zh": "淘汰赛",
+        "previous_matches": []
       }
     },
     {
@@ -195,7 +231,7 @@
       "description_en": "First Stand · 2026 · LYON vs LOUD",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -232,6 +268,18 @@
         "Stage": "Group B",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "20316",
+        "panda_match_id": "1384020",
+        "lane": "upper",
+        "round_key": "match",
+        "round_order": 99,
+        "slot_index": 0,
+        "label": "淘汰赛",
+        "label_en": "Playoff match",
+        "label_zh": "淘汰赛",
+        "previous_matches": []
       }
     },
     {
@@ -248,7 +296,7 @@
       "description_en": "First Stand · 2026 · Bilibili Gaming vs G2 Esports",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -285,6 +333,27 @@
         "Stage": "Group A",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "20315",
+        "panda_match_id": "1384022",
+        "lane": "upper",
+        "round_key": "match",
+        "round_order": 99,
+        "slot_index": 0,
+        "label": "淘汰赛",
+        "label_en": "Playoff match",
+        "label_zh": "淘汰赛",
+        "previous_matches": [
+          {
+            "panda_match_id": "1384017",
+            "type": "winner"
+          },
+          {
+            "panda_match_id": "1384018",
+            "type": "winner"
+          }
+        ]
       }
     },
     {
@@ -301,7 +370,7 @@
       "description_en": "First Stand · 2026 · BNK FEARX vs Team Secret Whales",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -338,6 +407,27 @@
         "Stage": "Group A",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "20315",
+        "panda_match_id": "1384024",
+        "lane": "upper",
+        "round_key": "match",
+        "round_order": 99,
+        "slot_index": 0,
+        "label": "淘汰赛",
+        "label_en": "Playoff match",
+        "label_zh": "淘汰赛",
+        "previous_matches": [
+          {
+            "panda_match_id": "1384017",
+            "type": "loser"
+          },
+          {
+            "panda_match_id": "1384018",
+            "type": "loser"
+          }
+        ]
       }
     },
     {
@@ -354,7 +444,7 @@
       "description_en": "First Stand · 2026 · Gen.G vs LYON",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -391,6 +481,27 @@
         "Stage": "Group B",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "20316",
+        "panda_match_id": "1384021",
+        "lane": "upper",
+        "round_key": "match",
+        "round_order": 99,
+        "slot_index": 0,
+        "label": "淘汰赛",
+        "label_en": "Playoff match",
+        "label_zh": "淘汰赛",
+        "previous_matches": [
+          {
+            "panda_match_id": "1384019",
+            "type": "winner"
+          },
+          {
+            "panda_match_id": "1384020",
+            "type": "winner"
+          }
+        ]
       }
     },
     {
@@ -407,7 +518,7 @@
       "description_en": "First Stand · 2026 · JD Gaming vs LOUD",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -444,6 +555,27 @@
         "Stage": "Group B",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "20316",
+        "panda_match_id": "1384023",
+        "lane": "upper",
+        "round_key": "match",
+        "round_order": 99,
+        "slot_index": 0,
+        "label": "淘汰赛",
+        "label_en": "Playoff match",
+        "label_zh": "淘汰赛",
+        "previous_matches": [
+          {
+            "panda_match_id": "1384019",
+            "type": "loser"
+          },
+          {
+            "panda_match_id": "1384020",
+            "type": "loser"
+          }
+        ]
       }
     },
     {
@@ -460,7 +592,7 @@
       "description_en": "First Stand · 2026 · G2 Esports vs BNK FEARX",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -497,6 +629,27 @@
         "Stage": "Group A",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "20315",
+        "panda_match_id": "1384026",
+        "lane": "upper",
+        "round_key": "match",
+        "round_order": 99,
+        "slot_index": 0,
+        "label": "淘汰赛",
+        "label_en": "Playoff match",
+        "label_zh": "淘汰赛",
+        "previous_matches": [
+          {
+            "panda_match_id": "1384022",
+            "type": "loser"
+          },
+          {
+            "panda_match_id": "1384024",
+            "type": "winner"
+          }
+        ]
       }
     },
     {
@@ -513,7 +666,7 @@
       "description_en": "First Stand · 2026 · LYON vs JD Gaming",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -550,6 +703,27 @@
         "Stage": "Group B",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "20316",
+        "panda_match_id": "1384025",
+        "lane": "upper",
+        "round_key": "match",
+        "round_order": 99,
+        "slot_index": 0,
+        "label": "淘汰赛",
+        "label_en": "Playoff match",
+        "label_zh": "淘汰赛",
+        "previous_matches": [
+          {
+            "panda_match_id": "1384021",
+            "type": "loser"
+          },
+          {
+            "panda_match_id": "1384023",
+            "type": "winner"
+          }
+        ]
       }
     },
     {
@@ -566,7 +740,7 @@
       "description_en": "First Stand · 2026 · Gen.G vs G2 Esports",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -603,6 +777,18 @@
         "Stage": "Playoffs",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "20317",
+        "panda_match_id": "1384014",
+        "lane": "upper",
+        "round_key": "semifinal",
+        "round_order": 1,
+        "slot_index": 0,
+        "label": "四强 1",
+        "label_en": "Semifinal 1",
+        "label_zh": "四强 1",
+        "previous_matches": []
       }
     },
     {
@@ -619,7 +805,7 @@
       "description_en": "First Stand · 2026 · Bilibili Gaming vs JD Gaming",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -656,6 +842,18 @@
         "Stage": "Playoffs",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "20317",
+        "panda_match_id": "1384015",
+        "lane": "upper",
+        "round_key": "semifinal",
+        "round_order": 1,
+        "slot_index": 1,
+        "label": "四强 2",
+        "label_en": "Semifinal 2",
+        "label_zh": "四强 2",
+        "previous_matches": []
       }
     },
     {
@@ -672,7 +870,7 @@
       "description_en": "First Stand · 2026 · G2 Esports vs Bilibili Gaming",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -709,6 +907,27 @@
         "Stage": "Playoffs",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "20317",
+        "panda_match_id": "1384016",
+        "lane": "grand",
+        "round_key": "grand_final",
+        "round_order": 0,
+        "slot_index": 0,
+        "label": "总决赛",
+        "label_en": "Grand Final",
+        "label_zh": "总决赛",
+        "previous_matches": [
+          {
+            "panda_match_id": "1384014",
+            "type": "winner"
+          },
+          {
+            "panda_match_id": "1384015",
+            "type": "winner"
+          }
+        ]
       }
     },
     {
@@ -725,7 +944,7 @@
       "description_en": "Mid-Season Invitational · 2026 · T1 vs Team Liquid",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -762,6 +981,18 @@
         "Stage": "Play-In",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "21175",
+        "panda_match_id": "1524755",
+        "lane": "upper",
+        "round_key": "semifinal",
+        "round_order": 1,
+        "slot_index": 1,
+        "label": "胜者组四强 2",
+        "label_en": "Upper Semifinal 2",
+        "label_zh": "胜者组四强 2",
+        "previous_matches": []
       }
     },
     {
@@ -778,7 +1009,7 @@
       "description_en": "Mid-Season Invitational · 2026 · Karmine Corp vs Deep Cross Gaming",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -815,6 +1046,18 @@
         "Stage": "Play-In",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "21175",
+        "panda_match_id": "1524754",
+        "lane": "upper",
+        "round_key": "semifinal",
+        "round_order": 1,
+        "slot_index": 0,
+        "label": "胜者组四强 1",
+        "label_en": "Upper Semifinal 1",
+        "label_zh": "胜者组四强 1",
+        "previous_matches": []
       }
     },
     {
@@ -831,7 +1074,7 @@
       "description_en": "Mid-Season Invitational · 2026 · T1 vs Karmine Corp",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -868,6 +1111,27 @@
         "Stage": "Play-In",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "21175",
+        "panda_match_id": "1524756",
+        "lane": "upper",
+        "round_key": "final",
+        "round_order": 2,
+        "slot_index": 0,
+        "label": "胜者组决赛",
+        "label_en": "Upper Final",
+        "label_zh": "胜者组决赛",
+        "previous_matches": [
+          {
+            "panda_match_id": "1524754",
+            "type": "winner"
+          },
+          {
+            "panda_match_id": "1524755",
+            "type": "winner"
+          }
+        ]
       }
     },
     {
@@ -884,7 +1148,7 @@
       "description_en": "Mid-Season Invitational · 2026 · Deep Cross Gaming vs Team Liquid",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -921,6 +1185,27 @@
         "Stage": "Play-In",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "21175",
+        "panda_match_id": "1524758",
+        "lane": "lower",
+        "round_key": "semifinal",
+        "round_order": 1,
+        "slot_index": 0,
+        "label": "败者组四强",
+        "label_en": "Lower Semifinal",
+        "label_zh": "败者组四强",
+        "previous_matches": [
+          {
+            "panda_match_id": "1524754",
+            "type": "loser"
+          },
+          {
+            "panda_match_id": "1524755",
+            "type": "loser"
+          }
+        ]
       }
     },
     {
@@ -937,7 +1222,7 @@
       "description_en": "Mid-Season Invitational · 2026 · Karmine Corp vs Team Liquid",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -974,6 +1259,27 @@
         "Stage": "Play-In",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "21175",
+        "panda_match_id": "1524759",
+        "lane": "lower",
+        "round_key": "final",
+        "round_order": 2,
+        "slot_index": 0,
+        "label": "败者组决赛",
+        "label_en": "Lower Final",
+        "label_zh": "败者组决赛",
+        "previous_matches": [
+          {
+            "panda_match_id": "1524756",
+            "type": "loser"
+          },
+          {
+            "panda_match_id": "1524758",
+            "type": "winner"
+          }
+        ]
       }
     },
     {
@@ -990,7 +1296,7 @@
       "description_en": "Mid-Season Invitational · 2026 · T1 vs Team Liquid",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -1027,6 +1333,27 @@
         "Stage": "Play-In",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "21175",
+        "panda_match_id": "1524757",
+        "lane": "grand",
+        "round_key": "grand_final",
+        "round_order": 0,
+        "slot_index": 0,
+        "label": "总决赛",
+        "label_en": "Grand Final",
+        "label_zh": "总决赛",
+        "previous_matches": [
+          {
+            "panda_match_id": "1524756",
+            "type": "winner"
+          },
+          {
+            "panda_match_id": "1524759",
+            "type": "winner"
+          }
+        ]
       }
     },
     {
@@ -1043,7 +1370,7 @@
       "description_en": "Mid-Season Invitational · 2026 · Hanwha Life Esports vs Team Secret Whales",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -1080,6 +1407,18 @@
         "Stage": "Playoffs",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "21176",
+        "panda_match_id": "1524760",
+        "lane": "upper",
+        "round_key": "quarterfinal",
+        "round_order": 0,
+        "slot_index": 2,
+        "label": "胜者组八强 3",
+        "label_en": "Upper Quarterfinal 3",
+        "label_zh": "胜者组八强 3",
+        "previous_matches": []
       }
     },
     {
@@ -1096,7 +1435,7 @@
       "description_en": "Mid-Season Invitational · 2026 · G2 Esports vs Top Esports",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -1133,6 +1472,18 @@
         "Stage": "Playoffs",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "21176",
+        "panda_match_id": "1524763",
+        "lane": "upper",
+        "round_key": "quarterfinal",
+        "round_order": 0,
+        "slot_index": 3,
+        "label": "胜者组八强 4",
+        "label_en": "Upper Quarterfinal 4",
+        "label_zh": "胜者组八强 4",
+        "previous_matches": []
       }
     },
     {
@@ -1149,7 +1500,7 @@
       "description_en": "Mid-Season Invitational · 2026 · LYON vs FURIA Esports",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -1186,6 +1537,18 @@
         "Stage": "Playoffs",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "21176",
+        "panda_match_id": "1524762",
+        "lane": "upper",
+        "round_key": "quarterfinal",
+        "round_order": 0,
+        "slot_index": 1,
+        "label": "胜者组八强 2",
+        "label_en": "Upper Quarterfinal 2",
+        "label_zh": "胜者组八强 2",
+        "previous_matches": []
       }
     },
     {
@@ -1202,7 +1565,7 @@
       "description_en": "Mid-Season Invitational · 2026 · Bilibili Gaming vs T1",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -1239,6 +1602,18 @@
         "Stage": "Playoffs",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "21176",
+        "panda_match_id": "1524761",
+        "lane": "upper",
+        "round_key": "quarterfinal",
+        "round_order": 0,
+        "slot_index": 0,
+        "label": "胜者组八强 1",
+        "label_en": "Upper Quarterfinal 1",
+        "label_zh": "胜者组八强 1",
+        "previous_matches": []
       }
     },
     {
@@ -1255,7 +1630,7 @@
       "description_en": "Mid-Season Invitational · 2026 · Team Secret Whales vs Top Esports",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -1292,6 +1667,27 @@
         "Stage": "Playoffs",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "21176",
+        "panda_match_id": "1541774",
+        "lane": "lower",
+        "round_key": "round_1",
+        "round_order": 0,
+        "slot_index": 1,
+        "label": "败者组第1轮 2",
+        "label_en": "Lower Round 1 · Match 2",
+        "label_zh": "败者组第1轮 2",
+        "previous_matches": [
+          {
+            "panda_match_id": "1524760",
+            "type": "loser"
+          },
+          {
+            "panda_match_id": "1524763",
+            "type": "loser"
+          }
+        ]
       }
     },
     {
@@ -1308,7 +1704,7 @@
       "description_en": "Mid-Season Invitational · 2026 · Hanwha Life Esports vs G2 Esports",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -1345,6 +1741,27 @@
         "Stage": "Playoffs",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "21176",
+        "panda_match_id": "1541770",
+        "lane": "upper",
+        "round_key": "semifinal",
+        "round_order": 1,
+        "slot_index": 1,
+        "label": "胜者组四强 2",
+        "label_en": "Upper Semifinal 2",
+        "label_zh": "胜者组四强 2",
+        "previous_matches": [
+          {
+            "panda_match_id": "1524760",
+            "type": "winner"
+          },
+          {
+            "panda_match_id": "1524763",
+            "type": "winner"
+          }
+        ]
       }
     },
     {
@@ -1361,7 +1778,7 @@
       "description_en": "Mid-Season Invitational · 2026 · Bilibili Gaming vs LYON",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -1398,6 +1815,27 @@
         "Stage": "Playoffs",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "21176",
+        "panda_match_id": "1541771",
+        "lane": "upper",
+        "round_key": "semifinal",
+        "round_order": 1,
+        "slot_index": 0,
+        "label": "胜者组四强 1",
+        "label_en": "Upper Semifinal 1",
+        "label_zh": "胜者组四强 1",
+        "previous_matches": [
+          {
+            "panda_match_id": "1524761",
+            "type": "winner"
+          },
+          {
+            "panda_match_id": "1524762",
+            "type": "winner"
+          }
+        ]
       }
     },
     {
@@ -1414,7 +1852,7 @@
       "description_en": "Mid-Season Invitational · 2026 · T1 vs FURIA Esports",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -1451,6 +1889,27 @@
         "Stage": "Playoffs",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "21176",
+        "panda_match_id": "1541775",
+        "lane": "lower",
+        "round_key": "round_1",
+        "round_order": 0,
+        "slot_index": 0,
+        "label": "败者组第1轮 1",
+        "label_en": "Lower Round 1 · Match 1",
+        "label_zh": "败者组第1轮 1",
+        "previous_matches": [
+          {
+            "panda_match_id": "1524762",
+            "type": "loser"
+          },
+          {
+            "panda_match_id": "1524761",
+            "type": "loser"
+          }
+        ]
       }
     },
     {
@@ -1467,7 +1926,7 @@
       "description_en": "Mid-Season Invitational · 2026 · LYON vs Team Secret Whales",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -1504,6 +1963,27 @@
         "Stage": "Playoffs",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "21176",
+        "panda_match_id": "1541776",
+        "lane": "lower",
+        "round_key": "quarterfinal",
+        "round_order": 0,
+        "slot_index": 0,
+        "label": "败者组八强 1",
+        "label_en": "Lower Quarterfinal 1",
+        "label_zh": "败者组八强 1",
+        "previous_matches": [
+          {
+            "panda_match_id": "1541771",
+            "type": "loser"
+          },
+          {
+            "panda_match_id": "1541774",
+            "type": "winner"
+          }
+        ]
       }
     },
     {
@@ -1520,7 +2000,7 @@
       "description_en": "Mid-Season Invitational · 2026 · G2 Esports vs T1",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -1557,6 +2037,27 @@
         "Stage": "Playoffs",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "21176",
+        "panda_match_id": "1541777",
+        "lane": "lower",
+        "round_key": "quarterfinal",
+        "round_order": 0,
+        "slot_index": 1,
+        "label": "败者组八强 2",
+        "label_en": "Lower Quarterfinal 2",
+        "label_zh": "败者组八强 2",
+        "previous_matches": [
+          {
+            "panda_match_id": "1541775",
+            "type": "winner"
+          },
+          {
+            "panda_match_id": "1541770",
+            "type": "loser"
+          }
+        ]
       }
     },
     {
@@ -1573,7 +2074,7 @@
       "description_en": "Mid-Season Invitational · 2026 · Bilibili Gaming vs Hanwha Life Esports",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -1610,6 +2111,27 @@
         "Stage": "Playoffs",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "21176",
+        "panda_match_id": "1541772",
+        "lane": "upper",
+        "round_key": "final",
+        "round_order": 2,
+        "slot_index": 0,
+        "label": "胜者组决赛",
+        "label_en": "Upper Final",
+        "label_zh": "胜者组决赛",
+        "previous_matches": [
+          {
+            "panda_match_id": "1541771",
+            "type": "winner"
+          },
+          {
+            "panda_match_id": "1541770",
+            "type": "winner"
+          }
+        ]
       }
     },
     {
@@ -1626,7 +2148,7 @@
       "description_en": "Mid-Season Invitational · 2026 · G2 Esports vs LYON",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -1663,6 +2185,27 @@
         "Stage": "Playoffs",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "21176",
+        "panda_match_id": "1541778",
+        "lane": "lower",
+        "round_key": "semifinal",
+        "round_order": 1,
+        "slot_index": 0,
+        "label": "败者组四强",
+        "label_en": "Lower Semifinal",
+        "label_zh": "败者组四强",
+        "previous_matches": [
+          {
+            "panda_match_id": "1541776",
+            "type": "winner"
+          },
+          {
+            "panda_match_id": "1541777",
+            "type": "winner"
+          }
+        ]
       }
     },
     {
@@ -1679,7 +2222,7 @@
       "description_en": "Mid-Season Invitational · 2026 · Hanwha Life Esports vs LYON",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -1716,6 +2259,27 @@
         "Stage": "Playoffs",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "21176",
+        "panda_match_id": "1541779",
+        "lane": "lower",
+        "round_key": "final",
+        "round_order": 2,
+        "slot_index": 0,
+        "label": "败者组决赛",
+        "label_en": "Lower Final",
+        "label_zh": "败者组决赛",
+        "previous_matches": [
+          {
+            "panda_match_id": "1541778",
+            "type": "winner"
+          },
+          {
+            "panda_match_id": "1541772",
+            "type": "loser"
+          }
+        ]
       }
     },
     {
@@ -1732,7 +2296,7 @@
       "description_en": "Mid-Season Invitational · 2026 · Bilibili Gaming vs Hanwha Life Esports",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -1769,6 +2333,27 @@
         "Stage": "Playoffs",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "21176",
+        "panda_match_id": "1541773",
+        "lane": "grand",
+        "round_key": "grand_final",
+        "round_order": 0,
+        "slot_index": 0,
+        "label": "总决赛",
+        "label_en": "Grand Final",
+        "label_zh": "总决赛",
+        "previous_matches": [
+          {
+            "panda_match_id": "1541772",
+            "type": "winner"
+          },
+          {
+            "panda_match_id": "1541779",
+            "type": "winner"
+          }
+        ]
       }
     },
     {
@@ -1785,7 +2370,7 @@
       "description_en": "Worlds · 2026 · Cloud9 vs Karmine Corp",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -1822,6 +2407,18 @@
         "Stage": "Play-In",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "22046",
+        "panda_match_id": "1710927",
+        "lane": "upper",
+        "round_key": "semifinal",
+        "round_order": 1,
+        "slot_index": 1,
+        "label": "胜者组四强 2",
+        "label_en": "Upper Semifinal 2",
+        "label_zh": "胜者组四强 2",
+        "previous_matches": []
       }
     },
     {
@@ -1838,7 +2435,7 @@
       "description_en": "Worlds · 2026 · FURIA Esports vs MVK Esports",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -1875,6 +2472,18 @@
         "Stage": "Play-In",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "22046",
+        "panda_match_id": "1710926",
+        "lane": "upper",
+        "round_key": "semifinal",
+        "round_order": 1,
+        "slot_index": 0,
+        "label": "胜者组四强 1",
+        "label_en": "Upper Semifinal 1",
+        "label_zh": "胜者组四强 1",
+        "previous_matches": []
       }
     },
     {
@@ -1891,7 +2500,7 @@
       "description_en": "Worlds · 2026 · MVK Esports vs Karmine Corp",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -1928,6 +2537,27 @@
         "Stage": "Play-In",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "22046",
+        "panda_match_id": "1710930",
+        "lane": "upper",
+        "round_key": "final",
+        "round_order": 2,
+        "slot_index": 0,
+        "label": "胜者组决赛",
+        "label_en": "Upper Final",
+        "label_zh": "胜者组决赛",
+        "previous_matches": [
+          {
+            "panda_match_id": "1710926",
+            "type": "winner"
+          },
+          {
+            "panda_match_id": "1710927",
+            "type": "winner"
+          }
+        ]
       }
     },
     {
@@ -1944,7 +2574,7 @@
       "description_en": "Worlds · 2026 · FURIA Esports vs Cloud9",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -1981,6 +2611,27 @@
         "Stage": "Play-In",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "22046",
+        "panda_match_id": "1710928",
+        "lane": "lower",
+        "round_key": "semifinal",
+        "round_order": 1,
+        "slot_index": 0,
+        "label": "败者组四强",
+        "label_en": "Lower Semifinal",
+        "label_zh": "败者组四强",
+        "previous_matches": [
+          {
+            "panda_match_id": "1710926",
+            "type": "loser"
+          },
+          {
+            "panda_match_id": "1710927",
+            "type": "loser"
+          }
+        ]
       }
     },
     {
@@ -1997,7 +2648,7 @@
       "description_en": "Worlds · 2026 · MVK Esports vs FURIA Esports",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -2034,6 +2685,27 @@
         "Stage": "Play-In",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "22046",
+        "panda_match_id": "1710929",
+        "lane": "lower",
+        "round_key": "final",
+        "round_order": 2,
+        "slot_index": 0,
+        "label": "败者组决赛",
+        "label_en": "Lower Final",
+        "label_zh": "败者组决赛",
+        "previous_matches": [
+          {
+            "panda_match_id": "1710928",
+            "type": "winner"
+          },
+          {
+            "panda_match_id": "1710930",
+            "type": "loser"
+          }
+        ]
       }
     },
     {
@@ -2050,7 +2722,7 @@
       "description_en": "Worlds · 2026 · Karmine Corp vs MVK Esports",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -2087,6 +2759,27 @@
         "Stage": "Play-In",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "22046",
+        "panda_match_id": "1710931",
+        "lane": "grand",
+        "round_key": "grand_final",
+        "round_order": 0,
+        "slot_index": 0,
+        "label": "总决赛",
+        "label_en": "Grand Final",
+        "label_zh": "总决赛",
+        "previous_matches": [
+          {
+            "panda_match_id": "1710929",
+            "type": "winner"
+          },
+          {
+            "panda_match_id": "1710930",
+            "type": "winner"
+          }
+        ]
       }
     },
     {
@@ -2103,7 +2796,7 @@
       "description_en": "Worlds · 2026 · Gen.G vs Invictus Gaming",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -2156,7 +2849,7 @@
       "description_en": "Worlds · 2026 · Hanwha Life Esports vs Top Esports",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -2209,7 +2902,7 @@
       "description_en": "Worlds · 2026 · Bilibili Gaming vs Movistar KOI",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -2262,7 +2955,7 @@
       "description_en": "Worlds · 2026 · Anyone's Legend vs Karmine Corp",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -2315,7 +3008,7 @@
       "description_en": "Worlds · 2026 · G2 Esports vs Dplus KIA",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -2368,7 +3061,7 @@
       "description_en": "Worlds · 2026 · Team Liquid vs CTBC Flying Oyster",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -2421,7 +3114,7 @@
       "description_en": "Worlds · 2026 · LOS vs T1",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -2474,7 +3167,7 @@
       "description_en": "Worlds · 2026 · Team Secret Whales vs LYON",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -2527,7 +3220,7 @@
       "description_en": "Worlds · 2026 · Top Esports vs Anyone's Legend",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -2580,7 +3273,7 @@
       "description_en": "Worlds · 2026 · CTBC Flying Oyster vs Movistar KOI",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -2633,7 +3326,7 @@
       "description_en": "Worlds · 2026 · G2 Esports vs LOS",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -2686,7 +3379,7 @@
       "description_en": "Worlds · 2026 · LYON vs Karmine Corp",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -2739,7 +3432,7 @@
       "description_en": "Worlds · 2026 · Invictus Gaming vs Team Secret Whales",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -2792,7 +3485,7 @@
       "description_en": "Worlds · 2026 · Hanwha Life Esports vs Gen.G",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -2845,7 +3538,7 @@
       "description_en": "Worlds · 2026 · Dplus KIA vs T1",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -2898,7 +3591,7 @@
       "description_en": "Worlds · 2026 · Team Liquid vs Bilibili Gaming",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -2951,7 +3644,7 @@
       "description_en": "Worlds · 2026 · Hanwha Life Esports vs Invictus Gaming",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -3004,7 +3697,7 @@
       "description_en": "Worlds · 2026 · Top Esports vs G2 Esports",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -3057,7 +3750,7 @@
       "description_en": "Worlds · 2026 · Dplus KIA vs Movistar KOI",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -3110,7 +3803,7 @@
       "description_en": "Worlds · 2026 · Gen.G vs LYON",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -3163,7 +3856,7 @@
       "description_en": "Worlds · 2026 · T1 vs CTBC Flying Oyster",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -3216,7 +3909,7 @@
       "description_en": "Worlds · 2026 · Karmine Corp vs Bilibili Gaming",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -3269,7 +3962,7 @@
       "description_en": "Worlds · 2026 · LOS vs Team Secret Whales",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -3322,7 +4015,7 @@
       "description_en": "Worlds · 2026 · Team Liquid vs Anyone's Legend",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -3375,7 +4068,7 @@
       "description_en": "Worlds · 2026 · Movistar KOI vs T1",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -3428,7 +4121,7 @@
       "description_en": "Worlds · 2026 · Invictus Gaming vs LYON",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -3481,7 +4174,7 @@
       "description_en": "Worlds · 2026 · Karmine Corp vs CTBC Flying Oyster",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -3534,7 +4227,7 @@
       "description_en": "Worlds · 2026 · Top Esports vs Bilibili Gaming",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -3587,7 +4280,7 @@
       "description_en": "Worlds · 2026 · Team Liquid vs LOS",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -3640,7 +4333,7 @@
       "description_en": "Worlds · 2026 · Hanwha Life Esports vs G2 Esports",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -3693,7 +4386,7 @@
       "description_en": "Worlds · 2026 · Karmine Corp vs Movistar KOI",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -3746,7 +4439,7 @@
       "description_en": "Worlds · 2026 · LOS vs LYON",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -3799,7 +4492,7 @@
       "description_en": "Worlds · 2026 · Hanwha Life Esports vs Bilibili Gaming",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -3852,7 +4545,7 @@
       "description_en": "Worlds · 2026 · Top Esports vs Invictus Gaming",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -3889,6 +4582,18 @@
         "Stage": "Playoffs",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "22048",
+        "panda_match_id": "1711018",
+        "lane": "upper",
+        "round_key": "quarterfinal",
+        "round_order": 0,
+        "slot_index": 3,
+        "label": "八强 4",
+        "label_en": "Quarterfinal 4",
+        "label_zh": "八强 4",
+        "previous_matches": []
       }
     },
     {
@@ -3905,7 +4610,7 @@
       "description_en": "Worlds · 2026 · Gen.G vs LYON",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -3942,6 +4647,18 @@
         "Stage": "Playoffs",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "22048",
+        "panda_match_id": "1711017",
+        "lane": "upper",
+        "round_key": "quarterfinal",
+        "round_order": 0,
+        "slot_index": 2,
+        "label": "八强 3",
+        "label_en": "Quarterfinal 3",
+        "label_zh": "八强 3",
+        "previous_matches": []
       }
     },
     {
@@ -3958,7 +4675,7 @@
       "description_en": "Worlds · 2026 · Dplus KIA vs Bilibili Gaming",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -3995,6 +4712,18 @@
         "Stage": "Playoffs",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "22048",
+        "panda_match_id": "1711013",
+        "lane": "upper",
+        "round_key": "quarterfinal",
+        "round_order": 0,
+        "slot_index": 0,
+        "label": "八强 1",
+        "label_en": "Quarterfinal 1",
+        "label_zh": "八强 1",
+        "previous_matches": []
       }
     },
     {
@@ -4011,7 +4740,7 @@
       "description_en": "Worlds · 2026 · Karmine Corp vs T1",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -4048,6 +4777,18 @@
         "Stage": "Playoffs",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "22048",
+        "panda_match_id": "1711016",
+        "lane": "upper",
+        "round_key": "quarterfinal",
+        "round_order": 0,
+        "slot_index": 1,
+        "label": "八强 2",
+        "label_en": "Quarterfinal 2",
+        "label_zh": "八强 2",
+        "previous_matches": []
       }
     },
     {
@@ -4064,7 +4805,7 @@
       "description_en": "Worlds · 2026 · Invictus Gaming vs Gen.G",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -4101,6 +4842,27 @@
         "Stage": "Playoffs",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "22048",
+        "panda_match_id": "1711020",
+        "lane": "upper",
+        "round_key": "semifinal",
+        "round_order": 1,
+        "slot_index": 1,
+        "label": "四强 2",
+        "label_en": "Semifinal 2",
+        "label_zh": "四强 2",
+        "previous_matches": [
+          {
+            "panda_match_id": "1711017",
+            "type": "winner"
+          },
+          {
+            "panda_match_id": "1711018",
+            "type": "winner"
+          }
+        ]
       }
     },
     {
@@ -4117,7 +4879,7 @@
       "description_en": "Worlds · 2026 · Bilibili Gaming vs T1",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -4154,6 +4916,27 @@
         "Stage": "Playoffs",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "22048",
+        "panda_match_id": "1711019",
+        "lane": "upper",
+        "round_key": "semifinal",
+        "round_order": 1,
+        "slot_index": 0,
+        "label": "四强 1",
+        "label_en": "Semifinal 1",
+        "label_zh": "四强 1",
+        "previous_matches": [
+          {
+            "panda_match_id": "1711016",
+            "type": "winner"
+          },
+          {
+            "panda_match_id": "1711013",
+            "type": "winner"
+          }
+        ]
       }
     },
     {
@@ -4170,7 +4953,7 @@
       "description_en": "Worlds · 2026 · Bilibili Gaming vs Gen.G",
       "url": "https://lolesports.com/",
       "status": "completed",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-01",
       "verified_by": "auto",
       "teams": {
         "away": {
@@ -4207,8 +4990,29 @@
         "Stage": "Playoffs",
         "Format": "BO5",
         "Source": "PandaScore"
+      },
+      "bracket": {
+        "tournament_id": "22048",
+        "panda_match_id": "1711021",
+        "lane": "grand",
+        "round_key": "grand_final",
+        "round_order": 0,
+        "slot_index": 0,
+        "label": "总决赛",
+        "label_en": "Grand Final",
+        "label_zh": "总决赛",
+        "previous_matches": [
+          {
+            "panda_match_id": "1711020",
+            "type": "winner"
+          },
+          {
+            "panda_match_id": "1711019",
+            "type": "winner"
+          }
+        ]
       }
     }
   ],
-  "last_updated": "2026-11-15"
+  "last_updated": "2026-12-01"
 }
