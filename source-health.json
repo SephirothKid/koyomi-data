@@ -105,8 +105,7 @@
     "csl": {
       "category": "sports",
       "checked_at": "2026-12-02",
-      "outcome": "skipped",
-      "last_error": "fetch failed: https://api.cfl-china.cn/frontweb/api/tournaments?competition_code=CSL (fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 117.59.168.25:443, 117.59.168.30:443, 117.59.168.29:443, 117.59.168.28:443, 117.59.168.27:443, 117.59.168.24:443, 117.59.168.23:443, 117.59.168.26:443, timeout: 10000ms)); fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 117.59.168.25:443, 117.59.168.30:443, 117.59.168.29:443, 117.59.168.28:443, 117.59.168.27:443, 117.59.168.24:443, 117.59.168.23:443, 117.59.168.26:443, timeout: 10000ms)"
+      "outcome": "unchanged"
     },
     "epl": {
       "category": "sports",
@@ -116,7 +115,7 @@
     "f1": {
       "category": "sports",
       "checked_at": "2026-12-02",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "laliga": {
       "category": "sports",
@@ -131,7 +130,7 @@
     "nba": {
       "category": "sports",
       "checked_at": "2026-12-02",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "seriea": {
       "category": "sports",
@@ -441,7 +440,7 @@
     "ittf-majors": {
       "category": "sports",
       "checked_at": "2026-12-02",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "wtt": {
       "category": "sports",
@@ -532,7 +531,7 @@
     "snooker-uk-championship": {
       "category": "sports",
       "checked_at": "2026-12-02",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "snooker-world-championship": {
       "category": "sports",
