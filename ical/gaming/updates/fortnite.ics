@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Koyomi Cast//fortnite//EN
+URL:https://koyomi.cast/sources/fortnite
+NAME:堡垒之夜
+X-WR-CALNAME:堡垒之夜
+X-WR-CALDESC:《堡垒之夜》全球服大逃杀章节与赛季上线、
+ 一次性直播活动及限时奖励。
+BEGIN:VEVENT
+UID:fortnite-fortnite-2026-out-of-time-chapter-finale-event-login-reward@k
+ oyomi.cast
+SEQUENCE:0
+DTSTAMP:20261202T000000Z
+DTSTART:20261205T140000Z
+DTEND:20261205T200000Z
+SUMMARY:堡垒之夜 · Out of Time 登录奖励
+DESCRIPTION:在活动时段登录游戏获取官方公告所列奖励。\n
+ \n阶段: login-reward\n类型: activity\n官方来源: Out of Time Chapte
+ r Finale Event | December 5\n\n来源: https://www.fortnite.com/news/out-o
+ f-time-chapter-finale-event-or-december-5
+CATEGORIES:堡垒之夜
+URL;VALUE=URI:https://www.fortnite.com/news/out-of-time-chapter-finale-eve
+ nt-or-december-5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fortnite-fortnite-2026-out-of-time-chapter-finale-event-twitch-drop@ko
+ yomi.cast
+SEQUENCE:0
+DTSTAMP:20261202T000000Z
+DTSTART:20261205T140000Z
+DTEND:20261207T140000Z
+SUMMARY:堡垒之夜 · Out of Time Twitch 掉宝
+DESCRIPTION:在活动时段观看符合条件的 Twitch 直播获取奖励
+ 。\n\n阶段: twitch-drop\n类型: activity\n官方来源: Out of Time Ch
+ apter Finale Event | December 5\n\n来源: https://www.fortnite.com/news/o
+ ut-of-time-chapter-finale-event-or-december-5
+CATEGORIES:堡垒之夜
+URL;VALUE=URI:https://www.fortnite.com/news/out-of-time-chapter-finale-eve
+ nt-or-december-5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fortnite-fortnite-2026-out-of-time-chapter-finale-event-live@koyomi.ca
+ st
+SEQUENCE:0
+DTSTAMP:20261202T000000Z
+DTSTART:20261205T190000Z
+SUMMARY:堡垒之夜 · Out of Time 直播活动
+DESCRIPTION:可在游戏内参与的一次性官方活动。\n\n阶段: li
+ ve\n类型: activity\n官方来源: Out of Time Chapter Finale Event | Dec
+ ember 5\n\n来源: https://www.fortnite.com/news/out-of-time-chapter-final
+ e-event-or-december-5
+CATEGORIES:堡垒之夜
+URL;VALUE=URI:https://www.fortnite.com/news/out-of-time-chapter-finale-eve
+ nt-or-december-5
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

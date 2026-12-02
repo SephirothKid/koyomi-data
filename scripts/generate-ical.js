@@ -12,6 +12,7 @@ const ICAL_DIR = join(ROOT, 'ical')
 const SEASONAL_FOOTBALL_SOURCE_IDS = new Set(['epl', 'bundesliga', 'laliga', 'seriea', 'ligue1', 'ucl', 'uel', 'uecl'])
 const TEAM_CALENDAR_SOURCE_IDS = new Set(['nba', 'cba', 'epl', 'csl', 'bundesliga', 'laliga', 'seriea', 'ligue1', 'ucl', 'uel', 'uecl', 'worldcup-qualifiers-afc'])
 const DEFAULT_TIMEZONE = 'Asia/Shanghai'
+const INTERNATIONAL_SCHEDULE_IDS = new Set(['fortnite', 'pokemon-go', 'world-marathon-majors'])
 const LEGACY_ICAL_ALIASES = {
   f1: [{ id: 'f1-2026' }],
   worldcup: [{ id: 'worldcup-2026', eventIdForUid: legacyWorldcupEventId }],
@@ -70,6 +71,7 @@ const SUBCATEGORY_MAP = {
   'xiamen-marathon': 'running',
   'guangzhou-marathon': 'running',
   'hangzhou-marathon': 'running',
+  'world-marathon-majors': 'running',
   // esports (gaming)
   'cs2-tournaments': 'esports',
   lpl: 'esports',
@@ -93,6 +95,8 @@ const SUBCATEGORY_MAP = {
   'infinity-nikki': 'gacha',
   'nikke-cn': 'gacha',
   'final-fantasy-xiv': 'updates',
+  fortnite: 'updates',
+  'pokemon-go': 'updates',
   // platform (gaming)
   'epic-free': 'platform',
   'pc-game-pass': 'platform',
@@ -567,13 +571,15 @@ function sourceDescription(source, isEn = false) {
 function createCalendar(source, events, options = {}) {
   const isEn = options.lang === 'en'
   const isPsPlus = isPsPlusSource(source.id)
+  const internationalSchedule = INTERNATIONAL_SCHEDULE_IDS.has(source.id)
+  const serializeInUtc = isPsPlus || internationalSchedule
   const calendarTimezone = source.timezone ?? events.find(event => event.timezone)?.timezone ?? DEFAULT_TIMEZONE
   const cal = ical({
     name: options.name ?? sourceName(source, isEn),
     description: options.description ?? sourceDescription(source, isEn) ?? '',
     prodId: { company: 'Koyomi Cast', product: options.productId ?? source.id },
     url: options.url ?? `https://koyomi.cast/sources/${source.id}`,
-    timezone: isPsPlus ? null : calendarTimezone,
+    timezone: serializeInUtc ? null : calendarTimezone,
   })
 
   for (const event of events) {
@@ -588,13 +594,13 @@ function createCalendar(source, events, options = {}) {
     const ffxivDeadline = source.id === 'final-fantasy-xiv' && event.game?.source_kind === 'activity'
       && Boolean(event.end_time ?? event.endTime)
     const hasTime = isTimedEvent(event)
-    const useUtc = isPsPlus && hasTime
+    const useUtc = serializeInUtc && hasTime
 
     const start = wallClockDateTime(event.date, event.time)
     let end
 
     if (hasTime) {
-      const startOnly = (event.game || event.scopeOnly || event.details?.snooker_match_id || source.id === 'worldcup-qualifiers-afc' || source.id === 'vct-cn'
+      const startOnly = (internationalSchedule || event.game || event.scopeOnly || event.details?.snooker_match_id || source.id === 'worldcup-qualifiers-afc' || source.id === 'vct-cn'
         || (isPsPlus && event.type === 'deadline'))
         && !event.end_date && !event.endDate && !event.end_time && !event.endTime
       end = startOnly ? null : inferTimeKind(event) === 'datetime_range'
@@ -682,7 +688,7 @@ function createCalendar(source, events, options = {}) {
       id: `${options.productId ?? source.id}-${options.eventIdForUid?.(event) ?? event.id}@koyomi.cast`,
       start: useUtc ? wallTimeToUtc(start, tz) : start,
       end: useUtc && end ? wallTimeToUtc(end, tz) : end,
-      stamp: isPsPlus ? stampForEvent(event).toJSDate() : stampForEvent(event),
+      stamp: serializeInUtc ? stampForEvent(event).toJSDate() : stampForEvent(event),
       allDay: !hasTime,
       timezone: hasTime && !useUtc && tz !== 'UTC' ? tz : null,
       summary,

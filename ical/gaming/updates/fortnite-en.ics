@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Koyomi Cast//fortnite//EN
+URL:https://koyomi.cast/sources/fortnite
+NAME:Fortnite
+X-WR-CALNAME:Fortnite
+X-WR-CALDESC:Fortnite Battle Royale chapter and season launches, live even
+ ts, and limited-time rewards worldwide.
+BEGIN:VEVENT
+UID:fortnite-fortnite-2026-out-of-time-chapter-finale-event-login-reward@k
+ oyomi.cast
+SEQUENCE:0
+DTSTAMP:20261202T000000Z
+DTSTART:20261205T140000Z
+DTEND:20261205T200000Z
+SUMMARY:Fortnite · Out of Time login rewards
+DESCRIPTION:Log in during the reward window to earn the announced rewards.
+ \n\nPhase: login-reward\nType: activity\nOfficial source: Out of Time Chap
+ ter Finale Event | December 5\n\nSource: https://www.fortnite.com/news/out
+ -of-time-chapter-finale-event-or-december-5
+CATEGORIES:Fortnite
+URL;VALUE=URI:https://www.fortnite.com/news/out-of-time-chapter-finale-eve
+ nt-or-december-5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fortnite-fortnite-2026-out-of-time-chapter-finale-event-twitch-drop@ko
+ yomi.cast
+SEQUENCE:0
+DTSTAMP:20261202T000000Z
+DTSTART:20261205T140000Z
+DTEND:20261207T140000Z
+SUMMARY:Fortnite · Out of Time Twitch Drop
+DESCRIPTION:Watch an eligible stream on Twitch during the reward window.\n
+ \nPhase: twitch-drop\nType: activity\nOfficial source: Out of Time Chapter
+  Finale Event | December 5\n\nSource: https://www.fortnite.com/news/out-of
+ -time-chapter-finale-event-or-december-5
+CATEGORIES:Fortnite
+URL;VALUE=URI:https://www.fortnite.com/news/out-of-time-chapter-finale-eve
+ nt-or-december-5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fortnite-fortnite-2026-out-of-time-chapter-finale-event-live@koyomi.ca
+ st
+SEQUENCE:0
+DTSTAMP:20261202T000000Z
+DTSTART:20261205T190000Z
+SUMMARY:Fortnite · Out of Time live event
+DESCRIPTION:A one-time event to join in Fortnite.\n\nPhase: live\nType: ac
+ tivity\nOfficial source: Out of Time Chapter Finale Event | December 5\n\n
+ Source: https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-
+ december-5
+CATEGORIES:Fortnite
+URL;VALUE=URI:https://www.fortnite.com/news/out-of-time-chapter-finale-eve
+ nt-or-december-5
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
