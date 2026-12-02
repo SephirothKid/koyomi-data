@@ -14,8 +14,8 @@
     },
     "fgo": {
       "category": "gaming",
-      "checked_at": "2026-12-01",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-02",
+      "outcome": "updated"
     },
     "tw-public-holidays": {
       "category": "holidays",
@@ -105,17 +105,18 @@
     "csl": {
       "category": "sports",
       "checked_at": "2026-12-02",
-      "outcome": "unchanged"
+      "outcome": "skipped",
+      "last_error": "fetch failed: https://api.cfl-china.cn/frontweb/api/tournaments?competition_code=CSL (fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 117.59.168.25:443, 117.59.168.30:443, 117.59.168.29:443, 117.59.168.28:443, 117.59.168.27:443, 117.59.168.24:443, 117.59.168.23:443, 117.59.168.26:443, timeout: 10000ms)); fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 117.59.168.25:443, 117.59.168.30:443, 117.59.168.29:443, 117.59.168.28:443, 117.59.168.27:443, 117.59.168.24:443, 117.59.168.23:443, 117.59.168.26:443, timeout: 10000ms)"
     },
     "epl": {
       "category": "sports",
       "checked_at": "2026-12-02",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "f1": {
       "category": "sports",
       "checked_at": "2026-12-02",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "laliga": {
       "category": "sports",
@@ -179,31 +180,28 @@
     },
     "arknights": {
       "category": "gaming",
-      "checked_at": "2026-12-01",
+      "checked_at": "2026-12-02",
       "outcome": "unchanged"
     },
     "cs2-tournaments": {
       "category": "gaming",
-      "checked_at": "2026-11-28",
-      "outcome": "skipped",
-      "last_error": "HTTP 429: https://api.pandascore.co/tournaments/22269/brackets?page%5Bnumber%5D=1&page%5Bsize%5D=100"
+      "checked_at": "2026-12-02",
+      "outcome": "updated"
     },
     "epic-free": {
       "category": "gaming",
-      "checked_at": "2026-12-01",
+      "checked_at": "2026-12-02",
       "outcome": "unchanged"
     },
     "kpl": {
       "category": "gaming",
-      "checked_at": "2026-11-28",
-      "outcome": "skipped",
-      "last_error": "HTTP 429: https://api.pandascore.co/kog/leagues?page%5Bnumber%5D=1&page%5Bsize%5D=100"
+      "checked_at": "2026-12-02",
+      "outcome": "updated"
     },
     "lpl": {
       "category": "gaming",
-      "checked_at": "2026-11-28",
-      "outcome": "skipped",
-      "last_error": "HTTP 429: https://api.pandascore.co/lol/matches?filter%5Bleague_id%5D=294&range%5Bbegin_at%5D=2026-01-01%2C2099-12-31&page%5Bnumber%5D=1&page%5Bsize%5D=100&sort=begin_at"
+      "checked_at": "2026-12-02",
+      "outcome": "updated"
     },
     "console-showcases": {
       "category": "gaming",
@@ -212,35 +210,34 @@
     },
     "genshin-impact": {
       "category": "gaming",
-      "checked_at": "2026-12-01",
-      "outcome": "skipped",
-      "last_error": "fetch failed: https://act-api-takumi-static.mihoyo.com/content_v2_user/app/16471662a82d418a/getContentList?iAppId=43&iChanId=721&iPageSize=20&iPage=1&sLangKey=zh-cn (fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 103.43.210.194:443, 103.43.210.195:443, 103.43.210.198:443, 103.43.210.191:443, 103.43.210.196:443, 103.43.210.192:443, 103.43.210.197:443, 103.43.210.193:443, timeout: 10000ms)); fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 103.43.210.194:443, 103.43.210.195:443, 103.43.210.198:443, 103.43.210.191:443, 103.43.210.196:443, 103.43.210.192:443, 103.43.210.197:443, 103.43.210.193:443, timeout: 10000ms)"
+      "checked_at": "2026-12-02",
+      "outcome": "unchanged"
     },
     "honkai-star-rail": {
       "category": "gaming",
-      "checked_at": "2026-12-01",
-      "outcome": "skipped",
-      "last_error": "fetch failed: https://act-api-takumi-static.mihoyo.com/content_v2_user/app/1963de8dc19e461c/getContentList?iChanId=255&iPageSize=20&iPage=1&sLangKey=zh-cn (fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 103.43.210.198:443, 103.43.210.196:443, 103.43.210.195:443, 103.43.210.192:443, 103.43.210.197:443, 103.43.210.194:443, 103.43.210.191:443, 103.43.210.193:443, timeout: 10000ms)); fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 103.43.210.198:443, 103.43.210.196:443, 103.43.210.195:443, 103.43.210.192:443, 103.43.210.197:443, 103.43.210.194:443, 103.43.210.191:443, 103.43.210.193:443, timeout: 10000ms)"
+      "checked_at": "2026-12-02",
+      "outcome": "updated"
     },
     "zenless-zone-zero": {
       "category": "gaming",
-      "checked_at": "2026-12-01",
+      "checked_at": "2026-12-02",
       "outcome": "updated"
     },
     "rawg-releases": {
       "category": "gaming",
-      "checked_at": "2026-12-01",
+      "checked_at": "2026-12-02",
       "outcome": "updated"
     },
     "steam-sales": {
       "category": "gaming",
-      "checked_at": "2026-12-01",
+      "checked_at": "2026-12-02",
       "outcome": "unchanged"
     },
     "wuthering-waves": {
       "category": "gaming",
       "checked_at": "2026-12-01",
-      "outcome": "unchanged"
+      "outcome": "skipped",
+      "last_error": "fetch failed: https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/ArticleMenu.json (fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 103.43.210.196:443, 103.43.210.194:443, 103.43.210.198:443, 103.43.210.191:443, 103.43.210.197:443, 103.43.210.195:443, 103.43.210.192:443, 103.43.210.193:443, timeout: 10000ms)); fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 103.43.210.196:443, 103.43.210.194:443, 103.43.210.198:443, 103.43.210.191:443, 103.43.210.197:443, 103.43.210.195:443, 103.43.210.192:443, 103.43.210.193:443, timeout: 10000ms)"
     },
     "accounting-qualification": {
       "category": "exam",
@@ -411,18 +408,20 @@
     "dota2-esports": {
       "category": "gaming",
       "checked_at": "2026-12-01",
-      "outcome": "updated"
+      "outcome": "skipped",
+      "last_error": "HTTP 429: PandaScore /tournaments/21698/brackets"
     },
     "lol-international": {
       "category": "gaming",
       "checked_at": "2026-12-01",
-      "outcome": "updated"
+      "outcome": "skipped",
+      "last_error": "HTTP 429: PandaScore /lol/leagues"
     },
     "valorant-esports": {
       "category": "gaming",
       "checked_at": "2026-11-25",
       "outcome": "skipped",
-      "last_error": "HTTP 429: PandaScore /valorant/matches"
+      "last_error": "HTTP 429: PandaScore /valorant/leagues"
     },
     "mo-public-holidays": {
       "category": "holidays",
@@ -457,7 +456,7 @@
     "bwf-world-tour": {
       "category": "sports",
       "checked_at": "2026-12-02",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "motogp": {
       "category": "sports",
@@ -507,18 +506,18 @@
     },
     "final-fantasy-xiv": {
       "category": "gaming",
-      "checked_at": "2026-12-01",
+      "checked_at": "2026-12-02",
       "outcome": "unchanged"
     },
     "love-and-deepspace": {
       "category": "gaming",
-      "checked_at": "2026-12-01",
+      "checked_at": "2026-12-02",
       "outcome": "unchanged"
     },
     "reverse1999": {
       "category": "gaming",
-      "checked_at": "2026-12-01",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-02",
+      "outcome": "updated"
     },
     "worldcup-qualifiers-afc": {
       "category": "sports",
@@ -528,17 +527,17 @@
     "snooker-masters": {
       "category": "sports",
       "checked_at": "2026-12-02",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "snooker-uk-championship": {
       "category": "sports",
       "checked_at": "2026-12-02",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "snooker-world-championship": {
       "category": "sports",
       "checked_at": "2026-12-02",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "hkdse": {
       "category": "exam",
@@ -589,7 +588,7 @@
     },
     "ps-plus-jp": {
       "category": "gaming",
-      "checked_at": "2026-12-01",
+      "checked_at": "2026-12-02",
       "outcome": "updated"
     },
     "ps-plus-sg": {
@@ -612,37 +611,37 @@
     },
     "arknights-endfield": {
       "category": "gaming",
-      "checked_at": "2026-12-01",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-02",
+      "outcome": "updated"
     },
     "infinity-nikki": {
       "category": "gaming",
-      "checked_at": "2026-12-01",
+      "checked_at": "2026-12-02",
       "outcome": "unchanged"
     },
     "neverness-to-everness": {
       "category": "gaming",
-      "checked_at": "2026-12-01",
+      "checked_at": "2026-12-02",
       "outcome": "unchanged"
     },
     "nikke-cn": {
       "category": "gaming",
-      "checked_at": "2026-12-01",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-02",
+      "outcome": "updated"
     },
     "honkai-impact-3rd": {
       "category": "gaming",
-      "checked_at": "2026-12-01",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-02",
+      "outcome": "updated"
     },
     "pc-game-pass": {
       "category": "gaming",
-      "checked_at": "2026-12-01",
+      "checked_at": "2026-12-02",
       "outcome": "updated"
     },
     "vct-cn": {
       "category": "gaming",
-      "checked_at": "2026-12-01",
+      "checked_at": "2026-12-02",
       "outcome": "unchanged"
     }
   }

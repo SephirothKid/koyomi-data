@@ -173,23 +173,23 @@
       "description_en": "Tony Hawk's™ Pro Skater™ 3 + 4, DRAGON BALL XENOVERSE 2, BLEACH Rebirth of Souls",
       "url": "https://blog.ja.playstation.com/2026/11/26/20261126-psplus-freeplay-o/",
       "status": "completed",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-02",
       "verified_by": "official"
     },
     {
       "id": "ps-plus-jp-2026-m12-claim-deadline",
       "name": "12 月游戏领取截止",
       "name_en": "December monthly games claim deadline",
-      "date": "2027-01-04",
+      "date": "2027-01-05",
       "timezone": "Asia/Tokyo",
-      "time_kind": "date",
+      "time_kind": "datetime",
       "type": "deadline",
       "year": 2026,
       "description": "Tony Hawk's™ Pro Skater™ 3 + 4、DRAGON BALL XENOVERSE 2、BLEACH Rebirth of Souls",
       "description_en": "Tony Hawk's™ Pro Skater™ 3 + 4, DRAGON BALL XENOVERSE 2, BLEACH Rebirth of Souls",
       "url": "https://blog.ja.playstation.com/2026/11/26/20261126-psplus-freeplay-o/",
       "status": "confirmed",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-02",
       "verified_by": "official",
       "games": [
         {
@@ -200,6 +200,9 @@
             "PS4"
           ],
           "source_url": "https://www.playstation.com/ja-jp/games/tony-hawks-pro-skater-3-4/",
+          "provider": "playstation-store",
+          "provider_id": "UP0002-PPSA18010_00-TH34RSTNDBUNDL01",
+          "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2100/5a082446577b5f38ca04bf9bac67726fcbe0bc61baf6de7b.png",
           "title_zh": "Tony Hawk's™ Pro Skater™ 3 + 4",
           "title_en": "Tony Hawk's™ Pro Skater™ 3 + 4"
         },
@@ -211,6 +214,9 @@
             "PS4"
           ],
           "source_url": "https://www.playstation.com/ja-jp/games/dragon-ball-xenoverse-2/",
+          "provider": "playstation-store",
+          "provider_id": "JP0700-PPSA08583_00-DRAGONBALLXV2002",
+          "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202401/1610/ad230c5f336d73e8dd05db5c6a33f597a1b4d260d65502aa.jpg",
           "title_zh": "DRAGON BALL XENOVERSE 2",
           "title_en": "DRAGON BALL XENOVERSE 2"
         },
@@ -228,8 +234,9 @@
           "title_zh": "BLEACH Rebirth of Souls",
           "title_en": "BLEACH Rebirth of Souls"
         }
-      ]
+      ],
+      "time": "09:00"
     }
   ],
-  "last_updated": "2026-12-01"
+  "last_updated": "2026-12-02"
 }
