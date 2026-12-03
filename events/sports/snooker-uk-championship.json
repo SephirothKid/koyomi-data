@@ -1195,7 +1195,7 @@
       "type": "event",
       "year": 2026,
       "season_label": "2026-27",
-      "status": "confirmed",
+      "status": "completed",
       "description": "斯诺克英锦赛 · Round 2 · 11 局制。官网当前排期，多节比赛以本节时间为准。",
       "description_en": "Snooker UK Championship · Round 2 · Best of 11. Current official schedule; multi-session matches show the published session time.",
       "url": "https://www.wst.tv/match-centre/a25a93c1-4109-475b-9cd0-3901e90a2f92",
@@ -1217,7 +1217,7 @@
       "type": "event",
       "year": 2026,
       "season_label": "2026-27",
-      "status": "confirmed",
+      "status": "completed",
       "description": "斯诺克英锦赛 · Round 2 · 11 局制。官网当前排期，多节比赛以本节时间为准。",
       "description_en": "Snooker UK Championship · Round 2 · Best of 11. Current official schedule; multi-session matches show the published session time.",
       "url": "https://www.wst.tv/match-centre/f16e03bf-5cae-4aaf-824b-a59b9c85b095",
@@ -1296,8 +1296,8 @@
     },
     {
       "id": "snooker-uk-championship-match-e94de22f-6884-4092-a769-be50716486cb",
-      "name": "Winner of Match 19 vs Ronnie O'Sullivan",
-      "name_en": "Winner of Match 19 vs Ronnie O'Sullivan",
+      "name": "Judd Trump vs Ronnie O'Sullivan",
+      "name_en": "Judd Trump vs Ronnie O'Sullivan",
       "date": "2026-12-04",
       "time": "13:00",
       "timezone": "Etc/UTC",
@@ -1318,8 +1318,8 @@
     },
     {
       "id": "snooker-uk-championship-match-a189a2c2-cd27-43f3-9184-24229a64f68c",
-      "name": "Shaun Murphy vs Winner of Match 24",
-      "name_en": "Shaun Murphy vs Winner of Match 24",
+      "name": "Shaun Murphy vs Wu Yize",
+      "name_en": "Shaun Murphy vs Wu Yize",
       "date": "2026-12-04",
       "time": "19:00",
       "timezone": "Etc/UTC",
@@ -2516,10 +2516,10 @@
             "name": "Joe O'Connor",
             "country": "ENG"
           },
-          "homeScore": 4,
+          "homeScore": 6,
           "awayScore": 2,
           "frames": 11,
-          "status": "Live",
+          "status": "Completed",
           "start": "2026-12-03T13:00:00Z",
           "homeFrom": 5,
           "awayFrom": 6
@@ -2538,10 +2538,10 @@
             "name": "Wu Yize",
             "country": "CHN"
           },
-          "homeScore": 4,
-          "awayScore": 3,
+          "homeScore": 5,
+          "awayScore": 6,
           "frames": 11,
-          "status": "Live",
+          "status": "Completed",
           "start": "2026-12-03T13:00:00Z",
           "homeFrom": 15,
           "awayFrom": 16
@@ -2561,9 +2561,9 @@
             "country": "SCT"
           },
           "homeScore": 0,
-          "awayScore": 0,
+          "awayScore": 2,
           "frames": 11,
-          "status": "Scheduled",
+          "status": "Live",
           "start": "2026-12-03T19:00:00Z",
           "homeFrom": 11,
           "awayFrom": 12
@@ -2583,9 +2583,9 @@
             "country": "CHN"
           },
           "homeScore": 0,
-          "awayScore": 0,
+          "awayScore": 2,
           "frames": 11,
-          "status": "Scheduled",
+          "status": "Live",
           "start": "2026-12-03T19:00:00Z",
           "homeFrom": 9,
           "awayFrom": 10
@@ -2617,9 +2617,9 @@
           "fixture": 26,
           "round": "Quarter Finals",
           "home": {
-            "id": null,
-            "name": "Winner of Match 19",
-            "country": ""
+            "id": "e2f3cfe7-6138-4ce6-b1dc-77dcc1d0a65f",
+            "name": "Judd Trump",
+            "country": "ENG"
           },
           "away": {
             "id": "226c7294-655e-4925-bcde-17330ddfc438",
@@ -2644,9 +2644,9 @@
             "country": "ENG"
           },
           "away": {
-            "id": null,
-            "name": "Winner of Match 24",
-            "country": ""
+            "id": "d935d534-e696-4292-b773-e9b8efee1ea7",
+            "name": "Wu Yize",
+            "country": "CHN"
           },
           "homeScore": 0,
           "awayScore": 0,
