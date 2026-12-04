@@ -97,7 +97,83 @@
           "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202505/1214/39dbb65f6a8bc2ab1f71271b3403f5df6f8f3f0879a299da.png"
         }
       ]
+    },
+    {
+      "id": "ps-plus-us-2026-m12-claim-opens",
+      "name": "12 月游戏开放领取",
+      "name_en": "December monthly games available",
+      "date": "2026-12-01",
+      "timezone": "America/Los_Angeles",
+      "time_kind": "date",
+      "type": "event",
+      "year": 2026,
+      "description": "Tony Hawk’s Pro Skater 3+4 - Cross-Gen Edition、Dragon Ball Xenoverse 2、Amnesia: The Bunker",
+      "description_en": "Tony Hawk’s Pro Skater 3+4 - Cross-Gen Edition, Dragon Ball Xenoverse 2, Amnesia: The Bunker",
+      "url": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/",
+      "status": "completed",
+      "last_verified": "2026-12-04",
+      "verified_by": "official"
+    },
+    {
+      "id": "ps-plus-us-2026-m12-claim-deadline",
+      "name": "12 月游戏领取截止",
+      "name_en": "December monthly games claim deadline",
+      "date": "2027-01-05",
+      "time": "09:00",
+      "timezone": "America/Los_Angeles",
+      "time_kind": "datetime",
+      "type": "deadline",
+      "year": 2026,
+      "description": "Tony Hawk’s Pro Skater 3+4 - Cross-Gen Edition、Dragon Ball Xenoverse 2、Amnesia: The Bunker",
+      "description_en": "Tony Hawk’s Pro Skater 3+4 - Cross-Gen Edition, Dragon Ball Xenoverse 2, Amnesia: The Bunker",
+      "url": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/",
+      "status": "confirmed",
+      "last_verified": "2026-12-04",
+      "verified_by": "official",
+      "games": [
+        {
+          "title": "Tony Hawk’s Pro Skater 3+4 - Cross-Gen Edition",
+          "title_zh": "Tony Hawk’s Pro Skater 3+4 - Cross-Gen Edition",
+          "title_en": "Tony Hawk’s Pro Skater 3+4 - Cross-Gen Edition",
+          "source_url": "https://www.playstation.com/en-us/games/tony-hawks-pro-skater-3-4/",
+          "platforms": [
+            "PS5",
+            "PS4"
+          ],
+          "provider": "playstation-store",
+          "provider_id": "UP0002-PPSA18010_00-TH34RSTNDBUNDL01",
+          "store_url": "https://store.playstation.com/en-us/product/UP0002-PPSA18010_00-TH34RSTNDBUNDL01",
+          "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2100/5a082446577b5f38ca04bf9bac67726fcbe0bc61baf6de7b.png"
+        },
+        {
+          "title": "Dragon Ball Xenoverse 2",
+          "title_zh": "Dragon Ball Xenoverse 2",
+          "title_en": "Dragon Ball Xenoverse 2",
+          "source_url": "https://www.playstation.com/en-us/games/dragon-ball-xenoverse-2/",
+          "platforms": [
+            "PS5",
+            "PS4"
+          ],
+          "provider": "playstation-store",
+          "provider_id": "UP0700-PPSA08587_00-DRAGONBALLXV2002",
+          "store_url": "https://store.playstation.com/en-us/product/UP0700-PPSA08587_00-DRAGONBALLXV2002",
+          "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202312/2208/8991b0b43cdfcd2f2ca05d414664908d72ddfb628b497d49.png"
+        },
+        {
+          "title": "Amnesia: The Bunker",
+          "title_zh": "Amnesia: The Bunker",
+          "title_en": "Amnesia: The Bunker",
+          "source_url": "https://www.playstation.com/en-us/games/amnesia-the-bunker/",
+          "platforms": [
+            "PS4"
+          ],
+          "provider": "playstation-store",
+          "provider_id": "UP1192-CUSA40994_00-AMNESIATHEBUNKER",
+          "store_url": "https://store.playstation.com/en-us/product/UP1192-CUSA40994_00-AMNESIATHEBUNKER",
+          "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202305/1613/38a4a734f538390a9a441a1d6a3ffbc801ec905f25c1f126.jpg"
+        }
+      ]
     }
   ],
-  "last_updated": "2026-11-24"
+  "last_updated": "2026-12-04"
 }

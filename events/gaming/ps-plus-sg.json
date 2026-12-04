@@ -97,7 +97,84 @@
           "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202505/1214/39dbb65f6a8bc2ab1f71271b3403f5df6f8f3f0879a299da.png"
         }
       ]
+    },
+    {
+      "id": "ps-plus-sg-2026-m12-claim-opens",
+      "name": "12 月游戏开放领取",
+      "name_en": "December monthly games available",
+      "date": "2026-12-01",
+      "timezone": "Asia/Singapore",
+      "time_kind": "date",
+      "type": "event",
+      "year": 2026,
+      "description": "Tony Hawk’s Pro Skater 3+4 - Cross-Gen Edition、Dragon Ball Xenoverse 2、Hello Neighbor",
+      "description_en": "Tony Hawk’s Pro Skater 3+4 - Cross-Gen Edition, Dragon Ball Xenoverse 2, Hello Neighbor",
+      "url": "https://blog.zh-hant.playstation.com/2026/11/26/20261126-psplus/",
+      "status": "completed",
+      "last_verified": "2026-12-04",
+      "verified_by": "official"
+    },
+    {
+      "id": "ps-plus-sg-2026-m12-claim-deadline",
+      "name": "12 月游戏领取截止",
+      "name_en": "December monthly games claim deadline",
+      "date": "2027-01-05",
+      "time": "08:00",
+      "timezone": "Asia/Singapore",
+      "time_kind": "datetime",
+      "type": "deadline",
+      "year": 2026,
+      "description": "Tony Hawk’s Pro Skater 3+4 - Cross-Gen Edition、Dragon Ball Xenoverse 2、Hello Neighbor",
+      "description_en": "Tony Hawk’s Pro Skater 3+4 - Cross-Gen Edition, Dragon Ball Xenoverse 2, Hello Neighbor",
+      "url": "https://blog.zh-hant.playstation.com/2026/11/26/20261126-psplus/",
+      "status": "confirmed",
+      "last_verified": "2026-12-04",
+      "verified_by": "official",
+      "games": [
+        {
+          "title": "Tony Hawk’s Pro Skater 3+4 - Cross-Gen Edition",
+          "title_zh": "Tony Hawk’s Pro Skater 3+4 - Cross-Gen Edition",
+          "title_en": "Tony Hawk’s Pro Skater 3+4 - Cross-Gen Edition",
+          "source_url": "https://www.playstation.com/en-sg/games/tony-hawks-pro-skater-3-4/",
+          "platforms": [
+            "PS5",
+            "PS4"
+          ],
+          "provider": "playstation-store",
+          "provider_id": "UP0002-PPSA18010_00-TH34RSTNDBUNDL01",
+          "store_url": "https://store.playstation.com/en-sg/product/UP0002-PPSA18010_00-TH34RSTNDBUNDL01",
+          "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2100/5a082446577b5f38ca04bf9bac67726fcbe0bc61baf6de7b.png"
+        },
+        {
+          "title": "Dragon Ball Xenoverse 2",
+          "title_zh": "Dragon Ball Xenoverse 2",
+          "title_en": "Dragon Ball Xenoverse 2",
+          "source_url": "https://www.playstation.com/en-sg/games/dragon-ball-xenoverse-2/",
+          "platforms": [
+            "PS5",
+            "PS4"
+          ],
+          "provider": "playstation-store",
+          "provider_id": "EP0700-PPSA08586_00-DRAGONBALLXV2002",
+          "store_url": "https://store.playstation.com/en-sg/product/EP0700-PPSA08586_00-DRAGONBALLXV2002",
+          "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202312/2115/3ac50f394d24bd8d5af5650eef32fcc1654166d30e3a3216.jpg"
+        },
+        {
+          "title": "Hello Neighbor",
+          "title_zh": "Hello Neighbor",
+          "title_en": "Hello Neighbor",
+          "source_url": "https://www.playstation.com/en-sg/games/hello-neighbor/",
+          "platforms": [
+            "PS5",
+            "PS4"
+          ],
+          "provider": "playstation-store",
+          "provider_id": "EP0096-PPSA35154_00-HNREMASTERED0000",
+          "store_url": "https://store.playstation.com/en-sg/product/EP0096-PPSA35154_00-HNREMASTERED0000",
+          "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202603/1811/e4ac1f4c7e03c7c863c84d91ab8e3a6ac764de5ecd6f74df.jpg"
+        }
+      ]
     }
   ],
-  "last_updated": "2026-11-24"
+  "last_updated": "2026-12-04"
 }
