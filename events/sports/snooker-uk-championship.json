@@ -1305,7 +1305,7 @@
       "type": "event",
       "year": 2026,
       "season_label": "2026-27",
-      "status": "confirmed",
+      "status": "completed",
       "description": "斯诺克英锦赛 · Quarter Finals · 11 局制。官网当前排期，多节比赛以本节时间为准。",
       "description_en": "Snooker UK Championship · Quarter Finals · Best of 11. Current official schedule; multi-session matches show the published session time.",
       "url": "https://www.wst.tv/match-centre/e94de22f-6884-4092-a769-be50716486cb",
@@ -1358,6 +1358,50 @@
       "details": {
         "snooker_tournament_id": "0927fcad-18aa-4b62-bea9-2fdf915d15f5",
         "snooker_match_id": "c33bc62e-1eec-42a1-af5d-c33e98b6e648"
+      }
+    },
+    {
+      "id": "snooker-uk-championship-match-a00b08bf-c47e-4ac3-8ed3-15ac997a7609",
+      "name": "Chang Bingyu vs Judd Trump",
+      "name_en": "Chang Bingyu vs Judd Trump",
+      "date": "2026-12-05",
+      "time": "13:00",
+      "timezone": "Etc/UTC",
+      "time_kind": "datetime",
+      "type": "event",
+      "year": 2026,
+      "season_label": "2026-27",
+      "status": "confirmed",
+      "description": "斯诺克英锦赛 · Semi Finals · 11 局制。官网当前排期，多节比赛以本节时间为准。",
+      "description_en": "Snooker UK Championship · Semi Finals · Best of 11. Current official schedule; multi-session matches show the published session time.",
+      "url": "https://www.wst.tv/match-centre/a00b08bf-c47e-4ac3-8ed3-15ac997a7609",
+      "last_verified": "2026-12-04",
+      "verified_by": "official",
+      "details": {
+        "snooker_tournament_id": "0927fcad-18aa-4b62-bea9-2fdf915d15f5",
+        "snooker_match_id": "a00b08bf-c47e-4ac3-8ed3-15ac997a7609"
+      }
+    },
+    {
+      "id": "snooker-uk-championship-match-78455e27-a2cc-405a-aff0-3ff94804b243",
+      "name": "Winner of Match 27 vs Winner of Match 28",
+      "name_en": "Winner of Match 27 vs Winner of Match 28",
+      "date": "2026-12-05",
+      "time": "19:00",
+      "timezone": "Etc/UTC",
+      "time_kind": "datetime",
+      "type": "event",
+      "year": 2026,
+      "season_label": "2026-27",
+      "status": "confirmed",
+      "description": "斯诺克英锦赛 · Semi Finals · 11 局制。官网当前排期，多节比赛以本节时间为准。",
+      "description_en": "Snooker UK Championship · Semi Finals · Best of 11. Current official schedule; multi-session matches show the published session time.",
+      "url": "https://www.wst.tv/match-centre/78455e27-a2cc-405a-aff0-3ff94804b243",
+      "last_verified": "2026-12-04",
+      "verified_by": "official",
+      "details": {
+        "snooker_tournament_id": "0927fcad-18aa-4b62-bea9-2fdf915d15f5",
+        "snooker_match_id": "78455e27-a2cc-405a-aff0-3ff94804b243"
       }
     }
   ],
@@ -2239,28 +2283,6 @@
           "awayFrom": null
         },
         {
-          "id": "977a283c-a81d-4e68-8433-79ca6760f294",
-          "fixture": 15,
-          "round": "Round 1",
-          "home": {
-            "id": "c796b82d-1040-422d-b27d-9249310b99a3",
-            "name": "Ali Carter",
-            "country": "ENG"
-          },
-          "away": {
-            "id": "3ff06750-8c3c-456c-8fac-58209b6f679e",
-            "name": "Ding Junhui",
-            "country": "CHN"
-          },
-          "homeScore": 5,
-          "awayScore": 6,
-          "frames": 11,
-          "status": "Completed",
-          "start": "2026-11-30T13:00:00Z",
-          "homeFrom": null,
-          "awayFrom": null
-        },
-        {
           "id": "e346af98-9b26-42a6-ba39-2359ce79e95b",
           "fixture": 16,
           "round": "Round 1",
@@ -2283,24 +2305,24 @@
           "awayFrom": null
         },
         {
-          "id": "7eb430c2-d625-4864-9851-6331d50d5f57",
-          "fixture": 13,
+          "id": "977a283c-a81d-4e68-8433-79ca6760f294",
+          "fixture": 15,
           "round": "Round 1",
           "home": {
-            "id": "03fe92d3-ad85-434c-bc17-5fe02a496187",
-            "name": "Shaun Murphy",
+            "id": "c796b82d-1040-422d-b27d-9249310b99a3",
+            "name": "Ali Carter",
             "country": "ENG"
           },
           "away": {
-            "id": "67203224-1d66-4c1e-b655-150f4f835aba",
-            "name": "Thepchaiya Un-Nooh",
-            "country": "THA"
+            "id": "3ff06750-8c3c-456c-8fac-58209b6f679e",
+            "name": "Ding Junhui",
+            "country": "CHN"
           },
-          "homeScore": 6,
-          "awayScore": 3,
+          "homeScore": 5,
+          "awayScore": 6,
           "frames": 11,
           "status": "Completed",
-          "start": "2026-11-30T19:00:00Z",
+          "start": "2026-11-30T13:00:00Z",
           "homeFrom": null,
           "awayFrom": null
         },
@@ -2320,6 +2342,28 @@
           },
           "homeScore": 6,
           "awayScore": 0,
+          "frames": 11,
+          "status": "Completed",
+          "start": "2026-11-30T19:00:00Z",
+          "homeFrom": null,
+          "awayFrom": null
+        },
+        {
+          "id": "7eb430c2-d625-4864-9851-6331d50d5f57",
+          "fixture": 13,
+          "round": "Round 1",
+          "home": {
+            "id": "03fe92d3-ad85-434c-bc17-5fe02a496187",
+            "name": "Shaun Murphy",
+            "country": "ENG"
+          },
+          "away": {
+            "id": "67203224-1d66-4c1e-b655-150f4f835aba",
+            "name": "Thepchaiya Un-Nooh",
+            "country": "THA"
+          },
+          "homeScore": 6,
+          "awayScore": 3,
           "frames": 11,
           "status": "Completed",
           "start": "2026-11-30T19:00:00Z",
@@ -2626,10 +2670,10 @@
             "name": "Ronnie O'Sullivan",
             "country": "ENG"
           },
-          "homeScore": 4,
-          "awayScore": 2,
+          "homeScore": 6,
+          "awayScore": 4,
           "frames": 11,
-          "status": "Live",
+          "status": "Completed",
           "start": "2026-12-04T13:00:00Z",
           "homeFrom": 19,
           "awayFrom": 20
@@ -2648,10 +2692,10 @@
             "name": "Wu Yize",
             "country": "CHN"
           },
-          "homeScore": 0,
-          "awayScore": 0,
+          "homeScore": 2,
+          "awayScore": 5,
           "frames": 11,
-          "status": "Scheduled",
+          "status": "Live",
           "start": "2026-12-04T19:00:00Z",
           "homeFrom": 23,
           "awayFrom": 24
@@ -2670,13 +2714,57 @@
             "name": "Mark Allen",
             "country": "NIR"
           },
+          "homeScore": 4,
+          "awayScore": 1,
+          "frames": 11,
+          "status": "Live",
+          "start": "2026-12-04T19:00:00Z",
+          "homeFrom": 21,
+          "awayFrom": 22
+        },
+        {
+          "id": "a00b08bf-c47e-4ac3-8ed3-15ac997a7609",
+          "fixture": 29,
+          "round": "Semi Finals",
+          "home": {
+            "id": "f4834b43-a4d4-4810-ba79-b9a288e65f96",
+            "name": "Chang Bingyu",
+            "country": "CHN"
+          },
+          "away": {
+            "id": "e2f3cfe7-6138-4ce6-b1dc-77dcc1d0a65f",
+            "name": "Judd Trump",
+            "country": "ENG"
+          },
           "homeScore": 0,
           "awayScore": 0,
           "frames": 11,
           "status": "Scheduled",
-          "start": "2026-12-04T19:00:00Z",
-          "homeFrom": 21,
-          "awayFrom": 22
+          "start": "2026-12-05T13:00:00Z",
+          "homeFrom": 25,
+          "awayFrom": 26
+        },
+        {
+          "id": "78455e27-a2cc-405a-aff0-3ff94804b243",
+          "fixture": 30,
+          "round": "Semi Finals",
+          "home": {
+            "id": null,
+            "name": "Winner of Match 27",
+            "country": ""
+          },
+          "away": {
+            "id": null,
+            "name": "Winner of Match 28",
+            "country": ""
+          },
+          "homeScore": 0,
+          "awayScore": 0,
+          "frames": 11,
+          "status": "Scheduled",
+          "start": "2026-12-05T19:00:00Z",
+          "homeFrom": 27,
+          "awayFrom": 28
         }
       ]
     }

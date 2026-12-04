@@ -14,7 +14,7 @@
     "fgo": {
       "category": "gaming",
       "checked_at": "2026-12-04",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "tw-public-holidays": {
       "category": "holidays",
@@ -94,12 +94,12 @@
     "bundesliga": {
       "category": "sports",
       "checked_at": "2026-12-04",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "cba": {
       "category": "sports",
       "checked_at": "2026-12-04",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "csl": {
       "category": "sports",
@@ -119,7 +119,7 @@
     "laliga": {
       "category": "sports",
       "checked_at": "2026-12-04",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "ligue1": {
       "category": "sports",
@@ -129,7 +129,7 @@
     "nba": {
       "category": "sports",
       "checked_at": "2026-12-04",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "seriea": {
       "category": "sports",
@@ -179,18 +179,18 @@
     "arknights": {
       "category": "gaming",
       "checked_at": "2026-12-04",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "cs2-tournaments": {
       "category": "gaming",
       "checked_at": "2026-12-02",
       "outcome": "skipped",
-      "last_error": "HTTP 429: https://api.pandascore.co/tournaments/22269/brackets?page%5Bnumber%5D=1&page%5Bsize%5D=100"
+      "last_error": "HTTP 429: https://api.pandascore.co/tournaments/20719/brackets?page%5Bnumber%5D=1&page%5Bsize%5D=100"
     },
     "epic-free": {
       "category": "gaming",
       "checked_at": "2026-12-04",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "kpl": {
       "category": "gaming",
@@ -236,9 +236,8 @@
     },
     "wuthering-waves": {
       "category": "gaming",
-      "checked_at": "2026-12-03",
-      "outcome": "skipped",
-      "last_error": "fetch failed: https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/ArticleMenu.json (fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 113.215.241.207:443, 113.215.241.211:443, 113.215.241.210:443, 113.215.241.206:443, 113.215.241.204:443, 113.215.241.209:443, 113.215.241.208:443, 113.215.241.205:443, timeout: 10000ms)); fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 113.215.241.207:443, 113.215.241.211:443, 113.215.241.210:443, 113.215.241.206:443, 113.215.241.204:443, 113.215.241.209:443, 113.215.241.208:443, 113.215.241.205:443, timeout: 10000ms)"
+      "checked_at": "2026-12-04",
+      "outcome": "updated"
     },
     "accounting-qualification": {
       "category": "exam",
@@ -409,18 +408,20 @@
     "dota2-esports": {
       "category": "gaming",
       "checked_at": "2026-12-04",
-      "outcome": "updated"
+      "outcome": "skipped",
+      "last_error": "HTTP 429: PandaScore /dota2/leagues"
     },
     "lol-international": {
       "category": "gaming",
       "checked_at": "2026-12-04",
-      "outcome": "unchanged"
+      "outcome": "skipped",
+      "last_error": "HTTP 429: PandaScore /lol/leagues"
     },
     "valorant-esports": {
       "category": "gaming",
       "checked_at": "2026-11-25",
       "outcome": "skipped",
-      "last_error": "HTTP 429: PandaScore /valorant/matches"
+      "last_error": "HTTP 429: PandaScore /valorant/leagues"
     },
     "mo-public-holidays": {
       "category": "holidays",
@@ -440,7 +441,7 @@
     "ittf-majors": {
       "category": "sports",
       "checked_at": "2026-12-04",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "wtt": {
       "category": "sports",
@@ -455,7 +456,7 @@
     "bwf-world-tour": {
       "category": "sports",
       "checked_at": "2026-12-04",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "motogp": {
       "category": "sports",
@@ -480,12 +481,14 @@
     "vnl-men": {
       "category": "sports",
       "checked_at": "2026-12-04",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "HTTP 404: https://en.volleyballworld.com/api/v1/globalschedule/competitions/2026/1"
     },
     "vnl-women": {
       "category": "sports",
       "checked_at": "2026-12-04",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "HTTP 404: https://en.volleyballworld.com/api/v1/globalschedule/competitions/2026/3"
     },
     "atp": {
       "category": "sports",
@@ -505,7 +508,7 @@
     "final-fantasy-xiv": {
       "category": "gaming",
       "checked_at": "2026-12-04",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "love-and-deepspace": {
       "category": "gaming",
@@ -515,7 +518,7 @@
     "reverse1999": {
       "category": "gaming",
       "checked_at": "2026-12-04",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "worldcup-qualifiers-afc": {
       "category": "sports",
@@ -571,7 +574,7 @@
     "ps-plus-hk": {
       "category": "gaming",
       "checked_at": "2026-12-04",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "guangzhou-marathon": {
       "category": "sports",
@@ -591,17 +594,17 @@
     "ps-plus-sg": {
       "category": "gaming",
       "checked_at": "2026-12-04",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "ps-plus-tw": {
       "category": "gaming",
       "checked_at": "2026-12-04",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "ps-plus-us": {
       "category": "gaming",
       "checked_at": "2026-12-04",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "arknights-endfield": {
       "category": "gaming",
@@ -616,17 +619,17 @@
     "neverness-to-everness": {
       "category": "gaming",
       "checked_at": "2026-12-04",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "nikke-cn": {
       "category": "gaming",
       "checked_at": "2026-12-04",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "honkai-impact-3rd": {
       "category": "gaming",
       "checked_at": "2026-12-04",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "pc-game-pass": {
       "category": "gaming",
