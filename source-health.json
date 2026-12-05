@@ -95,12 +95,12 @@
     "bundesliga": {
       "category": "sports",
       "checked_at": "2026-12-05",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "cba": {
       "category": "sports",
       "checked_at": "2026-12-05",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "csl": {
       "category": "sports",
@@ -115,7 +115,7 @@
     "f1": {
       "category": "sports",
       "checked_at": "2026-12-05",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "laliga": {
       "category": "sports",
@@ -125,7 +125,7 @@
     "ligue1": {
       "category": "sports",
       "checked_at": "2026-12-05",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "nba": {
       "category": "sports",
@@ -213,7 +213,7 @@
     "genshin-impact": {
       "category": "gaming",
       "checked_at": "2026-12-05",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "honkai-star-rail": {
       "category": "gaming",
@@ -238,7 +238,8 @@
     "wuthering-waves": {
       "category": "gaming",
       "checked_at": "2026-12-05",
-      "outcome": "unchanged"
+      "outcome": "skipped",
+      "last_error": "fetch failed: https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/ArticleMenu.json (fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 43.224.184.14:443, 43.224.184.15:443, 43.224.184.18:443, 43.224.184.12:443, 43.224.184.16:443, 43.224.184.17:443, 43.224.184.13:443, 43.224.184.11:443, timeout: 10000ms)); fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 43.224.184.14:443, 43.224.184.15:443, 43.224.184.18:443, 43.224.184.12:443, 43.224.184.16:443, 43.224.184.17:443, 43.224.184.13:443, 43.224.184.11:443, timeout: 10000ms)"
     },
     "accounting-qualification": {
       "category": "exam",
@@ -414,7 +415,7 @@
     "lol-international": {
       "category": "gaming",
       "checked_at": "2026-12-05",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "valorant-esports": {
       "category": "gaming",
@@ -455,7 +456,7 @@
     "bwf-world-tour": {
       "category": "sports",
       "checked_at": "2026-12-05",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "motogp": {
       "category": "sports",
@@ -487,7 +488,7 @@
       "category": "sports",
       "checked_at": "2026-12-04",
       "outcome": "failed",
-      "last_error": "HTTP 404: https://en.volleyballworld.com/api/v1/globalschedule/competitions/2026/2"
+      "last_error": "HTTP 404: https://en.volleyballworld.com/api/v1/globalschedule/competitions/2026/1"
     },
     "atp": {
       "category": "sports",
@@ -623,7 +624,7 @@
     "nikke-cn": {
       "category": "gaming",
       "checked_at": "2026-12-05",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "honkai-impact-3rd": {
       "category": "gaming",
