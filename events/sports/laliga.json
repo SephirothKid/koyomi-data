@@ -22482,7 +22482,7 @@
       "description": "拉科鲁尼亚 作客 桑坦德竞技（西甲 2026-27 赛季，北京时间）",
       "description_en": "Deportivo at Racing Santander (La Liga 2026-27, Beijing time)",
       "url": "https://www.laliga.com/laliga-ea-sports",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2026-12-05",
       "verified_by": "auto",
       "teams": {
@@ -22502,8 +22502,15 @@
       "details": {
         "主场": "桑坦德竞技",
         "客场": "拉科鲁尼亚",
+        "比分": "桑坦德竞技 1 - 2 拉科鲁尼亚",
         "场馆": "El Sardineros",
         "城市": "Santander"
+      },
+      "result": {
+        "home_score": 1,
+        "away_score": 2,
+        "winner": "away",
+        "status": "FT"
       }
     },
     {
@@ -23551,6 +23558,294 @@
       }
     },
     {
+      "id": "laliga-2026-401882750",
+      "name": "西甲 · 马竞 @ 瓦列卡诺",
+      "name_en": "La Liga · Atlético Madrid @ Rayo Vallecano",
+      "date": "2027-01-02",
+      "time": "21:00",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "马竞 作客 瓦列卡诺（西甲 2026-27 赛季，北京时间）",
+      "description_en": "Atlético Madrid at Rayo Vallecano (La Liga 2026-27, Beijing time)",
+      "url": "https://www.laliga.com/laliga-ea-sports",
+      "status": "confirmed",
+      "last_verified": "2026-12-05",
+      "verified_by": "auto",
+      "teams": {
+        "home": {
+          "id": "ray",
+          "code": "RAY",
+          "name": "瓦列卡诺",
+          "name_en": "Rayo Vallecano"
+        },
+        "away": {
+          "id": "atm",
+          "code": "ATM",
+          "name": "马竞",
+          "name_en": "Atlético Madrid"
+        }
+      },
+      "details": {
+        "主场": "瓦列卡诺",
+        "客场": "马竞",
+        "场馆": "Estadio de Vallecas",
+        "城市": "Madrid"
+      }
+    },
+    {
+      "id": "laliga-2026-401882753",
+      "name": "西甲 · 瓦伦西亚 @ 莱万特",
+      "name_en": "La Liga · Valencia @ Levante",
+      "date": "2027-01-02",
+      "time": "23:15",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "瓦伦西亚 作客 莱万特（西甲 2026-27 赛季，北京时间）",
+      "description_en": "Valencia at Levante (La Liga 2026-27, Beijing time)",
+      "url": "https://www.laliga.com/laliga-ea-sports",
+      "status": "confirmed",
+      "last_verified": "2026-12-05",
+      "verified_by": "auto",
+      "teams": {
+        "home": {
+          "id": "lev",
+          "code": "LEV",
+          "name": "莱万特",
+          "name_en": "Levante"
+        },
+        "away": {
+          "id": "val",
+          "code": "VAL",
+          "name": "瓦伦西亚",
+          "name_en": "Valencia"
+        }
+      },
+      "details": {
+        "主场": "莱万特",
+        "客场": "瓦伦西亚",
+        "场馆": "Estadi Ciutat de València",
+        "城市": "Manises"
+      }
+    },
+    {
+      "id": "laliga-2026-401882748",
+      "name": "西甲 · 奥萨苏纳 @ 皇家社会",
+      "name_en": "La Liga · Osasuna @ Real Sociedad",
+      "date": "2027-01-03",
+      "time": "01:30",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "奥萨苏纳 作客 皇家社会（西甲 2026-27 赛季，北京时间）",
+      "description_en": "Osasuna at Real Sociedad (La Liga 2026-27, Beijing time)",
+      "url": "https://www.laliga.com/laliga-ea-sports",
+      "status": "confirmed",
+      "last_verified": "2026-12-05",
+      "verified_by": "auto",
+      "teams": {
+        "home": {
+          "id": "rso",
+          "code": "RSO",
+          "name": "皇家社会",
+          "name_en": "Real Sociedad"
+        },
+        "away": {
+          "id": "osa",
+          "code": "OSA",
+          "name": "奥萨苏纳",
+          "name_en": "Osasuna"
+        }
+      },
+      "details": {
+        "主场": "皇家社会",
+        "客场": "奥萨苏纳",
+        "场馆": "Reale Arena",
+        "城市": "San Sebastian"
+      }
+    },
+    {
+      "id": "laliga-2026-401882754",
+      "name": "西甲 · 巴塞罗那 @ 西班牙人",
+      "name_en": "La Liga · Barcelona @ Espanyol",
+      "date": "2027-01-03",
+      "time": "04:00",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "巴塞罗那 作客 西班牙人（西甲 2026-27 赛季，北京时间）",
+      "description_en": "Barcelona at Espanyol (La Liga 2026-27, Beijing time)",
+      "url": "https://www.laliga.com/laliga-ea-sports",
+      "status": "confirmed",
+      "last_verified": "2026-12-05",
+      "verified_by": "auto",
+      "teams": {
+        "home": {
+          "id": "esp",
+          "code": "ESP",
+          "name": "西班牙人",
+          "name_en": "Espanyol"
+        },
+        "away": {
+          "id": "bar",
+          "code": "BAR",
+          "name": "巴塞罗那",
+          "name_en": "Barcelona"
+        }
+      },
+      "details": {
+        "主场": "西班牙人",
+        "客场": "巴塞罗那",
+        "场馆": "RCDE Stadium",
+        "城市": "Barcelona"
+      }
+    },
+    {
+      "id": "laliga-2026-401882747",
+      "name": "西甲 · 塞维利亚 @ 比利亚雷亚尔",
+      "name_en": "La Liga · Sevilla @ Villarreal",
+      "date": "2027-01-03",
+      "time": "21:00",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "塞维利亚 作客 比利亚雷亚尔（西甲 2026-27 赛季，北京时间）",
+      "description_en": "Sevilla at Villarreal (La Liga 2026-27, Beijing time)",
+      "url": "https://www.laliga.com/laliga-ea-sports",
+      "status": "confirmed",
+      "last_verified": "2026-12-05",
+      "verified_by": "auto",
+      "teams": {
+        "home": {
+          "id": "vil",
+          "code": "VIL",
+          "name": "比利亚雷亚尔",
+          "name_en": "Villarreal"
+        },
+        "away": {
+          "id": "sev",
+          "code": "SEV",
+          "name": "塞维利亚",
+          "name_en": "Sevilla"
+        }
+      },
+      "details": {
+        "主场": "比利亚雷亚尔",
+        "客场": "塞维利亚",
+        "场馆": "Estadio de la Cerámica",
+        "城市": "Villarreal"
+      }
+    },
+    {
+      "id": "laliga-2026-401882749",
+      "name": "西甲 · 赫塔费 @ 皇家马德里",
+      "name_en": "La Liga · Getafe @ Real Madrid",
+      "date": "2027-01-03",
+      "time": "23:15",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "赫塔费 作客 皇家马德里（西甲 2026-27 赛季，北京时间）",
+      "description_en": "Getafe at Real Madrid (La Liga 2026-27, Beijing time)",
+      "url": "https://www.laliga.com/laliga-ea-sports",
+      "status": "confirmed",
+      "last_verified": "2026-12-05",
+      "verified_by": "auto",
+      "teams": {
+        "home": {
+          "id": "rma",
+          "code": "RMA",
+          "name": "皇家马德里",
+          "name_en": "Real Madrid"
+        },
+        "away": {
+          "id": "get",
+          "code": "GET",
+          "name": "赫塔费",
+          "name_en": "Getafe"
+        }
+      },
+      "details": {
+        "主场": "皇家马德里",
+        "客场": "赫塔费",
+        "场馆": "Santiago Bernabéu",
+        "城市": "Madrid"
+      }
+    },
+    {
+      "id": "laliga-2026-401882752",
+      "name": "西甲 · 埃尔切 @ 马拉加",
+      "name_en": "La Liga · Elche @ Málaga",
+      "date": "2027-01-04",
+      "time": "01:30",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "埃尔切 作客 马拉加（西甲 2026-27 赛季，北京时间）",
+      "description_en": "Elche at Málaga (La Liga 2026-27, Beijing time)",
+      "url": "https://www.laliga.com/laliga-ea-sports",
+      "status": "confirmed",
+      "last_verified": "2026-12-05",
+      "verified_by": "auto",
+      "teams": {
+        "home": {
+          "id": "mcf",
+          "code": "MCF",
+          "name": "马拉加",
+          "name_en": "Málaga"
+        },
+        "away": {
+          "id": "elc",
+          "code": "ELC",
+          "name": "埃尔切",
+          "name_en": "Elche"
+        }
+      },
+      "details": {
+        "主场": "马拉加",
+        "客场": "埃尔切",
+        "场馆": "La Rosaleda",
+        "城市": "Malaga"
+      }
+    },
+    {
+      "id": "laliga-2026-401882751",
+      "name": "西甲 · 毕尔巴鄂竞技 @ 桑坦德竞技",
+      "name_en": "La Liga · Athletic Club @ Racing Santander",
+      "date": "2027-01-04",
+      "time": "01:30",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "毕尔巴鄂竞技 作客 桑坦德竞技（西甲 2026-27 赛季，北京时间）",
+      "description_en": "Athletic Club at Racing Santander (La Liga 2026-27, Beijing time)",
+      "url": "https://www.laliga.com/laliga-ea-sports",
+      "status": "confirmed",
+      "last_verified": "2026-12-05",
+      "verified_by": "auto",
+      "teams": {
+        "home": {
+          "id": "rac",
+          "code": "RAC",
+          "name": "桑坦德竞技",
+          "name_en": "Racing Santander"
+        },
+        "away": {
+          "id": "ath",
+          "code": "ATH",
+          "name": "毕尔巴鄂竞技",
+          "name_en": "Athletic Club"
+        }
+      },
+      "details": {
+        "主场": "桑坦德竞技",
+        "客场": "毕尔巴鄂竞技",
+        "场馆": "El Sardineros",
+        "城市": "Santander"
+      }
+    },
+    {
       "id": "laliga-2026-401882755",
       "name": "西甲 · 拉科鲁尼亚 @ 塞尔塔",
       "name_en": "La Liga · Deportivo @ Celta Vigo",
@@ -23587,190 +23882,10 @@
       }
     },
     {
-      "id": "laliga-2026-401882754",
-      "name": "西甲 · 巴塞罗那 @ 西班牙人",
-      "name_en": "La Liga · Barcelona @ Espanyol",
-      "date": "2027-01-04",
-      "time": "04:00",
-      "timezone": "Asia/Shanghai",
-      "type": "event",
-      "year": 2026,
-      "description": "巴塞罗那 作客 西班牙人（西甲 2026-27 赛季，北京时间）",
-      "description_en": "Barcelona at Espanyol (La Liga 2026-27, Beijing time)",
-      "url": "https://www.laliga.com/laliga-ea-sports",
-      "status": "confirmed",
-      "last_verified": "2026-12-05",
-      "verified_by": "auto",
-      "teams": {
-        "home": {
-          "id": "esp",
-          "code": "ESP",
-          "name": "西班牙人",
-          "name_en": "Espanyol"
-        },
-        "away": {
-          "id": "bar",
-          "code": "BAR",
-          "name": "巴塞罗那",
-          "name_en": "Barcelona"
-        }
-      },
-      "details": {
-        "主场": "西班牙人",
-        "客场": "巴塞罗那",
-        "场馆": "RCDE Stadium",
-        "城市": "Barcelona"
-      }
-    },
-    {
-      "id": "laliga-2026-401882753",
-      "name": "西甲 · 瓦伦西亚 @ 莱万特",
-      "name_en": "La Liga · Valencia @ Levante",
-      "date": "2027-01-04",
-      "time": "04:00",
-      "timezone": "Asia/Shanghai",
-      "type": "event",
-      "year": 2026,
-      "description": "瓦伦西亚 作客 莱万特（西甲 2026-27 赛季，北京时间）",
-      "description_en": "Valencia at Levante (La Liga 2026-27, Beijing time)",
-      "url": "https://www.laliga.com/laliga-ea-sports",
-      "status": "confirmed",
-      "last_verified": "2026-12-05",
-      "verified_by": "auto",
-      "teams": {
-        "home": {
-          "id": "lev",
-          "code": "LEV",
-          "name": "莱万特",
-          "name_en": "Levante"
-        },
-        "away": {
-          "id": "val",
-          "code": "VAL",
-          "name": "瓦伦西亚",
-          "name_en": "Valencia"
-        }
-      },
-      "details": {
-        "主场": "莱万特",
-        "客场": "瓦伦西亚",
-        "场馆": "Estadi Ciutat de València",
-        "城市": "Manises"
-      }
-    },
-    {
-      "id": "laliga-2026-401882752",
-      "name": "西甲 · 埃尔切 @ 马拉加",
-      "name_en": "La Liga · Elche @ Málaga",
-      "date": "2027-01-04",
-      "time": "04:00",
-      "timezone": "Asia/Shanghai",
-      "type": "event",
-      "year": 2026,
-      "description": "埃尔切 作客 马拉加（西甲 2026-27 赛季，北京时间）",
-      "description_en": "Elche at Málaga (La Liga 2026-27, Beijing time)",
-      "url": "https://www.laliga.com/laliga-ea-sports",
-      "status": "confirmed",
-      "last_verified": "2026-12-05",
-      "verified_by": "auto",
-      "teams": {
-        "home": {
-          "id": "mcf",
-          "code": "MCF",
-          "name": "马拉加",
-          "name_en": "Málaga"
-        },
-        "away": {
-          "id": "elc",
-          "code": "ELC",
-          "name": "埃尔切",
-          "name_en": "Elche"
-        }
-      },
-      "details": {
-        "主场": "马拉加",
-        "客场": "埃尔切",
-        "场馆": "La Rosaleda",
-        "城市": "Malaga"
-      }
-    },
-    {
-      "id": "laliga-2026-401882751",
-      "name": "西甲 · 毕尔巴鄂竞技 @ 桑坦德竞技",
-      "name_en": "La Liga · Athletic Club @ Racing Santander",
-      "date": "2027-01-04",
-      "time": "04:00",
-      "timezone": "Asia/Shanghai",
-      "type": "event",
-      "year": 2026,
-      "description": "毕尔巴鄂竞技 作客 桑坦德竞技（西甲 2026-27 赛季，北京时间）",
-      "description_en": "Athletic Club at Racing Santander (La Liga 2026-27, Beijing time)",
-      "url": "https://www.laliga.com/laliga-ea-sports",
-      "status": "confirmed",
-      "last_verified": "2026-12-05",
-      "verified_by": "auto",
-      "teams": {
-        "home": {
-          "id": "rac",
-          "code": "RAC",
-          "name": "桑坦德竞技",
-          "name_en": "Racing Santander"
-        },
-        "away": {
-          "id": "ath",
-          "code": "ATH",
-          "name": "毕尔巴鄂竞技",
-          "name_en": "Athletic Club"
-        }
-      },
-      "details": {
-        "主场": "桑坦德竞技",
-        "客场": "毕尔巴鄂竞技",
-        "场馆": "El Sardineros",
-        "城市": "Santander"
-      }
-    },
-    {
-      "id": "laliga-2026-401882750",
-      "name": "西甲 · 马竞 @ 瓦列卡诺",
-      "name_en": "La Liga · Atlético Madrid @ Rayo Vallecano",
-      "date": "2027-01-04",
-      "time": "04:00",
-      "timezone": "Asia/Shanghai",
-      "type": "event",
-      "year": 2026,
-      "description": "马竞 作客 瓦列卡诺（西甲 2026-27 赛季，北京时间）",
-      "description_en": "Atlético Madrid at Rayo Vallecano (La Liga 2026-27, Beijing time)",
-      "url": "https://www.laliga.com/laliga-ea-sports",
-      "status": "confirmed",
-      "last_verified": "2026-12-05",
-      "verified_by": "auto",
-      "teams": {
-        "home": {
-          "id": "ray",
-          "code": "RAY",
-          "name": "瓦列卡诺",
-          "name_en": "Rayo Vallecano"
-        },
-        "away": {
-          "id": "atm",
-          "code": "ATM",
-          "name": "马竞",
-          "name_en": "Atlético Madrid"
-        }
-      },
-      "details": {
-        "主场": "瓦列卡诺",
-        "客场": "马竞",
-        "场馆": "Estadio de Vallecas",
-        "城市": "Madrid"
-      }
-    },
-    {
       "id": "laliga-2026-401882756",
       "name": "西甲 · 阿拉维斯 @ 皇家贝蒂斯",
       "name_en": "La Liga · Alavés @ Real Betis",
-      "date": "2027-01-04",
+      "date": "2027-01-05",
       "time": "04:00",
       "timezone": "Asia/Shanghai",
       "type": "event",
@@ -23800,114 +23915,6 @@
         "客场": "阿拉维斯",
         "场馆": "Estadio La Cartuja",
         "城市": "Sevilla"
-      }
-    },
-    {
-      "id": "laliga-2026-401882749",
-      "name": "西甲 · 赫塔费 @ 皇家马德里",
-      "name_en": "La Liga · Getafe @ Real Madrid",
-      "date": "2027-01-04",
-      "time": "04:00",
-      "timezone": "Asia/Shanghai",
-      "type": "event",
-      "year": 2026,
-      "description": "赫塔费 作客 皇家马德里（西甲 2026-27 赛季，北京时间）",
-      "description_en": "Getafe at Real Madrid (La Liga 2026-27, Beijing time)",
-      "url": "https://www.laliga.com/laliga-ea-sports",
-      "status": "confirmed",
-      "last_verified": "2026-12-05",
-      "verified_by": "auto",
-      "teams": {
-        "home": {
-          "id": "rma",
-          "code": "RMA",
-          "name": "皇家马德里",
-          "name_en": "Real Madrid"
-        },
-        "away": {
-          "id": "get",
-          "code": "GET",
-          "name": "赫塔费",
-          "name_en": "Getafe"
-        }
-      },
-      "details": {
-        "主场": "皇家马德里",
-        "客场": "赫塔费",
-        "场馆": "Santiago Bernabéu",
-        "城市": "Madrid"
-      }
-    },
-    {
-      "id": "laliga-2026-401882748",
-      "name": "西甲 · 奥萨苏纳 @ 皇家社会",
-      "name_en": "La Liga · Osasuna @ Real Sociedad",
-      "date": "2027-01-04",
-      "time": "04:00",
-      "timezone": "Asia/Shanghai",
-      "type": "event",
-      "year": 2026,
-      "description": "奥萨苏纳 作客 皇家社会（西甲 2026-27 赛季，北京时间）",
-      "description_en": "Osasuna at Real Sociedad (La Liga 2026-27, Beijing time)",
-      "url": "https://www.laliga.com/laliga-ea-sports",
-      "status": "confirmed",
-      "last_verified": "2026-12-05",
-      "verified_by": "auto",
-      "teams": {
-        "home": {
-          "id": "rso",
-          "code": "RSO",
-          "name": "皇家社会",
-          "name_en": "Real Sociedad"
-        },
-        "away": {
-          "id": "osa",
-          "code": "OSA",
-          "name": "奥萨苏纳",
-          "name_en": "Osasuna"
-        }
-      },
-      "details": {
-        "主场": "皇家社会",
-        "客场": "奥萨苏纳",
-        "场馆": "Reale Arena",
-        "城市": "San Sebastian"
-      }
-    },
-    {
-      "id": "laliga-2026-401882747",
-      "name": "西甲 · 塞维利亚 @ 比利亚雷亚尔",
-      "name_en": "La Liga · Sevilla @ Villarreal",
-      "date": "2027-01-04",
-      "time": "04:00",
-      "timezone": "Asia/Shanghai",
-      "type": "event",
-      "year": 2026,
-      "description": "塞维利亚 作客 比利亚雷亚尔（西甲 2026-27 赛季，北京时间）",
-      "description_en": "Sevilla at Villarreal (La Liga 2026-27, Beijing time)",
-      "url": "https://www.laliga.com/laliga-ea-sports",
-      "status": "confirmed",
-      "last_verified": "2026-12-05",
-      "verified_by": "auto",
-      "teams": {
-        "home": {
-          "id": "vil",
-          "code": "VIL",
-          "name": "比利亚雷亚尔",
-          "name_en": "Villarreal"
-        },
-        "away": {
-          "id": "sev",
-          "code": "SEV",
-          "name": "塞维利亚",
-          "name_en": "Sevilla"
-        }
-      },
-      "details": {
-        "主场": "比利亚雷亚尔",
-        "客场": "塞维利亚",
-        "场馆": "Estadio de la Cerámica",
-        "城市": "Villarreal"
       }
     },
     {
