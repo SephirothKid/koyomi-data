@@ -3701,7 +3701,7 @@
       "verified_by": "auto",
       "details": {
         "circuit": "Yas Marina Circuit",
-        "location": "Yas Marina, United Arab Emirates",
+        "location": "Abu Dhabi, UAE",
         "round": "第 23 站，共 23 站"
       }
     }
@@ -4097,56 +4097,56 @@
       ]
     },
     "2026": {
-      "throughRound": 22,
-      "verifiedAt": "2026-11-30",
+      "throughRound": 23,
+      "verifiedAt": "2026-12-06",
       "drivers": [
         {
           "position": 1,
           "name": "Kimi Antonelli",
           "team": "Mercedes",
-          "points": 427
+          "points": 442
         },
         {
           "position": 2,
           "name": "Max Verstappen",
           "team": "Red Bull Racing",
-          "points": 316
+          "points": 341
         },
         {
           "position": 3,
           "name": "George Russell",
           "team": "Mercedes",
-          "points": 282
+          "points": 292
         },
         {
           "position": 4,
-          "name": "Lewis Hamilton",
-          "team": "Ferrari",
-          "points": 275
+          "name": "Lando Norris",
+          "team": "McLaren",
+          "points": 286
         },
         {
           "position": 5,
-          "name": "Lando Norris",
-          "team": "McLaren",
-          "points": 274
+          "name": "Lewis Hamilton",
+          "team": "Ferrari",
+          "points": 283
         },
         {
           "position": 6,
           "name": "Charles Leclerc",
           "team": "Ferrari",
-          "points": 256
+          "points": 262
         },
         {
           "position": 7,
           "name": "Oscar Piastri",
           "team": "McLaren",
-          "points": 182
+          "points": 200
         },
         {
           "position": 8,
           "name": "Isack Hadjar",
           "team": "Red Bull Racing",
-          "points": 126
+          "points": 130
         },
         {
           "position": 9,
@@ -4158,7 +4158,7 @@
           "position": 10,
           "name": "Pierre Gasly",
           "team": "Alpine",
-          "points": 52
+          "points": 54
         },
         {
           "position": 11,
@@ -4176,7 +4176,7 @@
           "position": 13,
           "name": "Oliver Bearman",
           "team": "Haas F1 Team",
-          "points": 23
+          "points": 24
         },
         {
           "position": 14,
@@ -4255,22 +4255,22 @@
         {
           "position": 1,
           "name": "Mercedes",
-          "points": 709
+          "points": 734
         },
         {
           "position": 2,
           "name": "Ferrari",
-          "points": 531
+          "points": 545
         },
         {
           "position": 3,
-          "name": "Red Bull Racing",
-          "points": 456
+          "name": "McLaren",
+          "points": 486
         },
         {
           "position": 4,
-          "name": "McLaren",
-          "points": 456
+          "name": "Red Bull Racing",
+          "points": 485
         },
         {
           "position": 5,
@@ -4280,12 +4280,12 @@
         {
           "position": 6,
           "name": "Alpine",
-          "points": 87
+          "points": 89
         },
         {
           "position": 7,
           "name": "Haas F1 Team",
-          "points": 31
+          "points": 32
         },
         {
           "position": 8,
@@ -14748,6 +14748,165 @@
             "positionLabel": "NC",
             "driver": "Lance Stroll",
             "team": "Aston Martin",
+            "timeOrStatus": "DNF",
+            "points": 0
+          },
+          {
+            "positionLabel": "NC",
+            "driver": "Arvid Lindblad",
+            "team": "Racing Bulls",
+            "timeOrStatus": "DNF",
+            "points": 0
+          }
+        ]
+      },
+      "23": {
+        "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result",
+        "rows": [
+          {
+            "position": 1,
+            "driver": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "timeOrStatus": "1:27:36.635",
+            "points": 25
+          },
+          {
+            "position": 2,
+            "driver": "Oscar Piastri",
+            "team": "McLaren",
+            "timeOrStatus": "+1.672s",
+            "points": 18
+          },
+          {
+            "position": 3,
+            "driver": "Kimi Antonelli",
+            "team": "Mercedes",
+            "timeOrStatus": "+2.315s",
+            "points": 15
+          },
+          {
+            "position": 4,
+            "driver": "Lando Norris",
+            "team": "McLaren",
+            "timeOrStatus": "+8.790s",
+            "points": 12
+          },
+          {
+            "position": 5,
+            "driver": "George Russell",
+            "team": "Mercedes",
+            "timeOrStatus": "+9.533s",
+            "points": 10
+          },
+          {
+            "position": 6,
+            "driver": "Lewis Hamilton",
+            "team": "Ferrari",
+            "timeOrStatus": "+15.802s",
+            "points": 8
+          },
+          {
+            "position": 7,
+            "driver": "Charles Leclerc",
+            "team": "Ferrari",
+            "timeOrStatus": "+17.050s",
+            "points": 6
+          },
+          {
+            "position": 8,
+            "driver": "Isack Hadjar",
+            "team": "Red Bull Racing",
+            "timeOrStatus": "+23.772s",
+            "points": 4
+          },
+          {
+            "position": 9,
+            "driver": "Pierre Gasly",
+            "team": "Alpine",
+            "timeOrStatus": "+74.443s",
+            "points": 2
+          },
+          {
+            "position": 10,
+            "driver": "Oliver Bearman",
+            "team": "Haas F1 Team",
+            "timeOrStatus": "+83.174s",
+            "points": 1
+          },
+          {
+            "position": 11,
+            "driver": "Franco Colapinto",
+            "team": "Alpine",
+            "timeOrStatus": "+85.366s",
+            "points": 0
+          },
+          {
+            "position": 12,
+            "driver": "Nico Hulkenberg",
+            "team": "Audi",
+            "timeOrStatus": "+86.310s",
+            "points": 0
+          },
+          {
+            "position": 13,
+            "driver": "Liam Lawson",
+            "team": "Racing Bulls",
+            "timeOrStatus": "+86.852s",
+            "points": 0
+          },
+          {
+            "position": 14,
+            "driver": "Carlos Sainz",
+            "team": "Williams",
+            "timeOrStatus": "+1 lap",
+            "points": 0
+          },
+          {
+            "position": 15,
+            "driver": "Rafael Camara",
+            "team": "Haas F1 Team",
+            "timeOrStatus": "+1 lap",
+            "points": 0
+          },
+          {
+            "position": 16,
+            "driver": "Fernando Alonso",
+            "team": "Aston Martin",
+            "timeOrStatus": "+1 lap",
+            "points": 0
+          },
+          {
+            "position": 17,
+            "driver": "Alexander Albon",
+            "team": "Williams",
+            "timeOrStatus": "+1 lap",
+            "points": 0
+          },
+          {
+            "position": 18,
+            "driver": "Lance Stroll",
+            "team": "Aston Martin",
+            "timeOrStatus": "+1 lap",
+            "points": 0
+          },
+          {
+            "position": 19,
+            "driver": "Sergio Perez",
+            "team": "Cadillac",
+            "timeOrStatus": "+2 laps",
+            "points": 0
+          },
+          {
+            "positionLabel": "NC",
+            "driver": "Gabriel Bortoleto",
+            "team": "Audi",
+            "timeOrStatus": "DNF",
+            "points": 0
+          },
+          {
+            "positionLabel": "NC",
+            "driver": "Valtteri Bottas",
+            "team": "Cadillac",
             "timeOrStatus": "DNF",
             "points": 0
           },

@@ -18089,7 +18089,7 @@
       "description": "里昂 作客 特鲁瓦（法甲 2026-27 赛季，北京时间）",
       "description_en": "Lyon at Troyes (Ligue 1 2026-27, Beijing time)",
       "url": "https://www.ligue1.com/fixtures-results",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2026-12-06",
       "verified_by": "auto",
       "teams": {
@@ -18109,8 +18109,15 @@
       "details": {
         "主场": "特鲁瓦",
         "客场": "里昂",
+        "比分": "特鲁瓦 1 - 2 里昂",
         "场馆": "Stade de l'Aube",
         "城市": "Paris"
+      },
+      "result": {
+        "home_score": 1,
+        "away_score": 2,
+        "winner": "away",
+        "status": "FT"
       }
     },
     {
