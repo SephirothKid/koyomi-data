@@ -22697,7 +22697,7 @@
       "description": "皇家马德里 作客 毕尔巴鄂竞技（西甲 2026-27 赛季，北京时间）",
       "description_en": "Real Madrid at Athletic Club (La Liga 2026-27, Beijing time)",
       "url": "https://www.laliga.com/laliga-ea-sports",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2026-12-06",
       "verified_by": "auto",
       "teams": {
@@ -22717,8 +22717,15 @@
       "details": {
         "主场": "毕尔巴鄂竞技",
         "客场": "皇家马德里",
+        "比分": "毕尔巴鄂竞技 1 - 1 皇家马德里",
         "场馆": "San Mamés",
         "城市": "Bilbao"
+      },
+      "result": {
+        "home_score": 1,
+        "away_score": 1,
+        "winner": "draw",
+        "status": "FT"
       }
     },
     {
@@ -22733,7 +22740,7 @@
       "description": "瓦伦西亚 作客 赫塔费（西甲 2026-27 赛季，北京时间）",
       "description_en": "Valencia at Getafe (La Liga 2026-27, Beijing time)",
       "url": "https://www.laliga.com/laliga-ea-sports",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2026-12-06",
       "verified_by": "auto",
       "teams": {
@@ -22753,8 +22760,15 @@
       "details": {
         "主场": "赫塔费",
         "客场": "瓦伦西亚",
+        "比分": "赫塔费 0 - 3 瓦伦西亚",
         "场馆": "Estadio Coliseum",
         "城市": "Getafe"
+      },
+      "result": {
+        "home_score": 0,
+        "away_score": 3,
+        "winner": "away",
+        "status": "FT"
       }
     },
     {

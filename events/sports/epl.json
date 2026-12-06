@@ -22353,7 +22353,7 @@
       "description": "阿森纳 作客 热刺（英超 2026-27 赛季，北京时间）",
       "description_en": "Arsenal at Tottenham Hotspur (Premier League 2026-27, Beijing time)",
       "url": "https://www.premierleague.com/fixtures",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2026-12-06",
       "verified_by": "auto",
       "teams": {
@@ -22373,8 +22373,15 @@
       "details": {
         "主场": "热刺",
         "客场": "阿森纳",
+        "比分": "热刺 1 - 1 阿森纳",
         "场馆": "Tottenham Hotspur Stadium",
         "城市": "London"
+      },
+      "result": {
+        "home_score": 1,
+        "away_score": 1,
+        "winner": "draw",
+        "status": "FT"
       }
     },
     {

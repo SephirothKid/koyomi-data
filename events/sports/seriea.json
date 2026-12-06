@@ -22224,7 +22224,7 @@
       "description": "乌迪内斯 作客 尤文图斯（意甲 2026-27 赛季，北京时间）",
       "description_en": "Udinese at Juventus (Serie A 2026-27, Beijing time)",
       "url": "https://www.legaseriea.it/en/serie-a/fixture-results",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2026-12-06",
       "verified_by": "auto",
       "teams": {
@@ -22244,8 +22244,15 @@
       "details": {
         "主场": "尤文图斯",
         "客场": "乌迪内斯",
+        "比分": "尤文图斯 4 - 0 乌迪内斯",
         "场馆": "Allianz Stadium",
         "城市": "Torino"
+      },
+      "result": {
+        "home_score": 4,
+        "away_score": 0,
+        "winner": "home",
+        "status": "FT"
       }
     },
     {

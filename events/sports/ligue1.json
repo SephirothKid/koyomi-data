@@ -18132,7 +18132,7 @@
       "description": "布雷斯特 作客 雷恩（法甲 2026-27 赛季，北京时间）",
       "description_en": "Brest at Stade Rennais (Ligue 1 2026-27, Beijing time)",
       "url": "https://www.ligue1.com/fixtures-results",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2026-12-06",
       "verified_by": "auto",
       "teams": {
@@ -18152,8 +18152,15 @@
       "details": {
         "主场": "雷恩",
         "客场": "布雷斯特",
+        "比分": "雷恩 4 - 3 布雷斯特",
         "场馆": "Roazhon Park",
         "城市": "Rennes"
+      },
+      "result": {
+        "home_score": 4,
+        "away_score": 3,
+        "winner": "home",
+        "status": "FT"
       }
     },
     {

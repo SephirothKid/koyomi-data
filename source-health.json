@@ -94,12 +94,12 @@
     "bundesliga": {
       "category": "sports",
       "checked_at": "2026-12-06",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "cba": {
       "category": "sports",
       "checked_at": "2026-12-06",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "csl": {
       "category": "sports",
@@ -129,7 +129,7 @@
     "nba": {
       "category": "sports",
       "checked_at": "2026-12-06",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "seriea": {
       "category": "sports",
@@ -195,12 +195,14 @@
     "kpl": {
       "category": "gaming",
       "checked_at": "2026-12-06",
-      "outcome": "updated"
+      "outcome": "skipped",
+      "last_error": "HTTP 429: https://api.pandascore.co/kog/leagues?page%5Bnumber%5D=1&page%5Bsize%5D=100"
     },
     "lpl": {
       "category": "gaming",
       "checked_at": "2026-12-06",
-      "outcome": "unchanged"
+      "outcome": "skipped",
+      "last_error": "HTTP 429: https://api.pandascore.co/lol/matches?filter%5Bleague_id%5D=294&range%5Bbegin_at%5D=2026-01-01%2C2099-12-31&page%5Bnumber%5D=1&page%5Bsize%5D=100&sort=begin_at"
     },
     "console-showcases": {
       "category": "gaming",
@@ -438,7 +440,7 @@
     "ittf-majors": {
       "category": "sports",
       "checked_at": "2026-12-06",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "wtt": {
       "category": "sports",
@@ -479,13 +481,13 @@
       "category": "sports",
       "checked_at": "2026-12-04",
       "outcome": "failed",
-      "last_error": "HTTP 404: https://en.volleyballworld.com/api/v1/globalschedule/competitions/2026/2"
+      "last_error": "HTTP 404: https://en.volleyballworld.com/api/v1/globalschedule/competitions/2026/1"
     },
     "vnl-women": {
       "category": "sports",
       "checked_at": "2026-12-04",
       "outcome": "failed",
-      "last_error": "HTTP 404: https://en.volleyballworld.com/api/v1/globalschedule/competitions/2026/3"
+      "last_error": "HTTP 404: https://en.volleyballworld.com/api/v1/globalschedule/competitions/2026/2"
     },
     "atp": {
       "category": "sports",
@@ -515,7 +517,7 @@
     "reverse1999": {
       "category": "gaming",
       "checked_at": "2026-12-06",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "worldcup-qualifiers-afc": {
       "category": "sports",
