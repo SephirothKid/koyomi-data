@@ -37,7 +37,7 @@
       "description_en": "Macao, China",
       "url": "https://www.worldtabletennis.com/eventInfo?eventId=3379",
       "status": "confirmed",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-06",
       "verified_by": "official"
     },
     {
@@ -54,7 +54,7 @@
       "description_en": "London, England",
       "url": "https://www.worldtabletennis.com/eventInfo?eventId=3216",
       "status": "confirmed",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-06",
       "verified_by": "official"
     },
     {
@@ -71,11 +71,11 @@
       "description_en": "Chengdu, China",
       "url": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
       "status": "confirmed",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-06",
       "verified_by": "official"
     }
   ],
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "table_tennis_schedules": {
     "ittf-majors-2026-e3379": {
       "archived": true,
@@ -15195,138 +15195,6 @@
           "date": "2026-12-04",
           "matches": [
             {
-              "id": "TTEXTEAM--------------GP0100410000",
-              "date": "2026-12-04",
-              "time": "10:00",
-              "discipline": "Mixed Teams",
-              "round": "Group 1",
-              "table": "Table 1",
-              "sides": [
-                {
-                  "names": [
-                    "Hong Kong, China Table Tennis Association Limited 8"
-                  ],
-                  "country": "HKG"
-                },
-                {
-                  "names": [
-                    "Great Britain 19"
-                  ],
-                  "country": "GBR"
-                }
-              ]
-            },
-            {
-              "id": "TTEXTEAM--------------GP0200410000",
-              "date": "2026-12-04",
-              "time": "10:00",
-              "discipline": "Mixed Teams",
-              "round": "Group 2",
-              "table": "Table 3",
-              "sides": [
-                {
-                  "names": [
-                    "Egyptian Table Tennis Federation 7"
-                  ],
-                  "country": "EGY"
-                },
-                {
-                  "names": [
-                    "Slovak Table Tennis Association 20"
-                  ],
-                  "country": "SVK"
-                }
-              ]
-            },
-            {
-              "id": "TTEXTEAM--------------GP0200430000",
-              "date": "2026-12-04",
-              "time": "10:00",
-              "discipline": "Mixed Teams",
-              "round": "Group 2",
-              "table": "Table 2",
-              "sides": [
-                {
-                  "names": [
-                    "Federatia Româna de Tenis de Masa 9"
-                  ],
-                  "country": "ROU"
-                },
-                {
-                  "names": [
-                    "Russian Olympic Committee 12"
-                  ],
-                  "country": "RUS"
-                }
-              ]
-            },
-            {
-              "id": "TTEXTEAM--------------GP0100420000",
-              "date": "2026-12-04",
-              "time": "12:00",
-              "discipline": "Mixed Teams",
-              "round": "Group 1",
-              "table": "Table 1",
-              "sides": [
-                {
-                  "names": [
-                    "Chinese Table Tennis Association 1"
-                  ],
-                  "country": "CHN"
-                },
-                {
-                  "names": [
-                    "Swedish Table Tennis Association 14"
-                  ],
-                  "country": "SWE"
-                }
-              ]
-            },
-            {
-              "id": "TTEXTEAM--------------GP0100430000",
-              "date": "2026-12-04",
-              "time": "12:00",
-              "discipline": "Mixed Teams",
-              "round": "Group 1",
-              "table": "Table 3",
-              "sides": [
-                {
-                  "names": [
-                    "Table Tennis Federation of India 10"
-                  ],
-                  "country": "IND"
-                },
-                {
-                  "names": [
-                    "Confederação Brasileira de Tenis de Mesa 11"
-                  ],
-                  "country": "BRA"
-                }
-              ]
-            },
-            {
-              "id": "TTEXTEAM--------------GP0200440000",
-              "date": "2026-12-04",
-              "time": "12:00",
-              "discipline": "Mixed Teams",
-              "round": "Group 2",
-              "table": "Table 2",
-              "sides": [
-                {
-                  "names": [
-                    "USA Table Tennis 15"
-                  ],
-                  "country": "USA"
-                },
-                {
-                  "names": [
-                    "Polish Table Tennis Federation 18"
-                  ],
-                  "country": "POL"
-                }
-              ]
-            },
-            {
               "id": "TTEXTEAM--------------GP0100440000",
               "date": "2026-12-04",
               "time": "17:30",
@@ -15623,6 +15491,7 @@
               "time": "20:30",
               "discipline": "Mixed Teams",
               "round": "11TH & 12TH PLACE",
+              "table": "Table 2",
               "sides": [
                 {
                   "names": [
@@ -15631,7 +15500,10 @@
                   "country": "GBR"
                 },
                 {
-                  "names": []
+                  "names": [
+                    "Federatia Româna de Tenis de Masa 9"
+                  ],
+                  "country": "ROU"
                 }
               ]
             },
@@ -15641,6 +15513,7 @@
               "time": "20:30",
               "discipline": "Mixed Teams",
               "round": "13TH & 14TH PLACE",
+              "table": "Table 1",
               "sides": [
                 {
                   "names": [
@@ -15653,6 +15526,121 @@
                     "Swedish Table Tennis Association 14"
                   ],
                   "country": "SWE"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "matches": [
+            {
+              "id": "TTEXTEAM--------------910-00010000",
+              "date": "2026-12-06",
+              "time": "09:30",
+              "discipline": "Mixed Teams",
+              "round": "9TH & 10TH PLACE",
+              "table": "Table 1",
+              "sides": [
+                {
+                  "names": [
+                    "Slovak Table Tennis Association 20"
+                  ],
+                  "country": "SVK"
+                },
+                {
+                  "names": [
+                    "Croatian Table Tennis Association 17"
+                  ],
+                  "country": "CRO"
+                }
+              ]
+            },
+            {
+              "id": "TTEXTEAM--------------56--00010000",
+              "date": "2026-12-06",
+              "time": "11:30",
+              "discipline": "Mixed Teams",
+              "round": "5TH & 6TH PLACE",
+              "table": "Table 1",
+              "sides": [
+                {
+                  "names": [
+                    "Fédération Française de Tennis de Table 6"
+                  ],
+                  "country": "FRA"
+                },
+                {
+                  "names": [
+                    "Russian Olympic Committee 12"
+                  ],
+                  "country": "RUS"
+                }
+              ]
+            },
+            {
+              "id": "TTEXTEAM--------------34--00010000",
+              "date": "2026-12-06",
+              "time": "13:30",
+              "discipline": "Mixed Teams",
+              "round": "BRONZE MEDAL",
+              "table": "Table 1",
+              "sides": [
+                {
+                  "names": [
+                    "Deutscher Tischtennis-Bund 4"
+                  ],
+                  "country": "GER"
+                },
+                {
+                  "names": [
+                    "Korea Table Tennis Association 3"
+                  ],
+                  "country": "KOR"
+                }
+              ]
+            },
+            {
+              "id": "TTEXTEAM--------------78--00010000",
+              "date": "2026-12-06",
+              "time": "18:00",
+              "discipline": "Mixed Teams",
+              "round": "7TH & 8TH PLACE",
+              "table": "Table 1",
+              "sides": [
+                {
+                  "names": [
+                    "Chinese Taipei Table Tennis Association 5"
+                  ],
+                  "country": "TPE"
+                },
+                {
+                  "names": [
+                    "Hong Kong, China Table Tennis Association Limited 8"
+                  ],
+                  "country": "HKG"
+                }
+              ]
+            },
+            {
+              "id": "TTEXTEAM--------------FNL-00010000",
+              "date": "2026-12-06",
+              "time": "20:00",
+              "discipline": "Mixed Teams",
+              "round": "FINAL",
+              "table": "Table 1",
+              "sides": [
+                {
+                  "names": [
+                    "Chinese Table Tennis Association 1"
+                  ],
+                  "country": "CHN"
+                },
+                {
+                  "names": [
+                    "Japan Table Tennis Association 2"
+                  ],
+                  "country": "JPN"
                 }
               ]
             }
