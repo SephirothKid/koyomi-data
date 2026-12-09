@@ -3,18 +3,18 @@
   "sources": {
     "cpa": {
       "category": "exam",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-09",
       "outcome": "unchanged"
     },
     "judicial-exam": {
       "category": "exam",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-09",
       "outcome": "unchanged"
     },
     "fgo": {
       "category": "gaming",
-      "checked_at": "2026-12-08",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-09",
+      "outcome": "updated"
     },
     "tw-public-holidays": {
       "category": "holidays",
@@ -99,7 +99,7 @@
     "cba": {
       "category": "sports",
       "checked_at": "2026-12-09",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "csl": {
       "category": "sports",
@@ -178,7 +178,7 @@
     },
     "arknights": {
       "category": "gaming",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-09",
       "outcome": "unchanged"
     },
     "cs2-tournaments": {
@@ -189,7 +189,7 @@
     },
     "epic-free": {
       "category": "gaming",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-09",
       "outcome": "unchanged"
     },
     "kpl": {
@@ -211,20 +211,18 @@
     },
     "genshin-impact": {
       "category": "gaming",
-      "checked_at": "2026-12-08",
-      "outcome": "skipped",
-      "last_error": "fetch failed: https://act-api-takumi-static.mihoyo.com/content_v2_user/app/16471662a82d418a/getContentList?iAppId=43&iChanId=721&iPageSize=20&iPage=1&sLangKey=zh-cn (fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 103.78.127.172:443, 103.78.127.166:443, 103.78.127.168:443, 103.78.127.165:443, 103.78.127.169:443, 103.78.127.171:443, 103.78.127.167:443, 103.78.127.170:443, timeout: 10000ms)); fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 103.78.127.172:443, 103.78.127.166:443, 103.78.127.168:443, 103.78.127.165:443, 103.78.127.169:443, 103.78.127.171:443, 103.78.127.167:443, 103.78.127.170:443, timeout: 10000ms)"
+      "checked_at": "2026-12-09",
+      "outcome": "unchanged"
     },
     "honkai-star-rail": {
       "category": "gaming",
-      "checked_at": "2026-12-08",
-      "outcome": "skipped",
-      "last_error": "fetch failed: https://act-api-takumi-static.mihoyo.com/content_v2_user/app/1963de8dc19e461c/getContentList?iChanId=255&iPageSize=20&iPage=1&sLangKey=zh-cn (fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 103.78.127.166:443, 103.78.127.170:443, 103.78.127.165:443, 103.78.127.167:443, 103.78.127.172:443, 103.78.127.168:443, 103.78.127.169:443, 103.78.127.171:443, timeout: 10000ms)); fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 103.78.127.166:443, 103.78.127.170:443, 103.78.127.165:443, 103.78.127.167:443, 103.78.127.172:443, 103.78.127.168:443, 103.78.127.169:443, 103.78.127.171:443, timeout: 10000ms)"
+      "checked_at": "2026-12-09",
+      "outcome": "unchanged"
     },
     "zenless-zone-zero": {
       "category": "gaming",
       "checked_at": "2026-12-09",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "rawg-releases": {
       "category": "gaming",
@@ -243,7 +241,7 @@
     },
     "accounting-qualification": {
       "category": "exam",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-09",
       "outcome": "unchanged"
     },
     "adult-gaokao": {
@@ -303,13 +301,14 @@
     },
     "ncre": {
       "category": "exam",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-09",
       "outcome": "unchanged"
     },
     "nurse-qualification": {
       "category": "exam",
       "checked_at": "2026-12-08",
-      "outcome": "updated"
+      "outcome": "failed",
+      "last_error": "HTTP 403: https://www.21wecan.com/wsrcw/c100199/hushizhiyezhige.shtml"
     },
     "patent-agent": {
       "category": "exam",
@@ -318,7 +317,7 @@
     },
     "pets": {
       "category": "exam",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-09",
       "outcome": "unchanged"
     },
     "physician-qualification": {
@@ -358,27 +357,27 @@
     },
     "tax-agent": {
       "category": "exam",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-09",
       "outcome": "unchanged"
     },
     "civil-service-provincial": {
       "category": "exam",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-09",
       "outcome": "unchanged"
     },
     "cet": {
       "category": "exam",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-09",
       "outcome": "unchanged"
     },
     "civil-service-national": {
       "category": "exam",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-09",
       "outcome": "unchanged"
     },
     "postgraduate-exam": {
       "category": "exam",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-09",
       "outcome": "unchanged"
     },
     "ruankao": {
@@ -388,7 +387,7 @@
     },
     "teacher-qualification": {
       "category": "exam",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-09",
       "outcome": "unchanged"
     },
     "astronomical-events": {
@@ -500,8 +499,7 @@
     "xiamen-marathon": {
       "category": "sports",
       "checked_at": "2026-12-09",
-      "outcome": "skipped",
-      "last_error": "fetch failed: https://www.xmim.org/api/brand-website/website/getWebsiteTopDeatil (fetch failed; EAI_AGAIN: getaddrinfo EAI_AGAIN www.xmim.org); fetch failed; EAI_AGAIN: getaddrinfo EAI_AGAIN www.xmim.org"
+      "outcome": "unchanged"
     },
     "final-fantasy-xiv": {
       "category": "gaming",
@@ -540,27 +538,27 @@
     },
     "hkdse": {
       "category": "exam",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-09",
       "outcome": "unchanged"
     },
     "macao-jae": {
       "category": "exam",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-09",
       "outcome": "unchanged"
     },
     "sat": {
       "category": "exam",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-09",
       "outcome": "unchanged"
     },
     "tw-ast": {
       "category": "exam",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-09",
       "outcome": "unchanged"
     },
     "tw-gsat": {
       "category": "exam",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-09",
       "outcome": "unchanged"
     },
     "jlpt-cn": {
@@ -607,7 +605,7 @@
     "arknights-endfield": {
       "category": "gaming",
       "checked_at": "2026-12-09",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "infinity-nikki": {
       "category": "gaming",
@@ -622,7 +620,7 @@
     "nikke-cn": {
       "category": "gaming",
       "checked_at": "2026-12-09",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "honkai-impact-3rd": {
       "category": "gaming",
@@ -632,12 +630,13 @@
     "pc-game-pass": {
       "category": "gaming",
       "checked_at": "2026-12-09",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "vct-cn": {
       "category": "gaming",
       "checked_at": "2026-12-09",
-      "outcome": "updated"
+      "outcome": "failed",
+      "last_error": "VCT CN: bracket section contains matches outside stage 117286002063934760"
     }
   }
 }

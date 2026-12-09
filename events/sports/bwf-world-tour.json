@@ -258029,12 +258029,12 @@
                   17
                 ],
                 [
-                  9,
-                  12
+                  21,
+                  18
                 ]
               ],
-              "winner": 0,
-              "status": "active",
+              "winner": 1,
+              "status": "completed",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 1"
@@ -258063,12 +258063,12 @@
                   21
                 ],
                 [
-                  4,
-                  5
+                  15,
+                  21
                 ]
               ],
-              "winner": 0,
-              "status": "active",
+              "winner": 2,
+              "status": "completed",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 2"
@@ -258091,9 +258091,18 @@
                 ],
                 "country": "JPN"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+              "games": [
+                [
+                  17,
+                  21
+                ],
+                [
+                  18,
+                  21
+                ]
+              ],
+              "winner": 2,
+              "status": "completed",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 1"
@@ -258118,9 +258127,18 @@
                 ],
                 "country": "DEN"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+              "games": [
+                [
+                  21,
+                  14
+                ],
+                [
+                  21,
+                  13
+                ]
+              ],
+              "winner": 1,
+              "status": "completed",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 2"
@@ -258145,9 +258163,18 @@
                 ],
                 "country": "FRA"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+              "games": [
+                [
+                  13,
+                  21
+                ],
+                [
+                  17,
+                  21
+                ]
+              ],
+              "winner": 2,
+              "status": "completed",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 1"
@@ -258170,9 +258197,22 @@
                 ],
                 "country": "TPE"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+              "games": [
+                [
+                  21,
+                  10
+                ],
+                [
+                  16,
+                  21
+                ],
+                [
+                  13,
+                  21
+                ]
+              ],
+              "winner": 2,
+              "status": "completed",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 2"
@@ -258195,9 +258235,18 @@
                 ],
                 "country": "IND"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+              "games": [
+                [
+                  21,
+                  19
+                ],
+                [
+                  21,
+                  18
+                ]
+              ],
+              "winner": 1,
+              "status": "completed",
               "outcome": 0,
               "start": "2026-12-09T09:00:00Z",
               "timing": "scheduled",
@@ -258221,12 +258270,55 @@
                 ],
                 "country": "IND"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+              "games": [
+                [
+                  10,
+                  21
+                ],
+                [
+                  12,
+                  21
+                ]
+              ],
+              "winner": 2,
+              "status": "completed",
               "outcome": 0,
               "start": "2026-12-09T09:00:00Z",
               "timing": "scheduled",
+              "court": "Court 2"
+            },
+            {
+              "id": "1580820",
+              "code": "53",
+              "date": "2026-12-09",
+              "discipline": "WS",
+              "round": "R1",
+              "side1": {
+                "names": [
+                  "Akane YAMAGUCHI"
+                ],
+                "country": "JPN"
+              },
+              "side2": {
+                "names": [
+                  "Pornpawee CHOCHUWONG"
+                ],
+                "country": "THA"
+              },
+              "games": [
+                [
+                  21,
+                  16
+                ],
+                [
+                  21,
+                  18
+                ]
+              ],
+              "winner": 1,
+              "status": "completed",
+              "outcome": 0,
+              "timing": "followed_by",
               "court": "Court 2"
             },
             {
@@ -258249,34 +258341,62 @@
                 ],
                 "country": "CHN"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+              "games": [
+                [
+                  21,
+                  18
+                ],
+                [
+                  16,
+                  21
+                ],
+                [
+                  21,
+                  14
+                ]
+              ],
+              "winner": 1,
+              "status": "completed",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 1"
             },
             {
-              "id": "1580820",
-              "code": "53",
+              "id": "1580805",
+              "code": "102",
               "date": "2026-12-09",
-              "discipline": "WS",
+              "discipline": "MD",
               "round": "R1",
               "side1": {
                 "names": [
-                  "Akane YAMAGUCHI"
+                  "KIM Won Ho",
+                  "SEO Seung Jae"
                 ],
-                "country": "JPN"
+                "country": "KOR"
               },
               "side2": {
                 "names": [
-                  "Pornpawee CHOCHUWONG"
+                  "Fajar ALFIAN",
+                  "Muhammad Shohibul FIKRI"
                 ],
-                "country": "THA"
+                "country": "INA"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+              "games": [
+                [
+                  22,
+                  20
+                ],
+                [
+                  19,
+                  21
+                ],
+                [
+                  21,
+                  14
+                ]
+              ],
+              "winner": 1,
+              "status": "completed",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 2"
@@ -258301,30 +258421,39 @@
                 ],
                 "country": "THA"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+              "games": [
+                [
+                  21,
+                  8
+                ],
+                [
+                  21,
+                  11
+                ]
+              ],
+              "winner": 1,
+              "status": "completed",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 1"
             },
             {
-              "id": "1580805",
-              "code": "102",
+              "id": "1580790",
+              "code": "129",
               "date": "2026-12-09",
-              "discipline": "MD",
+              "discipline": "WD",
               "round": "R1",
               "side1": {
                 "names": [
-                  "KIM Won Ho",
-                  "SEO Seung Jae"
+                  "Rin IWANAGA",
+                  "Kie NAKANISHI"
                 ],
-                "country": "KOR"
+                "country": "JPN"
               },
               "side2": {
                 "names": [
-                  "Fajar ALFIAN",
-                  "Muhammad Shohibul FIKRI"
+                  "Amallia Cahaya PRATIWI",
+                  "Siti Fadia Silva RAMADHANTI"
                 ],
                 "country": "INA"
               },
@@ -258353,32 +258482,37 @@
                 ],
                 "country": "FRA"
               },
-              "games": [],
+              "games": [
+                [
+                  15,
+                  16
+                ]
+              ],
               "winner": 0,
-              "status": "scheduled",
+              "status": "active",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 1"
             },
             {
-              "id": "1580790",
-              "code": "129",
+              "id": "1580836",
+              "code": "131",
               "date": "2026-12-09",
               "discipline": "WD",
               "round": "R1",
               "side1": {
                 "names": [
-                  "Rin IWANAGA",
-                  "Kie NAKANISHI"
+                  "Pearly TAN",
+                  "THINAAH Muralitharan"
                 ],
-                "country": "JPN"
+                "country": "MAS"
               },
               "side2": {
                 "names": [
-                  "Amallia Cahaya PRATIWI",
-                  "Siti Fadia Silva RAMADHANTI"
+                  "BAEK Ha Na",
+                  "LEE So Hee"
                 ],
-                "country": "INA"
+                "country": "KOR"
               },
               "games": [],
               "winner": 0,
@@ -258413,33 +258547,6 @@
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 1"
-            },
-            {
-              "id": "1580836",
-              "code": "131",
-              "date": "2026-12-09",
-              "discipline": "WD",
-              "round": "R1",
-              "side1": {
-                "names": [
-                  "Pearly TAN",
-                  "THINAAH Muralitharan"
-                ],
-                "country": "MAS"
-              },
-              "side2": {
-                "names": [
-                  "BAEK Ha Na",
-                  "LEE So Hee"
-                ],
-                "country": "KOR"
-              },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
-              "outcome": 0,
-              "timing": "followed_by",
-              "court": "Court 2"
             }
           ]
         },
