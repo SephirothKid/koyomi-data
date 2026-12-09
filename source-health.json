@@ -99,12 +99,13 @@
     "cba": {
       "category": "sports",
       "checked_at": "2026-12-09",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "csl": {
       "category": "sports",
       "checked_at": "2026-12-09",
-      "outcome": "unchanged"
+      "outcome": "skipped",
+      "last_error": "fetch failed: https://api.cfl-china.cn/frontweb/api/tournaments?competition_code=CSL (fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 180.88.51.71:443, 180.88.51.67:443, 180.88.51.74:443, 180.88.51.68:443, 180.88.51.70:443, 180.88.51.72:443, 180.88.51.69:443, 180.88.51.66:443, timeout: 10000ms)); fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 180.88.51.71:443, 180.88.51.67:443, 180.88.51.74:443, 180.88.51.68:443, 180.88.51.70:443, 180.88.51.72:443, 180.88.51.69:443, 180.88.51.66:443, timeout: 10000ms)"
     },
     "epl": {
       "category": "sports",
@@ -159,7 +160,7 @@
     "ucl": {
       "category": "sports",
       "checked_at": "2026-12-09",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "uecl": {
       "category": "sports",
@@ -451,7 +452,7 @@
     "bwf-world-tour": {
       "category": "sports",
       "checked_at": "2026-12-09",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "motogp": {
       "category": "sports",
