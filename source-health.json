@@ -129,7 +129,7 @@
     "nba": {
       "category": "sports",
       "checked_at": "2026-12-09",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "seriea": {
       "category": "sports",
@@ -159,7 +159,7 @@
     "ucl": {
       "category": "sports",
       "checked_at": "2026-12-09",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "uecl": {
       "category": "sports",
@@ -500,7 +500,8 @@
     "xiamen-marathon": {
       "category": "sports",
       "checked_at": "2026-12-09",
-      "outcome": "unchanged"
+      "outcome": "skipped",
+      "last_error": "fetch failed: https://www.xmim.org/api/brand-website/website/getWebsiteTopDeatil (fetch failed; EAI_AGAIN: getaddrinfo EAI_AGAIN www.xmim.org); fetch failed; EAI_AGAIN: getaddrinfo EAI_AGAIN www.xmim.org"
     },
     "final-fantasy-xiv": {
       "category": "gaming",
@@ -525,17 +526,17 @@
     "snooker-masters": {
       "category": "sports",
       "checked_at": "2026-12-09",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "snooker-uk-championship": {
       "category": "sports",
       "checked_at": "2026-12-09",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "snooker-world-championship": {
       "category": "sports",
       "checked_at": "2026-12-09",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "hkdse": {
       "category": "exam",
