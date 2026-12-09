@@ -258438,33 +258438,6 @@
               "court": "Court 1"
             },
             {
-              "id": "1580790",
-              "code": "129",
-              "date": "2026-12-09",
-              "discipline": "WD",
-              "round": "R1",
-              "side1": {
-                "names": [
-                  "Rin IWANAGA",
-                  "Kie NAKANISHI"
-                ],
-                "country": "JPN"
-              },
-              "side2": {
-                "names": [
-                  "Amallia Cahaya PRATIWI",
-                  "Siti Fadia Silva RAMADHANTI"
-                ],
-                "country": "INA"
-              },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
-              "outcome": 0,
-              "timing": "followed_by",
-              "court": "Court 2"
-            },
-            {
               "id": "1580770",
               "code": "30",
               "date": "2026-12-09",
@@ -258484,39 +258457,56 @@
               },
               "games": [
                 [
-                  15,
-                  16
+                  17,
+                  21
+                ],
+                [
+                  21,
+                  6
+                ],
+                [
+                  21,
+                  23
                 ]
               ],
-              "winner": 0,
-              "status": "active",
+              "winner": 2,
+              "status": "completed",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 1"
             },
             {
-              "id": "1580836",
-              "code": "131",
+              "id": "1580790",
+              "code": "129",
               "date": "2026-12-09",
               "discipline": "WD",
               "round": "R1",
               "side1": {
                 "names": [
-                  "Pearly TAN",
-                  "THINAAH Muralitharan"
+                  "Rin IWANAGA",
+                  "Kie NAKANISHI"
                 ],
-                "country": "MAS"
+                "country": "JPN"
               },
               "side2": {
                 "names": [
-                  "BAEK Ha Na",
-                  "LEE So Hee"
+                  "Amallia Cahaya PRATIWI",
+                  "Siti Fadia Silva RAMADHANTI"
                 ],
-                "country": "KOR"
+                "country": "INA"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+              "games": [
+                [
+                  21,
+                  16
+                ],
+                [
+                  21,
+                  14
+                ]
+              ],
+              "winner": 1,
+              "status": "completed",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 2"
@@ -258541,12 +258531,61 @@
                 ],
                 "country": "TPE"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+              "games": [
+                [
+                  21,
+                  18
+                ],
+                [
+                  21,
+                  18
+                ]
+              ],
+              "winner": 1,
+              "status": "completed",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 1"
+            },
+            {
+              "id": "1580836",
+              "code": "131",
+              "date": "2026-12-09",
+              "discipline": "WD",
+              "round": "R1",
+              "side1": {
+                "names": [
+                  "Pearly TAN",
+                  "THINAAH Muralitharan"
+                ],
+                "country": "MAS"
+              },
+              "side2": {
+                "names": [
+                  "BAEK Ha Na",
+                  "LEE So Hee"
+                ],
+                "country": "KOR"
+              },
+              "games": [
+                [
+                  20,
+                  22
+                ],
+                [
+                  21,
+                  16
+                ],
+                [
+                  11,
+                  21
+                ]
+              ],
+              "winner": 2,
+              "status": "completed",
+              "outcome": 0,
+              "timing": "followed_by",
+              "court": "Court 2"
             }
           ]
         },
