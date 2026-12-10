@@ -258982,9 +258982,18 @@
                 ],
                 "country": "CHN"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+              "games": [
+                [
+                  27,
+                  25
+                ],
+                [
+                  23,
+                  21
+                ]
+              ],
+              "winner": 1,
+              "status": "completed",
               "outcome": 0,
               "start": "2026-12-10T09:00:00Z",
               "timing": "scheduled",
@@ -259008,12 +259017,55 @@
                 ],
                 "country": "CAN"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+              "games": [
+                [
+                  21,
+                  19
+                ],
+                [
+                  21,
+                  13
+                ]
+              ],
+              "winner": 1,
+              "status": "completed",
               "outcome": 0,
               "start": "2026-12-10T09:00:00Z",
               "timing": "scheduled",
+              "court": "Court 2"
+            },
+            {
+              "id": "1580830",
+              "code": "50",
+              "date": "2026-12-10",
+              "discipline": "WS",
+              "round": "R2",
+              "side1": {
+                "names": [
+                  "Akane YAMAGUCHI"
+                ],
+                "country": "JPN"
+              },
+              "side2": {
+                "names": [
+                  "PUSARLA V. Sindhu"
+                ],
+                "country": "IND"
+              },
+              "games": [
+                [
+                  21,
+                  17
+                ],
+                [
+                  21,
+                  12
+                ]
+              ],
+              "winner": 1,
+              "status": "completed",
+              "outcome": 0,
+              "timing": "followed_by",
               "court": "Court 2"
             },
             {
@@ -259036,61 +259088,22 @@
                 ],
                 "country": "CHN"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
-              "outcome": 0,
-              "timing": "followed_by",
-              "court": "Court 1"
-            },
-            {
-              "id": "1580830",
-              "code": "50",
-              "date": "2026-12-10",
-              "discipline": "WS",
-              "round": "R2",
-              "side1": {
-                "names": [
-                  "Akane YAMAGUCHI"
+              "games": [
+                [
+                  21,
+                  14
                 ],
-                "country": "JPN"
-              },
-              "side2": {
-                "names": [
-                  "PUSARLA V. Sindhu"
+                [
+                  11,
+                  21
                 ],
-                "country": "IND"
-              },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
-              "outcome": 0,
-              "timing": "followed_by",
-              "court": "Court 2"
-            },
-            {
-              "id": "1580766",
-              "code": "167",
-              "date": "2026-12-10",
-              "discipline": "XD",
-              "round": "R2",
-              "side1": {
-                "names": [
-                  "FENG Yan Zhe",
-                  "HUANG Dong Ping"
-                ],
-                "country": "CHN"
-              },
-              "side2": {
-                "names": [
-                  "YE Hong Wei",
-                  "Nicole Gonzales CHAN"
-                ],
-                "country": "TPE"
-              },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+                [
+                  21,
+                  11
+                ]
+              ],
+              "winner": 1,
+              "status": "completed",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 1"
@@ -259115,9 +259128,92 @@
                 ],
                 "country": "THA"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+              "games": [
+                [
+                  21,
+                  14
+                ],
+                [
+                  21,
+                  9
+                ]
+              ],
+              "winner": 1,
+              "status": "completed",
+              "outcome": 0,
+              "timing": "followed_by",
+              "court": "Court 2"
+            },
+            {
+              "id": "1580766",
+              "code": "167",
+              "date": "2026-12-10",
+              "discipline": "XD",
+              "round": "R2",
+              "side1": {
+                "names": [
+                  "FENG Yan Zhe",
+                  "HUANG Dong Ping"
+                ],
+                "country": "CHN"
+              },
+              "side2": {
+                "names": [
+                  "YE Hong Wei",
+                  "Nicole Gonzales CHAN"
+                ],
+                "country": "TPE"
+              },
+              "games": [
+                [
+                  21,
+                  15
+                ],
+                [
+                  21,
+                  9
+                ]
+              ],
+              "winner": 1,
+              "status": "completed",
+              "outcome": 0,
+              "timing": "followed_by",
+              "court": "Court 1"
+            },
+            {
+              "id": "1580827",
+              "code": "27",
+              "date": "2026-12-10",
+              "discipline": "MS",
+              "round": "R2",
+              "side1": {
+                "names": [
+                  "Anders ANTONSEN"
+                ],
+                "country": "DEN"
+              },
+              "side2": {
+                "names": [
+                  "Lakshya SEN"
+                ],
+                "country": "IND"
+              },
+              "games": [
+                [
+                  21,
+                  18
+                ],
+                [
+                  19,
+                  21
+                ],
+                [
+                  15,
+                  21
+                ]
+              ],
+              "winner": 2,
+              "status": "completed",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 2"
@@ -259142,59 +259238,18 @@
                 ],
                 "country": "KOR"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
-              "outcome": 0,
-              "timing": "followed_by",
-              "court": "Court 1"
-            },
-            {
-              "id": "1580827",
-              "code": "27",
-              "date": "2026-12-10",
-              "discipline": "MS",
-              "round": "R2",
-              "side1": {
-                "names": [
-                  "Anders ANTONSEN"
+              "games": [
+                [
+                  12,
+                  21
                 ],
-                "country": "DEN"
-              },
-              "side2": {
-                "names": [
-                  "Lakshya SEN"
-                ],
-                "country": "IND"
-              },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
-              "outcome": 0,
-              "timing": "followed_by",
-              "court": "Court 2"
-            },
-            {
-              "id": "1580793",
-              "code": "31",
-              "date": "2026-12-10",
-              "discipline": "MS",
-              "round": "R2",
-              "side1": {
-                "names": [
-                  "Kunlavut VITIDSARN"
-                ],
-                "country": "THA"
-              },
-              "side2": {
-                "names": [
-                  "Alex LANIER"
-                ],
-                "country": "FRA"
-              },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+                [
+                  11,
+                  21
+                ]
+              ],
+              "winner": 2,
+              "status": "completed",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 1"
@@ -259219,12 +259274,59 @@
                 ],
                 "country": "INA"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+              "games": [
+                [
+                  22,
+                  20
+                ],
+                [
+                  9,
+                  21
+                ],
+                [
+                  19,
+                  21
+                ]
+              ],
+              "winner": 2,
+              "status": "completed",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 2"
+            },
+            {
+              "id": "1580793",
+              "code": "31",
+              "date": "2026-12-10",
+              "discipline": "MS",
+              "round": "R2",
+              "side1": {
+                "names": [
+                  "Kunlavut VITIDSARN"
+                ],
+                "country": "THA"
+              },
+              "side2": {
+                "names": [
+                  "Alex LANIER"
+                ],
+                "country": "FRA"
+              },
+              "games": [
+                [
+                  21,
+                  16
+                ],
+                [
+                  21,
+                  19
+                ]
+              ],
+              "winner": 1,
+              "status": "completed",
+              "outcome": 0,
+              "timing": "followed_by",
+              "court": "Court 1"
             }
           ]
         },
