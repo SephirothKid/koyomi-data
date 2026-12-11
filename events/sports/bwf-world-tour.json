@@ -592,7 +592,7 @@
         "bwf_level": "World Tour Finals",
         "bwf_results_url": "https://bwfworldtourfinals.bwfbadminton.com/tournament/5602/hsbc-bwf-world-tour-finals-2026/results/",
         "bwf_draws_url": "https://bwfworldtourfinals.bwfbadminton.com/tournament/5602/hsbc-bwf-world-tour-finals-2026/draws/",
-        "bwf_match_count": "60",
+        "bwf_match_count": "70",
         "bwf_has_times": "true",
         "bwf_schedule_state": "available"
       }
@@ -259727,12 +259727,12 @@
                   17
                 ],
                 [
-                  9,
-                  7
+                  21,
+                  16
                 ]
               ],
-              "winner": 0,
-              "status": "active",
+              "winner": 1,
+              "status": "completed",
               "outcome": 0,
               "start": "2026-12-11T09:00:00Z",
               "timing": "scheduled",
@@ -259762,12 +259762,12 @@
                   12
                 ],
                 [
-                  4,
-                  4
+                  21,
+                  9
                 ]
               ],
-              "winner": 0,
-              "status": "active",
+              "winner": 1,
+              "status": "completed",
               "outcome": 0,
               "start": "2026-12-11T09:00:00Z",
               "timing": "scheduled",
@@ -259793,9 +259793,18 @@
                 ],
                 "country": "CHN"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+              "games": [
+                [
+                  21,
+                  18
+                ],
+                [
+                  21,
+                  15
+                ]
+              ],
+              "winner": 1,
+              "status": "completed",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 1"
@@ -259818,9 +259827,58 @@
                 ],
                 "country": "FRA"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+              "games": [
+                [
+                  21,
+                  12
+                ],
+                [
+                  21,
+                  13
+                ]
+              ],
+              "winner": 1,
+              "status": "completed",
+              "outcome": 0,
+              "timing": "followed_by",
+              "court": "Court 2"
+            },
+            {
+              "id": "1580828",
+              "code": "149",
+              "date": "2026-12-11",
+              "discipline": "WD",
+              "round": "R3",
+              "side1": {
+                "names": [
+                  "HSU Yin-Hui",
+                  "LIN Jhih Yun"
+                ],
+                "country": "TPE"
+              },
+              "side2": {
+                "names": [
+                  "Gabriela STOEVA",
+                  "Stefani STOEVA"
+                ],
+                "country": "BUL"
+              },
+              "games": [
+                [
+                  19,
+                  21
+                ],
+                [
+                  21,
+                  18
+                ],
+                [
+                  21,
+                  12
+                ]
+              ],
+              "winner": 1,
+              "status": "completed",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 2"
@@ -259843,39 +259901,21 @@
                 ],
                 "country": "THA"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+              "games": [
+                [
+                  21,
+                  16
+                ],
+                [
+                  21,
+                  13
+                ]
+              ],
+              "winner": 1,
+              "status": "completed",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 1"
-            },
-            {
-              "id": "1580828",
-              "code": "149",
-              "date": "2026-12-11",
-              "discipline": "WD",
-              "round": "R3",
-              "side1": {
-                "names": [
-                  "HSU Yin-Hui",
-                  "LIN Jhih Yun"
-                ],
-                "country": "TPE"
-              },
-              "side2": {
-                "names": [
-                  "Gabriela STOEVA",
-                  "Stefani STOEVA"
-                ],
-                "country": "BUL"
-              },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
-              "outcome": 0,
-              "timing": "followed_by",
-              "court": "Court 2"
             },
             {
               "id": "1580837",
@@ -259895,9 +259935,22 @@
                 ],
                 "country": "INA"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+              "games": [
+                [
+                  13,
+                  21
+                ],
+                [
+                  21,
+                  17
+                ],
+                [
+                  17,
+                  21
+                ]
+              ],
+              "winner": 2,
+              "status": "completed",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 1"
@@ -259920,9 +259973,58 @@
                 ],
                 "country": "TPE"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+              "games": [
+                [
+                  14,
+                  21
+                ],
+                [
+                  14,
+                  21
+                ]
+              ],
+              "winner": 2,
+              "status": "completed",
+              "outcome": 0,
+              "timing": "followed_by",
+              "court": "Court 2"
+            },
+            {
+              "id": "1580784",
+              "code": "133",
+              "date": "2026-12-11",
+              "discipline": "WD",
+              "round": "R3",
+              "side1": {
+                "names": [
+                  "Amallia Cahaya PRATIWI",
+                  "Siti Fadia Silva RAMADHANTI"
+                ],
+                "country": "INA"
+              },
+              "side2": {
+                "names": [
+                  "BAEK Ha Na",
+                  "LEE So Hee"
+                ],
+                "country": "KOR"
+              },
+              "games": [
+                [
+                  21,
+                  23
+                ],
+                [
+                  21,
+                  16
+                ],
+                [
+                  21,
+                  16
+                ]
+              ],
+              "winner": 1,
+              "status": "completed",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 2"
@@ -259947,6 +260049,77 @@
                 ],
                 "country": "JPN"
               },
+              "games": [
+                [
+                  21,
+                  15
+                ],
+                [
+                  18,
+                  21
+                ],
+                [
+                  21,
+                  18
+                ]
+              ],
+              "winner": 1,
+              "status": "completed",
+              "outcome": 0,
+              "timing": "followed_by",
+              "court": "Court 1"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "matches": [
+            {
+              "id": "1580822",
+              "code": "113",
+              "date": "2026-12-12",
+              "discipline": "MD",
+              "round": "SF",
+              "side1": {
+                "names": [
+                  "Daniel LUNDGAARD",
+                  "Mads VESTERGAARD"
+                ],
+                "country": "DEN"
+              },
+              "side2": {
+                "names": [
+                  "KIM Won Ho",
+                  "SEO Seung Jae"
+                ],
+                "country": "KOR"
+              },
+              "games": [],
+              "winner": 0,
+              "status": "scheduled",
+              "outcome": 0,
+              "start": "2026-12-12T01:30:00Z",
+              "timing": "scheduled",
+              "court": "Court 1"
+            },
+            {
+              "id": "1580775",
+              "code": "73",
+              "date": "2026-12-12",
+              "discipline": "WS",
+              "round": "SF",
+              "side1": {
+                "names": [
+                  "Akane YAMAGUCHI"
+                ],
+                "country": "JPN"
+              },
+              "side2": {
+                "names": [
+                  "WANG Zhi Yi"
+                ],
+                "country": "CHN"
+              },
               "games": [],
               "winner": 0,
               "status": "scheduled",
@@ -259955,11 +260128,118 @@
               "court": "Court 1"
             },
             {
-              "id": "1580784",
-              "code": "133",
-              "date": "2026-12-11",
+              "id": "1580817",
+              "code": "112",
+              "date": "2026-12-12",
+              "discipline": "MD",
+              "round": "SF",
+              "side1": {
+                "names": [
+                  "GOH Sze Fei",
+                  "Nur IZZUDDIN"
+                ],
+                "country": "MAS"
+              },
+              "side2": {
+                "names": [
+                  "CHEN Bo Yang",
+                  "LIU Yi"
+                ],
+                "country": "CHN"
+              },
+              "games": [],
+              "winner": 0,
+              "status": "scheduled",
+              "outcome": 0,
+              "timing": "followed_by",
+              "court": "Court 1"
+            },
+            {
+              "id": "1580776",
+              "code": "74",
+              "date": "2026-12-12",
+              "discipline": "WS",
+              "round": "SF",
+              "side1": {
+                "names": [
+                  "CHEN Yu Fei"
+                ],
+                "country": "CHN"
+              },
+              "side2": {
+                "names": [
+                  "Tomoka MIYAZAKI"
+                ],
+                "country": "JPN"
+              },
+              "games": [],
+              "winner": 0,
+              "status": "scheduled",
+              "outcome": 0,
+              "timing": "followed_by",
+              "court": "Court 1"
+            },
+            {
+              "id": "1580795",
+              "code": "190",
+              "date": "2026-12-12",
+              "discipline": "XD",
+              "round": "SF",
+              "side1": {
+                "names": [
+                  "FENG Yan Zhe",
+                  "HUANG Dong Ping"
+                ],
+                "country": "CHN"
+              },
+              "side2": {
+                "names": [
+                  "Akira KOGA",
+                  "Natsu SAITO"
+                ],
+                "country": "JPN"
+              },
+              "games": [],
+              "winner": 0,
+              "status": "scheduled",
+              "outcome": 0,
+              "timing": "followed_by",
+              "court": "Court 1"
+            },
+            {
+              "id": "1580797",
+              "code": "191",
+              "date": "2026-12-12",
+              "discipline": "XD",
+              "round": "SF",
+              "side1": {
+                "names": [
+                  "Mathias CHRISTIANSEN",
+                  "Alexandra BØJE"
+                ],
+                "country": "DEN"
+              },
+              "side2": {
+                "names": [
+                  "Thom GICQUEL",
+                  "Delphine DELRUE"
+                ],
+                "country": "FRA"
+              },
+              "games": [],
+              "winner": 0,
+              "status": "scheduled",
+              "outcome": 0,
+              "start": "2026-12-12T09:00:00Z",
+              "timing": "scheduled",
+              "court": "Court 1"
+            },
+            {
+              "id": "1580796",
+              "code": "151",
+              "date": "2026-12-12",
               "discipline": "WD",
-              "round": "R3",
+              "round": "SF",
               "side1": {
                 "names": [
                   "Amallia Cahaya PRATIWI",
@@ -259969,23 +260249,96 @@
               },
               "side2": {
                 "names": [
-                  "BAEK Ha Na",
-                  "LEE So Hee"
+                  "LIU Sheng Shu",
+                  "TAN Ning"
                 ],
-                "country": "KOR"
+                "country": "CHN"
               },
               "games": [],
               "winner": 0,
               "status": "scheduled",
               "outcome": 0,
               "timing": "followed_by",
-              "court": "Court 2"
+              "court": "Court 1"
+            },
+            {
+              "id": "1580781",
+              "code": "34",
+              "date": "2026-12-12",
+              "discipline": "MS",
+              "round": "SF",
+              "side1": {
+                "names": [
+                  "Alwi FARHAN"
+                ],
+                "country": "INA"
+              },
+              "side2": {
+                "names": [
+                  "CHOU Tien Chen"
+                ],
+                "country": "TPE"
+              },
+              "games": [],
+              "winner": 0,
+              "status": "scheduled",
+              "outcome": 0,
+              "timing": "followed_by",
+              "court": "Court 1"
+            },
+            {
+              "id": "1580803",
+              "code": "152",
+              "date": "2026-12-12",
+              "discipline": "WD",
+              "round": "SF",
+              "side1": {
+                "names": [
+                  "BAEK Ha Na",
+                  "LEE So Hee"
+                ],
+                "country": "KOR"
+              },
+              "side2": {
+                "names": [
+                  "Yuki FUKUSHIMA",
+                  "Mayu MATSUMOTO"
+                ],
+                "country": "JPN"
+              },
+              "games": [],
+              "winner": 0,
+              "status": "scheduled",
+              "outcome": 0,
+              "timing": "followed_by",
+              "court": "Court 1"
+            },
+            {
+              "id": "1580782",
+              "code": "35",
+              "date": "2026-12-12",
+              "discipline": "MS",
+              "round": "SF",
+              "side1": {
+                "names": [
+                  "Anders ANTONSEN"
+                ],
+                "country": "DEN"
+              },
+              "side2": {
+                "names": [
+                  "Lakshya SEN"
+                ],
+                "country": "IND"
+              },
+              "games": [],
+              "winner": 0,
+              "status": "scheduled",
+              "outcome": 0,
+              "timing": "followed_by",
+              "court": "Court 1"
             }
           ]
-        },
-        {
-          "date": "2026-12-12",
-          "matches": []
         },
         {
           "date": "2026-12-13",
@@ -260005,27 +260358,27 @@
               "match": {
                 "id": "34",
                 "code": "34",
-                "date": "2026-12-09",
+                "date": "2026-12-12",
                 "discipline": "MS",
                 "round": "SF",
                 "side1": {
                   "names": [
-                    "Bye"
+                    "Alwi FARHAN"
                   ],
-                  "country": ""
+                  "country": "INA"
                 },
                 "side2": {
                   "names": [
-                    "Bye"
+                    "CHOU Tien Chen"
                   ],
-                  "country": ""
+                  "country": "TPE"
                 },
                 "games": [],
                 "winner": 0,
                 "status": "scheduled",
                 "outcome": 0,
-                "timing": "date",
-                "court": ""
+                "timing": "followed_by",
+                "court": "Court 1"
               },
               "seeds": [
                 "",
@@ -260038,30 +260391,30 @@
               "match": {
                 "id": "35",
                 "code": "35",
-                "date": "2026-12-09",
+                "date": "2026-12-12",
                 "discipline": "MS",
                 "round": "SF",
                 "side1": {
                   "names": [
-                    "Bye"
+                    "Anders ANTONSEN"
                   ],
-                  "country": ""
+                  "country": "DEN"
                 },
                 "side2": {
                   "names": [
-                    "Bye"
+                    "Lakshya SEN"
                   ],
-                  "country": ""
+                  "country": "IND"
                 },
                 "games": [],
                 "winner": 0,
                 "status": "scheduled",
                 "outcome": 0,
-                "timing": "date",
-                "court": ""
+                "timing": "followed_by",
+                "court": "Court 1"
               },
               "seeds": [
-                "",
+                "2",
                 ""
               ]
             },
@@ -260112,30 +260465,30 @@
               "match": {
                 "id": "73",
                 "code": "73",
-                "date": "2026-12-09",
+                "date": "2026-12-12",
                 "discipline": "WS",
                 "round": "SF",
                 "side1": {
                   "names": [
-                    "Bye"
+                    "Akane YAMAGUCHI"
                   ],
-                  "country": ""
+                  "country": "JPN"
                 },
                 "side2": {
                   "names": [
-                    "Bye"
+                    "WANG Zhi Yi"
                   ],
-                  "country": ""
+                  "country": "CHN"
                 },
                 "games": [],
                 "winner": 0,
                 "status": "scheduled",
                 "outcome": 0,
-                "timing": "date",
-                "court": ""
+                "timing": "followed_by",
+                "court": "Court 1"
               },
               "seeds": [
-                "",
+                "1",
                 ""
               ]
             },
@@ -260145,27 +260498,27 @@
               "match": {
                 "id": "74",
                 "code": "74",
-                "date": "2026-12-09",
+                "date": "2026-12-12",
                 "discipline": "WS",
                 "round": "SF",
                 "side1": {
                   "names": [
-                    "Bye"
+                    "CHEN Yu Fei"
                   ],
-                  "country": ""
+                  "country": "CHN"
                 },
                 "side2": {
                   "names": [
-                    "Bye"
+                    "Tomoka MIYAZAKI"
                   ],
-                  "country": ""
+                  "country": "JPN"
                 },
                 "games": [],
                 "winner": 0,
                 "status": "scheduled",
                 "outcome": 0,
-                "timing": "date",
-                "court": ""
+                "timing": "followed_by",
+                "court": "Court 1"
               },
               "seeds": [
                 "",
@@ -260219,30 +260572,32 @@
               "match": {
                 "id": "112",
                 "code": "112",
-                "date": "2026-12-09",
+                "date": "2026-12-12",
                 "discipline": "MD",
                 "round": "SF",
                 "side1": {
                   "names": [
-                    "Bye"
+                    "GOH Sze Fei",
+                    "Nur IZZUDDIN"
                   ],
-                  "country": ""
+                  "country": "MAS"
                 },
                 "side2": {
                   "names": [
-                    "Bye"
+                    "CHEN Bo Yang",
+                    "LIU Yi"
                   ],
-                  "country": ""
+                  "country": "CHN"
                 },
                 "games": [],
                 "winner": 0,
                 "status": "scheduled",
                 "outcome": 0,
-                "timing": "date",
-                "court": ""
+                "timing": "followed_by",
+                "court": "Court 1"
               },
               "seeds": [
-                "",
+                "1",
                 ""
               ]
             },
@@ -260252,31 +260607,34 @@
               "match": {
                 "id": "113",
                 "code": "113",
-                "date": "2026-12-09",
+                "date": "2026-12-12",
                 "discipline": "MD",
                 "round": "SF",
                 "side1": {
                   "names": [
-                    "Bye"
+                    "Daniel LUNDGAARD",
+                    "Mads VESTERGAARD"
                   ],
-                  "country": ""
+                  "country": "DEN"
                 },
                 "side2": {
                   "names": [
-                    "Bye"
+                    "KIM Won Ho",
+                    "SEO Seung Jae"
                   ],
-                  "country": ""
+                  "country": "KOR"
                 },
                 "games": [],
                 "winner": 0,
                 "status": "scheduled",
                 "outcome": 0,
-                "timing": "date",
-                "court": ""
+                "start": "2026-12-12T01:30:00Z",
+                "timing": "scheduled",
+                "court": "Court 1"
               },
               "seeds": [
                 "",
-                ""
+                "2"
               ]
             },
             {
@@ -260326,27 +260684,29 @@
               "match": {
                 "id": "151",
                 "code": "151",
-                "date": "2026-12-09",
+                "date": "2026-12-12",
                 "discipline": "WD",
                 "round": "SF",
                 "side1": {
                   "names": [
-                    "Bye"
+                    "Amallia Cahaya PRATIWI",
+                    "Siti Fadia Silva RAMADHANTI"
                   ],
-                  "country": ""
+                  "country": "INA"
                 },
                 "side2": {
                   "names": [
-                    "Bye"
+                    "LIU Sheng Shu",
+                    "TAN Ning"
                   ],
-                  "country": ""
+                  "country": "CHN"
                 },
                 "games": [],
                 "winner": 0,
                 "status": "scheduled",
                 "outcome": 0,
-                "timing": "date",
-                "court": ""
+                "timing": "followed_by",
+                "court": "Court 1"
               },
               "seeds": [
                 "",
@@ -260359,31 +260719,33 @@
               "match": {
                 "id": "152",
                 "code": "152",
-                "date": "2026-12-09",
+                "date": "2026-12-12",
                 "discipline": "WD",
                 "round": "SF",
                 "side1": {
                   "names": [
-                    "Bye"
+                    "BAEK Ha Na",
+                    "LEE So Hee"
                   ],
-                  "country": ""
+                  "country": "KOR"
                 },
                 "side2": {
                   "names": [
-                    "Bye"
+                    "Yuki FUKUSHIMA",
+                    "Mayu MATSUMOTO"
                   ],
-                  "country": ""
+                  "country": "JPN"
                 },
                 "games": [],
                 "winner": 0,
                 "status": "scheduled",
                 "outcome": 0,
-                "timing": "date",
-                "court": ""
+                "timing": "followed_by",
+                "court": "Court 1"
               },
               "seeds": [
                 "",
-                ""
+                "2"
               ]
             },
             {
@@ -260433,30 +260795,32 @@
               "match": {
                 "id": "190",
                 "code": "190",
-                "date": "2026-12-09",
+                "date": "2026-12-12",
                 "discipline": "XD",
                 "round": "SF",
                 "side1": {
                   "names": [
-                    "Bye"
+                    "FENG Yan Zhe",
+                    "HUANG Dong Ping"
                   ],
-                  "country": ""
+                  "country": "CHN"
                 },
                 "side2": {
                   "names": [
-                    "Bye"
+                    "Akira KOGA",
+                    "Natsu SAITO"
                   ],
-                  "country": ""
+                  "country": "JPN"
                 },
                 "games": [],
                 "winner": 0,
                 "status": "scheduled",
                 "outcome": 0,
-                "timing": "date",
-                "court": ""
+                "timing": "followed_by",
+                "court": "Court 1"
               },
               "seeds": [
-                "",
+                "1",
                 ""
               ]
             },
@@ -260466,27 +260830,30 @@
               "match": {
                 "id": "191",
                 "code": "191",
-                "date": "2026-12-09",
+                "date": "2026-12-12",
                 "discipline": "XD",
                 "round": "SF",
                 "side1": {
                   "names": [
-                    "Bye"
+                    "Mathias CHRISTIANSEN",
+                    "Alexandra BØJE"
                   ],
-                  "country": ""
+                  "country": "DEN"
                 },
                 "side2": {
                   "names": [
-                    "Bye"
+                    "Thom GICQUEL",
+                    "Delphine DELRUE"
                   ],
-                  "country": ""
+                  "country": "FRA"
                 },
                 "games": [],
                 "winner": 0,
                 "status": "scheduled",
                 "outcome": 0,
-                "timing": "date",
-                "court": ""
+                "start": "2026-12-12T09:00:00Z",
+                "timing": "scheduled",
+                "court": "Court 1"
               },
               "seeds": [
                 "",

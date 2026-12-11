@@ -11342,11 +11342,11 @@
         "label_zh": "胜者组四强 2",
         "previous_matches": [
           {
-            "panda_match_id": "1387092",
+            "panda_match_id": "1387091",
             "type": "winner"
           },
           {
-            "panda_match_id": "1387091",
+            "panda_match_id": "1387092",
             "type": "winner"
           }
         ]
@@ -15564,11 +15564,11 @@
         "label_zh": "总决赛",
         "previous_matches": [
           {
-            "panda_match_id": "1406330",
+            "panda_match_id": "1406328",
             "type": "winner"
           },
           {
-            "panda_match_id": "1406328",
+            "panda_match_id": "1406330",
             "type": "winner"
           }
         ]
@@ -17788,11 +17788,11 @@
         "label_zh": "胜者组四强 1",
         "previous_matches": [
           {
-            "panda_match_id": "1449839",
+            "panda_match_id": "1449840",
             "type": "winner"
           },
           {
-            "panda_match_id": "1449840",
+            "panda_match_id": "1449839",
             "type": "winner"
           }
         ]
@@ -18083,11 +18083,11 @@
         "label_zh": "胜者组决赛",
         "previous_matches": [
           {
-            "panda_match_id": "1449845",
+            "panda_match_id": "1449846",
             "type": "winner"
           },
           {
-            "panda_match_id": "1449846",
+            "panda_match_id": "1449845",
             "type": "winner"
           }
         ]
@@ -18157,11 +18157,11 @@
         "label_zh": "败者组四强",
         "previous_matches": [
           {
-            "panda_match_id": "1449848",
+            "panda_match_id": "1449847",
             "type": "winner"
           },
           {
-            "panda_match_id": "1449847",
+            "panda_match_id": "1449848",
             "type": "winner"
           }
         ]
@@ -22046,11 +22046,11 @@
         "label_zh": "胜者组四强 1",
         "previous_matches": [
           {
-            "panda_match_id": "1487829",
+            "panda_match_id": "1487827",
             "type": "winner"
           },
           {
-            "panda_match_id": "1487827",
+            "panda_match_id": "1487829",
             "type": "winner"
           }
         ]
@@ -22342,12 +22342,12 @@
         "label_zh": "败者组八强 1",
         "previous_matches": [
           {
-            "panda_match_id": "1487837",
-            "type": "winner"
-          },
-          {
             "panda_match_id": "1487836",
             "type": "loser"
+          },
+          {
+            "panda_match_id": "1487837",
+            "type": "winner"
           }
         ]
       }
@@ -22416,12 +22416,12 @@
         "label_zh": "败者组八强 2",
         "previous_matches": [
           {
-            "panda_match_id": "1487838",
-            "type": "winner"
-          },
-          {
             "panda_match_id": "1487835",
             "type": "loser"
+          },
+          {
+            "panda_match_id": "1487838",
+            "type": "winner"
           }
         ]
       }
@@ -22564,11 +22564,11 @@
         "label_zh": "败者组四强",
         "previous_matches": [
           {
-            "panda_match_id": "1487839",
+            "panda_match_id": "1487840",
             "type": "winner"
           },
           {
-            "panda_match_id": "1487840",
+            "panda_match_id": "1487839",
             "type": "winner"
           }
         ]
@@ -26776,11 +26776,11 @@
         "label_zh": "败者组四强",
         "previous_matches": [
           {
-            "panda_match_id": "1501591",
+            "panda_match_id": "1501590",
             "type": "winner"
           },
           {
-            "panda_match_id": "1501590",
+            "panda_match_id": "1501591",
             "type": "winner"
           }
         ]
@@ -37086,11 +37086,11 @@
         "label_zh": "败者组八强 1",
         "previous_matches": [
           {
-            "panda_match_id": "1816495",
+            "panda_match_id": "1816494",
             "type": "loser"
           },
           {
-            "panda_match_id": "1816494",
+            "panda_match_id": "1816495",
             "type": "loser"
           }
         ]
@@ -37308,11 +37308,11 @@
         "label_zh": "败者组四强",
         "previous_matches": [
           {
-            "panda_match_id": "1816499",
+            "panda_match_id": "1816498",
             "type": "winner"
           },
           {
-            "panda_match_id": "1816498",
+            "panda_match_id": "1816499",
             "type": "winner"
           }
         ]
@@ -41689,7 +41689,7 @@
       "name": "DreamLeague · 季后赛 · DO KONCA vs Xtreme Gaming",
       "name_en": "DreamLeague · Playoffs · DO KONCA vs Xtreme Gaming",
       "date": "2026-12-11",
-      "time": "19:00",
+      "time": "19:01",
       "timezone": "Asia/Shanghai",
       "time_kind": "datetime",
       "type": "event",
@@ -41697,7 +41697,7 @@
       "description": "DreamLeague · Season 30 2026 · DO KONCA vs Xtreme Gaming",
       "description_en": "DreamLeague · Season 30 2026 · DO KONCA vs Xtreme Gaming",
       "url": "https://www.dota2.com/esports",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2026-12-11",
       "verified_by": "auto",
       "teams": {
@@ -41715,6 +41715,12 @@
           "name_en": "Xtreme Gaming",
           "image_url": "https://cdn-api.pandascore.co/images/team/image/128329/t72899.png"
         }
+      },
+      "result": {
+        "away_score": 2,
+        "home_score": 0,
+        "winner": "away",
+        "status": "completed"
       },
       "details": {
         "赛事": "DreamLeague",
@@ -41757,7 +41763,7 @@
       "name": "DreamLeague · 季后赛 · Team Spirit vs LGD Gaming",
       "name_en": "DreamLeague · Playoffs · Team Spirit vs LGD Gaming",
       "date": "2026-12-11",
-      "time": "22:30",
+      "time": "22:25",
       "timezone": "Asia/Shanghai",
       "time_kind": "datetime",
       "type": "event",
@@ -41765,7 +41771,7 @@
       "description": "DreamLeague · Season 30 2026 · Team Spirit vs LGD Gaming",
       "description_en": "DreamLeague · Season 30 2026 · Team Spirit vs LGD Gaming",
       "url": "https://www.dota2.com/esports",
-      "status": "confirmed",
+      "status": "active",
       "last_verified": "2026-12-11",
       "verified_by": "auto",
       "teams": {
@@ -41822,16 +41828,16 @@
     },
     {
       "id": "dota2-esports-2026-m1847944",
-      "name": "DreamLeague · 季后赛 · Natus Vincere vs 待定",
-      "name_en": "DreamLeague · Playoffs · Natus Vincere vs TBD",
+      "name": "DreamLeague · 季后赛 · Natus Vincere vs DO KONCA",
+      "name_en": "DreamLeague · Playoffs · Natus Vincere vs DO KONCA",
       "date": "2026-12-12",
       "time": "02:00",
       "timezone": "Asia/Shanghai",
       "time_kind": "datetime",
       "type": "event",
       "year": 2026,
-      "description": "DreamLeague · Season 30 2026 · Natus Vincere vs 待定",
-      "description_en": "DreamLeague · Season 30 2026 · Natus Vincere vs TBD",
+      "description": "DreamLeague · Season 30 2026 · Natus Vincere vs DO KONCA",
+      "description_en": "DreamLeague · Season 30 2026 · Natus Vincere vs DO KONCA",
       "url": "https://www.dota2.com/esports",
       "status": "confirmed",
       "last_verified": "2026-12-11",
@@ -41845,10 +41851,11 @@
           "image_url": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png"
         },
         "home": {
-          "id": "tbd",
-          "code": "TBD",
-          "name": "待定",
-          "name_en": "TBD"
+          "id": "do-konca",
+          "code": "KONCA",
+          "name": "DO KONCA",
+          "name_en": "DO KONCA",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139547/800px_do_konca_allmode.png"
         }
       },
       "details": {
@@ -42210,11 +42217,11 @@
         "label_zh": "总决赛",
         "previous_matches": [
           {
-            "panda_match_id": "1847962",
+            "panda_match_id": "1847946",
             "type": "winner"
           },
           {
-            "panda_match_id": "1847946",
+            "panda_match_id": "1847962",
             "type": "winner"
           }
         ]
