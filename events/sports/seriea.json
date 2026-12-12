@@ -22439,7 +22439,7 @@
       "description": "威尼斯 作客 卡利亚里（意甲 2026-27 赛季，北京时间）",
       "description_en": "Venezia at Cagliari (Serie A 2026-27, Beijing time)",
       "url": "https://www.legaseriea.it/en/serie-a/fixture-results",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2026-12-12",
       "verified_by": "auto",
       "teams": {
@@ -22459,8 +22459,15 @@
       "details": {
         "主场": "卡利亚里",
         "客场": "威尼斯",
+        "比分": "卡利亚里 0 - 0 威尼斯",
         "场馆": "Unipol Domus",
         "城市": "Cagliari"
+      },
+      "result": {
+        "home_score": 0,
+        "away_score": 0,
+        "winner": "draw",
+        "status": "FT"
       }
     },
     {
@@ -22475,7 +22482,7 @@
       "description": "萨索洛 作客 莱切（意甲 2026-27 赛季，北京时间）",
       "description_en": "Sassuolo at Lecce (Serie A 2026-27, Beijing time)",
       "url": "https://www.legaseriea.it/en/serie-a/fixture-results",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2026-12-12",
       "verified_by": "auto",
       "teams": {
@@ -22495,8 +22502,15 @@
       "details": {
         "主场": "莱切",
         "客场": "萨索洛",
+        "比分": "莱切 0 - 1 萨索洛",
         "场馆": "Via Del Mare",
         "城市": "Lecce"
+      },
+      "result": {
+        "home_score": 0,
+        "away_score": 1,
+        "winner": "away",
+        "status": "FT"
       }
     },
     {
@@ -22511,7 +22525,7 @@
       "description": "博洛尼亚 作客 科莫（意甲 2026-27 赛季，北京时间）",
       "description_en": "Bologna at Como (Serie A 2026-27, Beijing time)",
       "url": "https://www.legaseriea.it/en/serie-a/fixture-results",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2026-12-12",
       "verified_by": "auto",
       "teams": {
@@ -22531,8 +22545,15 @@
       "details": {
         "主场": "科莫",
         "客场": "博洛尼亚",
+        "比分": "科莫 2 - 1 博洛尼亚",
         "场馆": "Giuseppe Sinigaglia",
         "城市": "Como"
+      },
+      "result": {
+        "home_score": 2,
+        "away_score": 1,
+        "winner": "home",
+        "status": "FT"
       }
     },
     {
