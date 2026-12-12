@@ -592,7 +592,7 @@
         "bwf_level": "World Tour Finals",
         "bwf_results_url": "https://bwfworldtourfinals.bwfbadminton.com/tournament/5602/hsbc-bwf-world-tour-finals-2026/results/",
         "bwf_draws_url": "https://bwfworldtourfinals.bwfbadminton.com/tournament/5602/hsbc-bwf-world-tour-finals-2026/draws/",
-        "bwf_match_count": "70",
+        "bwf_match_count": "75",
         "bwf_has_times": "true",
         "bwf_schedule_state": "available"
       }
@@ -260275,9 +260275,22 @@
                 ],
                 "country": "FRA"
               },
-              "games": [],
+              "games": [
+                [
+                  11,
+                  21
+                ],
+                [
+                  21,
+                  17
+                ],
+                [
+                  3,
+                  6
+                ]
+              ],
               "winner": 0,
-              "status": "scheduled",
+              "status": "active",
               "outcome": 0,
               "start": "2026-12-12T09:00:00Z",
               "timing": "scheduled",
@@ -260391,7 +260404,137 @@
         },
         {
           "date": "2026-12-13",
-          "matches": []
+          "matches": [
+            {
+              "id": "1580774",
+              "code": "72",
+              "date": "2026-12-13",
+              "discipline": "WS",
+              "round": "Final",
+              "side1": {
+                "names": [
+                  "WANG Zhi Yi"
+                ],
+                "country": "CHN"
+              },
+              "side2": {
+                "names": [
+                  "CHEN Yu Fei"
+                ],
+                "country": "CHN"
+              },
+              "games": [],
+              "winner": 0,
+              "status": "scheduled",
+              "outcome": 0,
+              "start": "2026-12-13T06:00:00Z",
+              "timing": "scheduled",
+              "court": "Court 1"
+            },
+            {
+              "id": "1580816",
+              "code": "111",
+              "date": "2026-12-13",
+              "discipline": "MD",
+              "round": "Final",
+              "side1": {
+                "names": [
+                  "CHEN Bo Yang",
+                  "LIU Yi"
+                ],
+                "country": "CHN"
+              },
+              "side2": {
+                "names": [
+                  "KIM Won Ho",
+                  "SEO Seung Jae"
+                ],
+                "country": "KOR"
+              },
+              "games": [],
+              "winner": 0,
+              "status": "scheduled",
+              "outcome": 0,
+              "timing": "followed_by",
+              "court": "Court 1"
+            },
+            {
+              "id": "1580794",
+              "code": "150",
+              "date": "2026-12-13",
+              "discipline": "WD",
+              "round": "Final",
+              "side1": {
+                "names": [
+                  "TBC"
+                ],
+                "country": ""
+              },
+              "side2": {
+                "names": [
+                  "TBC"
+                ],
+                "country": ""
+              },
+              "games": [],
+              "winner": 0,
+              "status": "scheduled",
+              "outcome": 0,
+              "timing": "followed_by",
+              "court": "Court 1"
+            },
+            {
+              "id": "1580779",
+              "code": "33",
+              "date": "2026-12-13",
+              "discipline": "MS",
+              "round": "Final",
+              "side1": {
+                "names": [
+                  "TBC"
+                ],
+                "country": ""
+              },
+              "side2": {
+                "names": [
+                  "TBC"
+                ],
+                "country": ""
+              },
+              "games": [],
+              "winner": 0,
+              "status": "scheduled",
+              "outcome": 0,
+              "timing": "followed_by",
+              "court": "Court 1"
+            },
+            {
+              "id": "1580785",
+              "code": "189",
+              "date": "2026-12-13",
+              "discipline": "XD",
+              "round": "Final",
+              "side1": {
+                "names": [
+                  "FENG Yan Zhe",
+                  "HUANG Dong Ping"
+                ],
+                "country": "CHN"
+              },
+              "side2": {
+                "names": [
+                  "TBC"
+                ],
+                "country": ""
+              },
+              "games": [],
+              "winner": 0,
+              "status": "scheduled",
+              "outcome": 0,
+              "timing": "followed_by",
+              "court": "Court 1"
+            }
+          ]
         }
       ],
       "draws": [
@@ -260473,7 +260616,7 @@
               "match": {
                 "id": "33",
                 "code": "33",
-                "date": "2026-12-09",
+                "date": "2026-12-13",
                 "discipline": "MS",
                 "round": "Final",
                 "side1": {
@@ -260492,8 +260635,8 @@
                 "winner": 0,
                 "status": "scheduled",
                 "outcome": 0,
-                "timing": "date",
-                "court": ""
+                "timing": "followed_by",
+                "court": "Court 1"
               },
               "seeds": [
                 "",
@@ -260602,7 +260745,7 @@
               "match": {
                 "id": "72",
                 "code": "72",
-                "date": "2026-12-09",
+                "date": "2026-12-13",
                 "discipline": "WS",
                 "round": "Final",
                 "side1": {
@@ -260621,8 +260764,9 @@
                 "winner": 0,
                 "status": "scheduled",
                 "outcome": 0,
-                "timing": "date",
-                "court": ""
+                "start": "2026-12-13T06:00:00Z",
+                "timing": "scheduled",
+                "court": "Court 1"
               },
               "seeds": [
                 "",
@@ -260732,7 +260876,7 @@
               "match": {
                 "id": "111",
                 "code": "111",
-                "date": "2026-12-09",
+                "date": "2026-12-13",
                 "discipline": "MD",
                 "round": "Final",
                 "side1": {
@@ -260753,8 +260897,8 @@
                 "winner": 0,
                 "status": "scheduled",
                 "outcome": 0,
-                "timing": "date",
-                "court": ""
+                "timing": "followed_by",
+                "court": "Court 1"
               },
               "seeds": [
                 "",
@@ -260845,7 +260989,7 @@
               "match": {
                 "id": "150",
                 "code": "150",
-                "date": "2026-12-09",
+                "date": "2026-12-13",
                 "discipline": "WD",
                 "round": "Final",
                 "side1": {
@@ -260864,8 +261008,8 @@
                 "winner": 0,
                 "status": "scheduled",
                 "outcome": 0,
-                "timing": "date",
-                "court": ""
+                "timing": "followed_by",
+                "court": "Court 1"
               },
               "seeds": [
                 "",
@@ -260947,9 +261091,22 @@
                   ],
                   "country": "FRA"
                 },
-                "games": [],
+                "games": [
+                  [
+                    11,
+                    21
+                  ],
+                  [
+                    21,
+                    17
+                  ],
+                  [
+                    3,
+                    6
+                  ]
+                ],
                 "winner": 0,
-                "status": "scheduled",
+                "status": "active",
                 "outcome": 0,
                 "start": "2026-12-12T09:00:00Z",
                 "timing": "scheduled",
@@ -260966,7 +261123,7 @@
               "match": {
                 "id": "189",
                 "code": "189",
-                "date": "2026-12-09",
+                "date": "2026-12-13",
                 "discipline": "XD",
                 "round": "Final",
                 "side1": {
@@ -260986,8 +261143,8 @@
                 "winner": 0,
                 "status": "scheduled",
                 "outcome": 0,
-                "timing": "date",
-                "court": ""
+                "timing": "followed_by",
+                "court": "Court 1"
               },
               "seeds": [
                 "1",
