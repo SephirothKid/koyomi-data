@@ -15194,12 +15194,12 @@
         "label_zh": "败者组八强 1",
         "previous_matches": [
           {
-            "panda_match_id": "1406326",
-            "type": "loser"
-          },
-          {
             "panda_match_id": "1406324",
             "type": "winner"
+          },
+          {
+            "panda_match_id": "1406326",
+            "type": "loser"
           }
         ]
       }
@@ -15268,12 +15268,12 @@
         "label_zh": "败者组八强 2",
         "previous_matches": [
           {
-            "panda_match_id": "1406327",
-            "type": "loser"
-          },
-          {
             "panda_match_id": "1406325",
             "type": "winner"
+          },
+          {
+            "panda_match_id": "1406327",
+            "type": "loser"
           }
         ]
       }
@@ -15490,12 +15490,12 @@
         "label_zh": "败者组决赛",
         "previous_matches": [
           {
-            "panda_match_id": "1406331",
-            "type": "winner"
-          },
-          {
             "panda_match_id": "1406328",
             "type": "loser"
+          },
+          {
+            "panda_match_id": "1406331",
+            "type": "winner"
           }
         ]
       }
@@ -26850,12 +26850,12 @@
         "label_zh": "败者组决赛",
         "previous_matches": [
           {
-            "panda_match_id": "1501589",
-            "type": "winner"
-          },
-          {
             "panda_match_id": "1501586",
             "type": "loser"
+          },
+          {
+            "panda_match_id": "1501589",
+            "type": "winner"
           }
         ]
       }
@@ -41911,7 +41911,7 @@
       "name": "DreamLeague · 季后赛 · 1w Team vs Team Spirit",
       "name_en": "DreamLeague · Playoffs · 1w Team vs Team Spirit",
       "date": "2026-12-12",
-      "time": "19:00",
+      "time": "19:13",
       "timezone": "Asia/Shanghai",
       "time_kind": "datetime",
       "type": "event",
@@ -41919,7 +41919,7 @@
       "description": "DreamLeague · Season 30 2026 · 1w Team vs Team Spirit",
       "description_en": "DreamLeague · Season 30 2026 · 1w Team vs Team Spirit",
       "url": "https://www.dota2.com/esports",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2026-12-12",
       "verified_by": "auto",
       "teams": {
@@ -41937,6 +41937,12 @@
           "name_en": "Team Spirit",
           "image_url": "https://cdn-api.pandascore.co/images/team/image/1669/153px_team_spirit_2022_lightmode.png"
         }
+      },
+      "result": {
+        "away_score": 2,
+        "home_score": 1,
+        "winner": "away",
+        "status": "completed"
       },
       "details": {
         "赛事": "DreamLeague",
@@ -41979,7 +41985,7 @@
       "name": "DreamLeague · 季后赛 · Team Yandex vs Team Liquid",
       "name_en": "DreamLeague · Playoffs · Team Yandex vs Team Liquid",
       "date": "2026-12-12",
-      "time": "22:30",
+      "time": "23:12",
       "timezone": "Asia/Shanghai",
       "time_kind": "datetime",
       "type": "event",
@@ -41987,7 +41993,7 @@
       "description": "DreamLeague · Season 30 2026 · Team Yandex vs Team Liquid",
       "description_en": "DreamLeague · Season 30 2026 · Team Yandex vs Team Liquid",
       "url": "https://www.dota2.com/esports",
-      "status": "confirmed",
+      "status": "active",
       "last_verified": "2026-12-12",
       "verified_by": "auto",
       "teams": {
@@ -42044,16 +42050,16 @@
     },
     {
       "id": "dota2-esports-2026-m1847947",
-      "name": "DreamLeague · 季后赛 · DO KONCA vs 待定",
-      "name_en": "DreamLeague · Playoffs · DO KONCA vs TBD",
+      "name": "DreamLeague · 季后赛 · DO KONCA vs 1w Team",
+      "name_en": "DreamLeague · Playoffs · DO KONCA vs 1w Team",
       "date": "2026-12-13",
       "time": "02:00",
       "timezone": "Asia/Shanghai",
       "time_kind": "datetime",
       "type": "event",
       "year": 2026,
-      "description": "DreamLeague · Season 30 2026 · DO KONCA vs 待定",
-      "description_en": "DreamLeague · Season 30 2026 · DO KONCA vs TBD",
+      "description": "DreamLeague · Season 30 2026 · DO KONCA vs 1w Team",
+      "description_en": "DreamLeague · Season 30 2026 · DO KONCA vs 1w Team",
       "url": "https://www.dota2.com/esports",
       "status": "confirmed",
       "last_verified": "2026-12-12",
@@ -42067,10 +42073,11 @@
           "image_url": "https://cdn-api.pandascore.co/images/team/image/139547/800px_do_konca_allmode.png"
         },
         "home": {
-          "id": "tbd",
-          "code": "TBD",
-          "name": "待定",
-          "name_en": "TBD"
+          "id": "1win-dota-2",
+          "code": "1W",
+          "name": "1w Team",
+          "name_en": "1w Team",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134536/800px_1win_team_2024_allmode.png"
         }
       },
       "details": {

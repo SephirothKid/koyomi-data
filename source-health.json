@@ -3,12 +3,12 @@
   "sources": {
     "cpa": {
       "category": "exam",
-      "checked_at": "2026-12-11",
+      "checked_at": "2026-12-12",
       "outcome": "unchanged"
     },
     "judicial-exam": {
       "category": "exam",
-      "checked_at": "2026-12-11",
+      "checked_at": "2026-12-12",
       "outcome": "unchanged"
     },
     "fgo": {
@@ -99,12 +99,13 @@
     "cba": {
       "category": "sports",
       "checked_at": "2026-12-12",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "csl": {
       "category": "sports",
       "checked_at": "2026-12-12",
-      "outcome": "unchanged"
+      "outcome": "skipped",
+      "last_error": "fetch failed: https://api.cfl-china.cn/frontweb/api/tournaments?competition_code=CSL (fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 124.203.225.84:443, 124.203.225.100:443, 124.203.225.101:443, 124.203.225.99:443, timeout: 10000ms)); fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 124.203.225.84:443, 124.203.225.100:443, 124.203.225.101:443, 124.203.225.99:443, timeout: 10000ms)"
     },
     "epl": {
       "category": "sports",
@@ -119,7 +120,7 @@
     "laliga": {
       "category": "sports",
       "checked_at": "2026-12-12",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "ligue1": {
       "category": "sports",
@@ -242,7 +243,7 @@
     },
     "accounting-qualification": {
       "category": "exam",
-      "checked_at": "2026-12-11",
+      "checked_at": "2026-12-12",
       "outcome": "unchanged"
     },
     "adult-gaokao": {
@@ -302,7 +303,7 @@
     },
     "ncre": {
       "category": "exam",
-      "checked_at": "2026-12-11",
+      "checked_at": "2026-12-12",
       "outcome": "unchanged"
     },
     "nurse-qualification": {
@@ -318,7 +319,7 @@
     },
     "pets": {
       "category": "exam",
-      "checked_at": "2026-12-11",
+      "checked_at": "2026-12-12",
       "outcome": "unchanged"
     },
     "physician-qualification": {
@@ -358,27 +359,27 @@
     },
     "tax-agent": {
       "category": "exam",
-      "checked_at": "2026-12-11",
+      "checked_at": "2026-12-12",
       "outcome": "unchanged"
     },
     "civil-service-provincial": {
       "category": "exam",
-      "checked_at": "2026-12-11",
+      "checked_at": "2026-12-12",
       "outcome": "unchanged"
     },
     "cet": {
       "category": "exam",
-      "checked_at": "2026-12-11",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-12",
+      "outcome": "updated"
     },
     "civil-service-national": {
       "category": "exam",
-      "checked_at": "2026-12-11",
+      "checked_at": "2026-12-12",
       "outcome": "unchanged"
     },
     "postgraduate-exam": {
       "category": "exam",
-      "checked_at": "2026-12-11",
+      "checked_at": "2026-12-12",
       "outcome": "unchanged"
     },
     "ruankao": {
@@ -388,7 +389,7 @@
     },
     "teacher-qualification": {
       "category": "exam",
-      "checked_at": "2026-12-11",
+      "checked_at": "2026-12-12",
       "outcome": "unchanged"
     },
     "astronomical-events": {
@@ -539,30 +540,28 @@
     },
     "hkdse": {
       "category": "exam",
-      "checked_at": "2026-12-11",
+      "checked_at": "2026-12-12",
       "outcome": "unchanged"
     },
     "macao-jae": {
       "category": "exam",
-      "checked_at": "2026-12-11",
+      "checked_at": "2026-12-12",
       "outcome": "unchanged"
     },
     "sat": {
       "category": "exam",
-      "checked_at": "2026-12-11",
+      "checked_at": "2026-12-12",
       "outcome": "unchanged"
     },
     "tw-ast": {
       "category": "exam",
-      "checked_at": "2026-12-10",
-      "outcome": "failed",
-      "last_error": "CEEC annual schedule link missing or ambiguous"
+      "checked_at": "2026-12-12",
+      "outcome": "unchanged"
     },
     "tw-gsat": {
       "category": "exam",
-      "checked_at": "2026-12-10",
-      "outcome": "failed",
-      "last_error": "CEEC annual schedule link missing or ambiguous"
+      "checked_at": "2026-12-12",
+      "outcome": "unchanged"
     },
     "jlpt-cn": {
       "category": "exam",
@@ -623,7 +622,7 @@
     "nikke-cn": {
       "category": "gaming",
       "checked_at": "2026-12-12",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "honkai-impact-3rd": {
       "category": "gaming",

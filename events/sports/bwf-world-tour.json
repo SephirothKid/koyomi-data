@@ -260285,12 +260285,12 @@
                   17
                 ],
                 [
-                  3,
-                  6
+                  11,
+                  21
                 ]
               ],
-              "winner": 0,
-              "status": "active",
+              "winner": 2,
+              "status": "completed",
               "outcome": 0,
               "start": "2026-12-12T09:00:00Z",
               "timing": "scheduled",
@@ -260316,9 +260316,18 @@
                 ],
                 "country": "CHN"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+              "games": [
+                [
+                  17,
+                  21
+                ],
+                [
+                  10,
+                  21
+                ]
+              ],
+              "winner": 2,
+              "status": "completed",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 1"
@@ -260341,9 +260350,22 @@
                 ],
                 "country": "TPE"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+              "games": [
+                [
+                  17,
+                  21
+                ],
+                [
+                  21,
+                  12
+                ],
+                [
+                  21,
+                  15
+                ]
+              ],
+              "winner": 1,
+              "status": "completed",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 1"
@@ -260368,9 +260390,22 @@
                 ],
                 "country": "JPN"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+              "games": [
+                [
+                  16,
+                  21
+                ],
+                [
+                  21,
+                  14
+                ],
+                [
+                  14,
+                  21
+                ]
+              ],
+              "winner": 2,
+              "status": "completed",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 1"
@@ -260393,7 +260428,16 @@
                 ],
                 "country": "IND"
               },
-              "games": [],
+              "games": [
+                [
+                  21,
+                  11
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
               "winner": 0,
               "status": "scheduled",
               "outcome": 0,
@@ -260466,15 +260510,17 @@
               "round": "Final",
               "side1": {
                 "names": [
-                  "TBC"
+                  "LIU Sheng Shu",
+                  "TAN Ning"
                 ],
-                "country": ""
+                "country": "CHN"
               },
               "side2": {
                 "names": [
-                  "TBC"
+                  "Yuki FUKUSHIMA",
+                  "Mayu MATSUMOTO"
                 ],
-                "country": ""
+                "country": "JPN"
               },
               "games": [],
               "winner": 0,
@@ -260491,9 +260537,9 @@
               "round": "Final",
               "side1": {
                 "names": [
-                  "TBC"
+                  "Alwi FARHAN"
                 ],
-                "country": ""
+                "country": "INA"
               },
               "side2": {
                 "names": [
@@ -260523,9 +260569,10 @@
               },
               "side2": {
                 "names": [
-                  "TBC"
+                  "Thom GICQUEL",
+                  "Delphine DELRUE"
                 ],
-                "country": ""
+                "country": "FRA"
               },
               "games": [],
               "winner": 0,
@@ -260565,9 +260612,22 @@
                   ],
                   "country": "TPE"
                 },
-                "games": [],
-                "winner": 0,
-                "status": "scheduled",
+                "games": [
+                  [
+                    17,
+                    21
+                  ],
+                  [
+                    21,
+                    12
+                  ],
+                  [
+                    21,
+                    15
+                  ]
+                ],
+                "winner": 1,
+                "status": "completed",
                 "outcome": 0,
                 "timing": "followed_by",
                 "court": "Court 1"
@@ -260598,7 +260658,12 @@
                   ],
                   "country": "IND"
                 },
-                "games": [],
+                "games": [
+                  [
+                    21,
+                    11
+                  ]
+                ],
                 "winner": 0,
                 "status": "scheduled",
                 "outcome": 0,
@@ -260621,9 +260686,9 @@
                 "round": "Final",
                 "side1": {
                   "names": [
-                    "TBC"
+                    "Alwi FARHAN"
                   ],
-                  "country": ""
+                  "country": "INA"
                 },
                 "side2": {
                   "names": [
@@ -260936,9 +261001,18 @@
                   ],
                   "country": "CHN"
                 },
-                "games": [],
-                "winner": 0,
-                "status": "scheduled",
+                "games": [
+                  [
+                    17,
+                    21
+                  ],
+                  [
+                    10,
+                    21
+                  ]
+                ],
+                "winner": 2,
+                "status": "completed",
                 "outcome": 0,
                 "timing": "followed_by",
                 "court": "Court 1"
@@ -260971,9 +261045,22 @@
                   ],
                   "country": "JPN"
                 },
-                "games": [],
-                "winner": 0,
-                "status": "scheduled",
+                "games": [
+                  [
+                    16,
+                    21
+                  ],
+                  [
+                    21,
+                    14
+                  ],
+                  [
+                    14,
+                    21
+                  ]
+                ],
+                "winner": 2,
+                "status": "completed",
                 "outcome": 0,
                 "timing": "followed_by",
                 "court": "Court 1"
@@ -260994,15 +261081,17 @@
                 "round": "Final",
                 "side1": {
                   "names": [
-                    "TBC"
+                    "LIU Sheng Shu",
+                    "TAN Ning"
                   ],
-                  "country": ""
+                  "country": "CHN"
                 },
                 "side2": {
                   "names": [
-                    "TBC"
+                    "Yuki FUKUSHIMA",
+                    "Mayu MATSUMOTO"
                   ],
-                  "country": ""
+                  "country": "JPN"
                 },
                 "games": [],
                 "winner": 0,
@@ -261013,7 +261102,7 @@
               },
               "seeds": [
                 "",
-                ""
+                "2"
               ]
             }
           ]
@@ -261101,12 +261190,12 @@
                     17
                   ],
                   [
-                    3,
-                    6
+                    11,
+                    21
                   ]
                 ],
-                "winner": 0,
-                "status": "active",
+                "winner": 2,
+                "status": "completed",
                 "outcome": 0,
                 "start": "2026-12-12T09:00:00Z",
                 "timing": "scheduled",
@@ -261135,9 +261224,10 @@
                 },
                 "side2": {
                   "names": [
-                    "TBC"
+                    "Thom GICQUEL",
+                    "Delphine DELRUE"
                   ],
-                  "country": ""
+                  "country": "FRA"
                 },
                 "games": [],
                 "winner": 0,
