@@ -22611,7 +22611,7 @@
       "description": "都灵 作客 国际米兰（意甲 2026-27 赛季，北京时间）",
       "description_en": "Torino at Internazionale (Serie A 2026-27, Beijing time)",
       "url": "https://www.legaseriea.it/en/serie-a/fixture-results",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2026-12-13",
       "verified_by": "auto",
       "teams": {
@@ -22631,8 +22631,15 @@
       "details": {
         "主场": "国际米兰",
         "客场": "都灵",
+        "比分": "国际米兰 3 - 3 都灵",
         "场馆": "San Siro",
         "城市": "Milano"
+      },
+      "result": {
+        "home_score": 3,
+        "away_score": 3,
+        "winner": "draw",
+        "status": "FT"
       }
     },
     {
@@ -22647,7 +22654,7 @@
       "description": "佛罗伦萨 作客 帕尔马（意甲 2026-27 赛季，北京时间）",
       "description_en": "Fiorentina at Parma (Serie A 2026-27, Beijing time)",
       "url": "https://www.legaseriea.it/en/serie-a/fixture-results",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2026-12-13",
       "verified_by": "auto",
       "teams": {
@@ -22667,8 +22674,15 @@
       "details": {
         "主场": "帕尔马",
         "客场": "佛罗伦萨",
+        "比分": "帕尔马 1 - 0 佛罗伦萨",
         "场馆": "Ennio Tardini",
         "城市": "Parma"
+      },
+      "result": {
+        "home_score": 1,
+        "away_score": 0,
+        "winner": "home",
+        "status": "FT"
       }
     },
     {
@@ -22683,7 +22697,7 @@
       "description": "AC米兰 作客 那不勒斯（意甲 2026-27 赛季，北京时间）",
       "description_en": "AC Milan at Napoli (Serie A 2026-27, Beijing time)",
       "url": "https://www.legaseriea.it/en/serie-a/fixture-results",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2026-12-13",
       "verified_by": "auto",
       "teams": {
@@ -22703,8 +22717,15 @@
       "details": {
         "主场": "那不勒斯",
         "客场": "AC米兰",
+        "比分": "那不勒斯 1 - 1 AC米兰",
         "场馆": "Stadio Diego Armando Maradona",
         "城市": "Napoli"
+      },
+      "result": {
+        "home_score": 1,
+        "away_score": 1,
+        "winner": "draw",
+        "status": "FT"
       }
     },
     {
