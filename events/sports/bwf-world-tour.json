@@ -260467,9 +260467,18 @@
                 ],
                 "country": "CHN"
               },
-              "games": [],
-              "winner": 0,
-              "status": "scheduled",
+              "games": [
+                [
+                  21,
+                  19
+                ],
+                [
+                  21,
+                  7
+                ]
+              ],
+              "winner": 1,
+              "status": "completed",
               "outcome": 0,
               "start": "2026-12-13T06:00:00Z",
               "timing": "scheduled",
@@ -260495,9 +260504,18 @@
                 ],
                 "country": "KOR"
               },
-              "games": [],
+              "games": [
+                [
+                  17,
+                  21
+                ],
+                [
+                  2,
+                  4
+                ]
+              ],
               "winner": 0,
-              "status": "scheduled",
+              "status": "active",
               "outcome": 0,
               "timing": "followed_by",
               "court": "Court 1"
@@ -260829,9 +260847,18 @@
                   ],
                   "country": "CHN"
                 },
-                "games": [],
-                "winner": 0,
-                "status": "scheduled",
+                "games": [
+                  [
+                    21,
+                    19
+                  ],
+                  [
+                    21,
+                    7
+                  ]
+                ],
+                "winner": 1,
+                "status": "completed",
                 "outcome": 0,
                 "start": "2026-12-13T06:00:00Z",
                 "timing": "scheduled",
@@ -260962,9 +260989,18 @@
                   ],
                   "country": "KOR"
                 },
-                "games": [],
+                "games": [
+                  [
+                    17,
+                    21
+                  ],
+                  [
+                    2,
+                    4
+                  ]
+                ],
                 "winner": 0,
-                "status": "scheduled",
+                "status": "active",
                 "outcome": 0,
                 "timing": "followed_by",
                 "court": "Court 1"
