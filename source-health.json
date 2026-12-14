@@ -185,12 +185,13 @@
     "cs2-tournaments": {
       "category": "gaming",
       "checked_at": "2026-12-13",
-      "outcome": "updated"
+      "outcome": "skipped",
+      "last_error": "HTTP 429: https://api.pandascore.co/tournaments/22269/brackets?page%5Bnumber%5D=1&page%5Bsize%5D=100"
     },
     "epic-free": {
       "category": "gaming",
-      "checked_at": "2026-12-13",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-14",
+      "outcome": "updated"
     },
     "kpl": {
       "category": "gaming",
@@ -226,14 +227,13 @@
     },
     "rawg-releases": {
       "category": "gaming",
-      "checked_at": "2026-12-10",
-      "outcome": "failed",
-      "last_error": "Heybox game has no supported platform: pc:900199547"
+      "checked_at": "2026-12-14",
+      "outcome": "updated"
     },
     "steam-sales": {
       "category": "gaming",
-      "checked_at": "2026-12-13",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-14",
+      "outcome": "updated"
     },
     "wuthering-waves": {
       "category": "gaming",
@@ -409,7 +409,8 @@
     "dota2-esports": {
       "category": "gaming",
       "checked_at": "2026-12-13",
-      "outcome": "updated"
+      "outcome": "skipped",
+      "last_error": "HTTP 429: PandaScore /dota2/leagues"
     },
     "lol-international": {
       "category": "gaming",
@@ -569,8 +570,8 @@
     },
     "ps-plus-hk": {
       "category": "gaming",
-      "checked_at": "2026-12-13",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-14",
+      "outcome": "updated"
     },
     "guangzhou-marathon": {
       "category": "sports",
@@ -584,23 +585,23 @@
     },
     "ps-plus-jp": {
       "category": "gaming",
-      "checked_at": "2026-12-13",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-14",
+      "outcome": "updated"
     },
     "ps-plus-sg": {
       "category": "gaming",
-      "checked_at": "2026-12-13",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-14",
+      "outcome": "updated"
     },
     "ps-plus-tw": {
       "category": "gaming",
-      "checked_at": "2026-12-13",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-14",
+      "outcome": "updated"
     },
     "ps-plus-us": {
       "category": "gaming",
-      "checked_at": "2026-12-13",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-14",
+      "outcome": "updated"
     },
     "arknights-endfield": {
       "category": "gaming",
