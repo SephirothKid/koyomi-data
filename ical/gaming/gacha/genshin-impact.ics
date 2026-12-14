@@ -220,7 +220,7 @@ BEGIN:VEVENT
 UID:genshin-impact-genshin-impact-2026-167372-activity-cd11f03797f0@koyomi
  .cast
 SEQUENCE:0
-DTSTAMP:20261208T000000
+DTSTAMP:20261214T000000
 DTSTART;TZID=Asia/Shanghai:20261120T100000
 DTEND;TZID=Asia/Shanghai:20261130T035900
 SUMMARY:原神版本日历 · 原神 7.2 压力方块粉碎计划
@@ -237,7 +237,7 @@ BEGIN:VEVENT
 UID:genshin-impact-genshin-impact-2026-167426-banner-1343dbe17b8e@koyomi.c
  ast
 SEQUENCE:0
-DTSTAMP:20261208T000000
+DTSTAMP:20261214T000000
 DTSTART;TZID=Asia/Shanghai:20261124T180000
 DTEND;TZID=Asia/Shanghai:20261215T145900
 SUMMARY:原神版本日历 · 原神 7.2 华黍由仪：驹隙隐泉·兹
@@ -272,7 +272,7 @@ BEGIN:VEVENT
 UID:genshin-impact-genshin-impact-2026-167426-banner-dd9e18ca06fd@koyomi.c
  ast
 SEQUENCE:0
-DTSTAMP:20261208T000000
+DTSTAMP:20261214T000000
 DTSTART;TZID=Asia/Shanghai:20261124T180000
 DTEND;TZID=Asia/Shanghai:20261215T145900
 SUMMARY:原神版本日历 · 原神 7.2 武器活动祈愿：朏魄含光
@@ -306,7 +306,7 @@ BEGIN:VEVENT
 UID:genshin-impact-genshin-impact-2026-167426-banner-fbc2c8ed9232@koyomi.c
  ast
 SEQUENCE:0
-DTSTAMP:20261208T000000
+DTSTAMP:20261214T000000
 DTSTART;TZID=Asia/Shanghai:20261124T180000
 DTEND;TZID=Asia/Shanghai:20261215T145900
 SUMMARY:原神版本日历 · 原神 7.2 呀吼吼博物志：博闻异旅
@@ -341,7 +341,7 @@ BEGIN:VEVENT
 UID:genshin-impact-genshin-impact-2026-167448-activity-ea2fce559ff7@koyomi
  .cast
 SEQUENCE:0
-DTSTAMP:20261208T000000
+DTSTAMP:20261214T000000
 DTSTART;TZID=Asia/Shanghai:20261127T100000
 DTEND;TZID=Asia/Shanghai:20261207T035900
 SUMMARY:原神版本日历 · 原神 7.2 厉影定格录
@@ -358,7 +358,7 @@ BEGIN:VEVENT
 UID:genshin-impact-genshin-impact-2026-167667-activity-de88d4c2fd72@koyomi
  .cast
 SEQUENCE:0
-DTSTAMP:20261208T000000
+DTSTAMP:20261214T000000
 DTSTART;TZID=Asia/Shanghai:20261207T040000
 DTEND;TZID=Asia/Shanghai:20261214T035900
 SUMMARY:原神版本日历 · 原神 7.2 地脉移涌
@@ -369,6 +369,21 @@ DESCRIPTION:原神 地脉移涌\n\n版本: 7.2\n类型: activity\n官方
  倍掉落\n\n来源: https://ys.mihoyo.com/main/news/detail/167667
 CATEGORIES:原神版本日历
 URL;VALUE=URI:https://ys.mihoyo.com/main/news/detail/167667
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:genshin-impact-genshin-impact-2026-168325-maintenance@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20261214T000000
+DTSTART;TZID=Asia/Shanghai:20261216T060000
+DTEND;TZID=Asia/Shanghai:20261216T110000
+SUMMARY:原神版本日历 · 原神 7.3 维护更新
+DESCRIPTION:原神 7.3 维护更新\n\n版本: 7.3\n类型: maintenance\n
+ 官方来源: 7.3版本更新维护预告\n\nofficial_time: 2026/12/16 06:
+ 00 预计5个小时\n\n来源: https://ys.mihoyo.com/main/news/detail/1683
+ 25
+CATEGORIES:原神版本日历
+URL;VALUE=URI:https://ys.mihoyo.com/main/news/detail/168325
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
