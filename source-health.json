@@ -14,8 +14,8 @@
     },
     "fgo": {
       "category": "gaming",
-      "checked_at": "2026-12-14",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-15",
+      "outcome": "updated"
     },
     "tw-public-holidays": {
       "category": "holidays",
@@ -105,14 +105,13 @@
     },
     "csl": {
       "category": "sports",
-      "checked_at": "2026-12-14",
-      "outcome": "skipped",
-      "last_error": "fetch failed: https://api.cfl-china.cn/frontweb/api/tournaments?competition_code=CSL (fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 60.200.32.111:443, 60.200.32.43:443, 60.200.32.10:443, 60.200.32.45:443, 60.200.32.107:443, 60.200.32.46:443, 60.200.32.44:443, 60.200.32.106:443, timeout: 10000ms)); fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 60.200.32.111:443, 60.200.32.43:443, 60.200.32.10:443, 60.200.32.45:443, 60.200.32.107:443, 60.200.32.46:443, 60.200.32.44:443, 60.200.32.106:443, timeout: 10000ms)"
+      "checked_at": "2026-12-15",
+      "outcome": "unchanged"
     },
     "epl": {
       "category": "sports",
       "checked_at": "2026-12-15",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "f1": {
       "category": "sports",
@@ -122,7 +121,7 @@
     "laliga": {
       "category": "sports",
       "checked_at": "2026-12-15",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "ligue1": {
       "category": "sports",
@@ -137,7 +136,7 @@
     "seriea": {
       "category": "sports",
       "checked_at": "2026-12-15",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "australian-open": {
       "category": "sports",
@@ -181,7 +180,7 @@
     },
     "arknights": {
       "category": "gaming",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "cs2-tournaments": {
@@ -192,7 +191,7 @@
     },
     "epic-free": {
       "category": "gaming",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "kpl": {
@@ -214,33 +213,34 @@
     },
     "genshin-impact": {
       "category": "gaming",
-      "checked_at": "2026-12-14",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-15",
+      "outcome": "updated"
     },
     "honkai-star-rail": {
       "category": "gaming",
-      "checked_at": "2026-12-14",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-15",
+      "outcome": "updated"
     },
     "zenless-zone-zero": {
       "category": "gaming",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "rawg-releases": {
       "category": "gaming",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "updated"
     },
     "steam-sales": {
       "category": "gaming",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "wuthering-waves": {
       "category": "gaming",
       "checked_at": "2026-12-14",
-      "outcome": "unchanged"
+      "outcome": "skipped",
+      "last_error": "fetch failed: https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/ArticleMenu.json (fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 103.228.211.164:443, 103.228.211.161:443, 103.228.211.194:443, 103.228.211.148:443, 103.228.211.195:443, 103.228.211.160:443, 103.228.211.147:443, 103.228.211.159:443, timeout: 10000ms)); fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 103.228.211.164:443, 103.228.211.161:443, 103.228.211.194:443, 103.228.211.148:443, 103.228.211.195:443, 103.228.211.160:443, 103.228.211.147:443, 103.228.211.159:443, timeout: 10000ms)"
     },
     "accounting-qualification": {
       "category": "exam",
@@ -410,12 +410,12 @@
     },
     "dota2-esports": {
       "category": "gaming",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "updated"
     },
     "lol-international": {
       "category": "gaming",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "valorant-esports": {
@@ -447,7 +447,7 @@
     "wtt": {
       "category": "sports",
       "checked_at": "2026-12-15",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "bwf-majors": {
       "category": "sports",
@@ -457,7 +457,7 @@
     "bwf-world-tour": {
       "category": "sports",
       "checked_at": "2026-12-15",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "motogp": {
       "category": "sports",
@@ -506,17 +506,17 @@
     },
     "final-fantasy-xiv": {
       "category": "gaming",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "love-and-deepspace": {
       "category": "gaming",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "reverse1999": {
       "category": "gaming",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "worldcup-qualifiers-afc": {
@@ -527,17 +527,17 @@
     "snooker-masters": {
       "category": "sports",
       "checked_at": "2026-12-15",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "snooker-uk-championship": {
       "category": "sports",
       "checked_at": "2026-12-15",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "snooker-world-championship": {
       "category": "sports",
       "checked_at": "2026-12-15",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "hkdse": {
       "category": "exam",
@@ -573,7 +573,8 @@
     "ps-plus-hk": {
       "category": "gaming",
       "checked_at": "2026-12-14",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "HTTP 403: https://www.playstation.com/en-hk/ps-plus/whats-new/"
     },
     "guangzhou-marathon": {
       "category": "sports",
@@ -588,56 +589,61 @@
     "ps-plus-jp": {
       "category": "gaming",
       "checked_at": "2026-12-14",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "HTTP 403: https://www.playstation.com/ja-jp/ps-plus/whats-new/"
     },
     "ps-plus-sg": {
       "category": "gaming",
       "checked_at": "2026-12-14",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "HTTP 403: https://www.playstation.com/en-sg/ps-plus/whats-new/"
     },
     "ps-plus-tw": {
       "category": "gaming",
       "checked_at": "2026-12-14",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "HTTP 403: https://www.playstation.com/zh-hant-tw/ps-plus/whats-new/"
     },
     "ps-plus-us": {
       "category": "gaming",
       "checked_at": "2026-12-14",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "HTTP 403: https://www.playstation.com/en-us/ps-plus/whats-new/"
     },
     "arknights-endfield": {
       "category": "gaming",
       "checked_at": "2026-12-14",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "Endfield version history is missing or ambiguous"
     },
     "infinity-nikki": {
       "category": "gaming",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "updated"
     },
     "neverness-to-everness": {
       "category": "gaming",
-      "checked_at": "2026-12-14",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-15",
+      "outcome": "updated"
     },
     "nikke-cn": {
       "category": "gaming",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "updated"
     },
     "honkai-impact-3rd": {
       "category": "gaming",
-      "checked_at": "2026-12-14",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-15",
+      "outcome": "updated"
     },
     "pc-game-pass": {
       "category": "gaming",
-      "checked_at": "2026-12-14",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-15",
+      "outcome": "updated"
     },
     "vct-cn": {
       "category": "gaming",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     }
   }
