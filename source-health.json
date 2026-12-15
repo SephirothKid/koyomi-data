@@ -19,158 +19,159 @@
     },
     "tw-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "cn-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "au-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "br-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "ca-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "de-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "fr-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "gb-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-07",
-      "outcome": "updated"
+      "checked_at": "2026-12-15",
+      "outcome": "unchanged"
     },
     "hk-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "id-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "jp-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "kr-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "sg-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "us-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "vn-public-holidays": {
       "category": "holidays",
       "checked_at": "2026-12-07",
-      "outcome": "unchanged"
+      "outcome": "skipped",
+      "last_error": "fetch failed: https://bvhttdl.gov.vn/to-chuc-chuoi-hoat-dong-van-hoa-nghe-thuat-dip-gio-to-hung-vuong-nam-2027-20260228171220680.htm (fetch failed; ETIMEDOUT; ETIMEDOUT: connect ETIMEDOUT 117.103.197.19:443; ENETUNREACH: connect ENETUNREACH 2401:b800:0:2::197:19:443 - Local (:::0)); fetch failed; ETIMEDOUT; ETIMEDOUT: connect ETIMEDOUT 117.103.197.19:443; ENETUNREACH: connect ENETUNREACH 2401:b800:0:2::197:19:443 - Local (:::0)"
     },
     "bundesliga": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "cba": {
       "category": "sports",
-      "checked_at": "2026-12-14",
-      "outcome": "updated"
+      "checked_at": "2026-12-15",
+      "outcome": "unchanged"
     },
     "csl": {
       "category": "sports",
       "checked_at": "2026-12-14",
       "outcome": "skipped",
-      "last_error": "fetch failed: https://api.cfl-china.cn/frontweb/api/tournaments?competition_code=CSL (fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 60.200.32.46:443, 60.200.32.45:443, 60.200.32.44:443, 60.200.32.43:443, 60.200.32.106:443, 60.200.32.10:443, 60.200.32.111:443, 60.200.32.107:443, timeout: 10000ms)); fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 60.200.32.46:443, 60.200.32.45:443, 60.200.32.44:443, 60.200.32.43:443, 60.200.32.106:443, 60.200.32.10:443, 60.200.32.111:443, 60.200.32.107:443, timeout: 10000ms)"
+      "last_error": "fetch failed: https://api.cfl-china.cn/frontweb/api/tournaments?competition_code=CSL (fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 60.200.32.111:443, 60.200.32.43:443, 60.200.32.10:443, 60.200.32.45:443, 60.200.32.107:443, 60.200.32.46:443, 60.200.32.44:443, 60.200.32.106:443, timeout: 10000ms)); fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 60.200.32.111:443, 60.200.32.43:443, 60.200.32.10:443, 60.200.32.45:443, 60.200.32.107:443, 60.200.32.46:443, 60.200.32.44:443, 60.200.32.106:443, timeout: 10000ms)"
     },
     "epl": {
       "category": "sports",
-      "checked_at": "2026-12-14",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-15",
+      "outcome": "updated"
     },
     "f1": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "laliga": {
       "category": "sports",
-      "checked_at": "2026-12-14",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-15",
+      "outcome": "updated"
     },
     "ligue1": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "nba": {
       "category": "sports",
-      "checked_at": "2026-12-14",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-15",
+      "outcome": "updated"
     },
     "seriea": {
       "category": "sports",
-      "checked_at": "2026-12-14",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-15",
+      "outcome": "updated"
     },
     "australian-open": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "roland-garros": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "us-open": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "wimbledon": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "ucl": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "uecl": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "uel": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "worldcup": {
@@ -394,17 +395,17 @@
     },
     "astronomical-events": {
       "category": "other",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-15",
       "outcome": "updated"
     },
     "beijing-marathon": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "shanghai-marathon": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "dota2-esports": {
@@ -425,82 +426,82 @@
     },
     "mo-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-07",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-15",
+      "outcome": "updated"
     },
     "nz-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-07",
-      "outcome": "updated"
+      "checked_at": "2026-12-15",
+      "outcome": "unchanged"
     },
     "ph-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-15",
       "outcome": "updated"
     },
     "ittf-majors": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "wtt": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "bwf-majors": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "bwf-world-tour": {
       "category": "sports",
-      "checked_at": "2026-12-14",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-15",
+      "outcome": "updated"
     },
     "motogp": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "wec": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "snooker-majors": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "wta": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "vnl-men": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "vnl-women": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "atp": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "shenzhen-marathon": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "xiamen-marathon": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "final-fantasy-xiv": {
@@ -525,18 +526,18 @@
     },
     "snooker-masters": {
       "category": "sports",
-      "checked_at": "2026-12-14",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-15",
+      "outcome": "updated"
     },
     "snooker-uk-championship": {
       "category": "sports",
-      "checked_at": "2026-12-14",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-15",
+      "outcome": "updated"
     },
     "snooker-world-championship": {
       "category": "sports",
-      "checked_at": "2026-12-14",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-15",
+      "outcome": "updated"
     },
     "hkdse": {
       "category": "exam",
@@ -576,12 +577,12 @@
     },
     "guangzhou-marathon": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "hangzhou-marathon": {
       "category": "sports",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "outcome": "unchanged"
     },
     "ps-plus-jp": {
