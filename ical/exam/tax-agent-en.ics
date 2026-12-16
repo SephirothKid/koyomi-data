@@ -9,48 +9,4 @@ X-WR-CALDESC:Tax agent registration, supplementary registration, payment d
  dates require a separate official announcement.
 TIMEZONE-ID:Asia/Shanghai
 X-WR-TIMEZONE:Asia/Shanghai
-BEGIN:VEVENT
-UID:tax-agent-tax-agent-2026-admission-ticket@koyomi.cast
-SEQUENCE:0
-DTSTAMP:20261116T000000
-DTSTART;TZID=Asia/Shanghai:20261109T100000
-DTEND;TZID=Asia/Shanghai:20261115T150000
-SUMMARY:Tax Agent Qualification Exam · Tax Agent Admission Ticket Printin
- g
-DESCRIPTION:Tax Agent Admission Ticket Printing. Dates and times follow th
- e linked official notice (Asia/Shanghai).\n\nSource: https://www.cctaa.cn/
- zxtz/202610/t20261029_1160128.html
-CATEGORIES:Tax Agent Qualification Exam
-URL;VALUE=URI:https://www.cctaa.cn/zxtz/202610/t20261029_1160128.html
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:tax-agent-tax-agent-2026-exam-finance-accounting@koyomi.cast
-SEQUENCE:0
-DTSTAMP:20261116T000000
-DTSTART;TZID=Asia/Shanghai:20261115T090000
-DTEND;TZID=Asia/Shanghai:20261115T113000
-SUMMARY:Tax Agent Qualification Exam · Tax Agent Finance and Accounting
-DESCRIPTION:Tax Agent Finance and Accounting. Dates and times follow the l
- inked official notice (Asia/Shanghai).\n\nSource: https://www.cctaa.cn/zxt
- z/202604/t20260429_1157571.html
-CATEGORIES:Tax Agent Qualification Exam
-URL;VALUE=URI:https://www.cctaa.cn/zxtz/202604/t20260429_1157571.html
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:tax-agent-tax-agent-2026-exam-tax-practice@koyomi.cast
-SEQUENCE:0
-DTSTAMP:20261116T000000
-DTSTART;TZID=Asia/Shanghai:20261115T140000
-DTEND;TZID=Asia/Shanghai:20261115T163000
-SUMMARY:Tax Agent Qualification Exam · Tax Agent Tax-related Service Prac
- tice
-DESCRIPTION:Tax Agent Tax-related Service Practice. Dates and times follow
-  the linked official notice (Asia/Shanghai).\n\nSource: https://www.cctaa.
- cn/zxtz/202604/t20260429_1157571.html
-CATEGORIES:Tax Agent Qualification Exam
-URL;VALUE=URI:https://www.cctaa.cn/zxtz/202604/t20260429_1157571.html
-STATUS:CONFIRMED
-END:VEVENT
 END:VCALENDAR
