@@ -99,7 +99,7 @@
     "cba": {
       "category": "sports",
       "checked_at": "2026-12-17",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "csl": {
       "category": "sports",
@@ -179,22 +179,23 @@
     "arknights": {
       "category": "gaming",
       "checked_at": "2026-12-17",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "cs2-tournaments": {
       "category": "gaming",
       "checked_at": "2026-12-17",
-      "outcome": "updated"
+      "outcome": "skipped",
+      "last_error": "HTTP 429: https://api.pandascore.co/tournaments/22269/brackets?page%5Bnumber%5D=1&page%5Bsize%5D=100"
     },
     "epic-free": {
       "category": "gaming",
       "checked_at": "2026-12-17",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "kpl": {
       "category": "gaming",
       "checked_at": "2026-12-17",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "lpl": {
       "category": "gaming",
@@ -209,7 +210,7 @@
     "genshin-impact": {
       "category": "gaming",
       "checked_at": "2026-12-17",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "honkai-star-rail": {
       "category": "gaming",
@@ -229,7 +230,7 @@
     "steam-sales": {
       "category": "gaming",
       "checked_at": "2026-12-17",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "wuthering-waves": {
       "category": "gaming",
@@ -399,12 +400,14 @@
     "dota2-esports": {
       "category": "gaming",
       "checked_at": "2026-12-17",
-      "outcome": "updated"
+      "outcome": "skipped",
+      "last_error": "HTTP 429: PandaScore /dota2/leagues"
     },
     "lol-international": {
       "category": "gaming",
       "checked_at": "2026-12-17",
-      "outcome": "updated"
+      "outcome": "skipped",
+      "last_error": "HTTP 429: PandaScore /lol/leagues"
     },
     "valorant-esports": {
       "category": "gaming",
@@ -494,7 +497,7 @@
     "final-fantasy-xiv": {
       "category": "gaming",
       "checked_at": "2026-12-17",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "love-and-deepspace": {
       "category": "gaming",
@@ -504,7 +507,7 @@
     "reverse1999": {
       "category": "gaming",
       "checked_at": "2026-12-17",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "worldcup-qualifiers-afc": {
       "category": "sports",
@@ -594,27 +597,27 @@
     "arknights-endfield": {
       "category": "gaming",
       "checked_at": "2026-12-17",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "infinity-nikki": {
       "category": "gaming",
       "checked_at": "2026-12-17",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "neverness-to-everness": {
       "category": "gaming",
       "checked_at": "2026-12-17",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "nikke-cn": {
       "category": "gaming",
       "checked_at": "2026-12-17",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "honkai-impact-3rd": {
       "category": "gaming",
       "checked_at": "2026-12-17",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "pc-game-pass": {
       "category": "gaming",
