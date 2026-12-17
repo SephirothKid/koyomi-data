@@ -88,9 +88,8 @@
     },
     "vn-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-07",
-      "outcome": "skipped",
-      "last_error": "fetch failed: https://bvhttdl.gov.vn/to-chuc-chuoi-hoat-dong-van-hoa-nghe-thuat-dip-gio-to-hung-vuong-nam-2027-20260228171220680.htm (fetch failed; ETIMEDOUT; ETIMEDOUT: connect ETIMEDOUT 117.103.197.19:443; ENETUNREACH: connect ENETUNREACH 2401:b800:0:2::197:19:443 - Local (:::0)); fetch failed; ETIMEDOUT; ETIMEDOUT: connect ETIMEDOUT 117.103.197.19:443; ENETUNREACH: connect ENETUNREACH 2401:b800:0:2::197:19:443 - Local (:::0)"
+      "checked_at": "2026-12-17",
+      "outcome": "unchanged"
     },
     "bundesliga": {
       "category": "sports",
@@ -114,9 +113,8 @@
     },
     "f1": {
       "category": "sports",
-      "checked_at": "2026-12-15",
-      "outcome": "failed",
-      "last_error": "F1 2026 races: result does not match scheduled round 1"
+      "checked_at": "2026-12-17",
+      "outcome": "unchanged"
     },
     "laliga": {
       "category": "sports",
@@ -302,12 +300,6 @@
       "category": "exam",
       "checked_at": "2026-12-17",
       "outcome": "unchanged"
-    },
-    "nurse-qualification": {
-      "category": "exam",
-      "checked_at": "2026-12-08",
-      "outcome": "failed",
-      "last_error": "HTTP 403: https://www.21wecan.com/wsrcw/c100199/hushizhiyezhige.shtml"
     },
     "patent-agent": {
       "category": "exam",
@@ -562,9 +554,8 @@
     },
     "jlpt-cn": {
       "category": "exam",
-      "checked_at": "2026-11-30",
-      "outcome": "skipped",
-      "last_error": "fetch failed: https://hwks.ntu.edu.cn/tzgg/list.htm (fetch failed; ETIMEDOUT; ETIMEDOUT: connect ETIMEDOUT 210.29.66.225:443; ENETUNREACH: connect ENETUNREACH 2001:250:500a:4001::225:443 - Local (:::0)); fetch failed; ETIMEDOUT; ETIMEDOUT: connect ETIMEDOUT 210.29.66.225:443; ENETUNREACH: connect ENETUNREACH 2001:250:500a:4001::225:443 - Local (:::0)"
+      "checked_at": "2026-12-17",
+      "outcome": "updated"
     },
     "ps-plus-hk": {
       "category": "gaming",
@@ -603,9 +594,8 @@
     },
     "arknights-endfield": {
       "category": "gaming",
-      "checked_at": "2026-12-14",
-      "outcome": "failed",
-      "last_error": "Endfield version history is missing or ambiguous"
+      "checked_at": "2026-12-17",
+      "outcome": "updated"
     },
     "infinity-nikki": {
       "category": "gaming",
