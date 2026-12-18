@@ -33203,11 +33203,11 @@
         "label_zh": "胜者组八强 1",
         "previous_matches": [
           {
-            "panda_match_id": "1324057",
+            "panda_match_id": "1324056",
             "type": "winner"
           },
           {
-            "panda_match_id": "1324056",
+            "panda_match_id": "1324057",
             "type": "winner"
           }
         ]
@@ -33455,11 +33455,11 @@
         "label_zh": "胜者组八强 2",
         "previous_matches": [
           {
-            "panda_match_id": "1324059",
+            "panda_match_id": "1324058",
             "type": "winner"
           },
           {
-            "panda_match_id": "1324058",
+            "panda_match_id": "1324059",
             "type": "winner"
           }
         ]
@@ -33644,11 +33644,11 @@
         "label_zh": "败者组第1轮 1",
         "previous_matches": [
           {
-            "panda_match_id": "1324057",
+            "panda_match_id": "1324056",
             "type": "loser"
           },
           {
-            "panda_match_id": "1324056",
+            "panda_match_id": "1324057",
             "type": "loser"
           }
         ]
@@ -44623,11 +44623,11 @@
         "label_zh": "败者组四强",
         "previous_matches": [
           {
-            "panda_match_id": "1438555",
+            "panda_match_id": "1438562",
             "type": "loser"
           },
           {
-            "panda_match_id": "1438562",
+            "panda_match_id": "1438555",
             "type": "loser"
           }
         ]
@@ -44686,11 +44686,11 @@
         "label_zh": "胜者组决赛",
         "previous_matches": [
           {
-            "panda_match_id": "1438555",
+            "panda_match_id": "1438562",
             "type": "winner"
           },
           {
-            "panda_match_id": "1438562",
+            "panda_match_id": "1438555",
             "type": "winner"
           }
         ]
@@ -47234,11 +47234,11 @@
         "label_zh": "胜者组四强 2",
         "previous_matches": [
           {
-            "panda_match_id": "1473074",
+            "panda_match_id": "1473075",
             "type": "winner"
           },
           {
-            "panda_match_id": "1473075",
+            "panda_match_id": "1473074",
             "type": "winner"
           }
         ]
@@ -47612,12 +47612,12 @@
         "label_zh": "败者组四强 1",
         "previous_matches": [
           {
-            "panda_match_id": "1474588",
-            "type": "winner"
-          },
-          {
             "panda_match_id": "1474589",
             "type": "loser"
+          },
+          {
+            "panda_match_id": "1474588",
+            "type": "winner"
           }
         ]
       }
@@ -47675,12 +47675,12 @@
         "label_zh": "败者组四强 2",
         "previous_matches": [
           {
-            "panda_match_id": "1474587",
-            "type": "loser"
-          },
-          {
             "panda_match_id": "1474590",
             "type": "winner"
+          },
+          {
+            "panda_match_id": "1474587",
+            "type": "loser"
           }
         ]
       }
@@ -59376,11 +59376,11 @@
         "label_zh": "胜者组四强 1",
         "previous_matches": [
           {
-            "panda_match_id": "1761576",
+            "panda_match_id": "1761575",
             "type": "winner"
           },
           {
-            "panda_match_id": "1761575",
+            "panda_match_id": "1761576",
             "type": "winner"
           }
         ]
@@ -60132,11 +60132,11 @@
         "label_zh": "败者组决赛",
         "previous_matches": [
           {
-            "panda_match_id": "1781466",
+            "panda_match_id": "1781467",
             "type": "winner"
           },
           {
-            "panda_match_id": "1781467",
+            "panda_match_id": "1781466",
             "type": "winner"
           }
         ]
@@ -66712,7 +66712,7 @@
       "description": "FlyQuest vs Chinggis Warriors — eXTREMESLAND Stage 2（北京时间）",
       "description_en": "FlyQuest vs Chinggis Warriors — eXTREMESLAND Stage 2 (CST)",
       "url": "https://www.twitch.tv/extremeslandasia",
-      "status": "active",
+      "status": "completed",
       "last_verified": "2026-12-18",
       "verified_by": "official",
       "teams": {
@@ -66728,6 +66728,12 @@
           "name": "Chinggis Warriors",
           "image_url": "https://cdn-api.pandascore.co/images/team/image/134264/222px_cw_allmode.png"
         }
+      },
+      "result": {
+        "away_score": 2,
+        "home_score": 0,
+        "winner": "away",
+        "status": "completed"
       },
       "details": {
         "赛事": "eXTREMESLAND",
@@ -67012,6 +67018,153 @@
           },
           {
             "panda_match_id": "1876561",
+            "type": "winner"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cs2-2026-m1876566",
+      "name": "eXTREMESLAND Stage 2 · 季后赛 · TBD vs TBD",
+      "name_en": "eXTREMESLAND Stage 2 · Playoffs · TBD vs TBD",
+      "date": "2026-12-20",
+      "time": "12:00",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "TBD vs TBD — eXTREMESLAND Stage 2（北京时间）",
+      "description_en": "TBD vs TBD — eXTREMESLAND Stage 2 (CST)",
+      "url": "https://www.twitch.tv/extremeslandasia",
+      "status": "confirmed",
+      "last_verified": "2026-12-18",
+      "verified_by": "official",
+      "teams": {
+        "away": {
+          "id": "tbd-1876566-away",
+          "code": "TBD",
+          "name": "TBD"
+        },
+        "home": {
+          "id": "tbd-1876566-home",
+          "code": "TBD",
+          "name": "TBD"
+        }
+      },
+      "details": {
+        "赛事": "eXTREMESLAND",
+        "赛季": "Stage 2",
+        "阶段": "季后赛",
+        "赛制": "BO3"
+      },
+      "bracket": {
+        "tournament_id": "22675",
+        "panda_match_id": "1876566",
+        "lane": "upper",
+        "round_key": "semifinal",
+        "round_order": 1,
+        "slot_index": 0,
+        "label": "四强 1",
+        "label_en": "Semifinal 1",
+        "label_zh": "四强 1",
+        "previous_matches": []
+      }
+    },
+    {
+      "id": "cs2-2026-m1876567",
+      "name": "eXTREMESLAND Stage 2 · 季后赛 · TBD vs TBD",
+      "name_en": "eXTREMESLAND Stage 2 · Playoffs · TBD vs TBD",
+      "date": "2026-12-20",
+      "time": "15:00",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "TBD vs TBD — eXTREMESLAND Stage 2（北京时间）",
+      "description_en": "TBD vs TBD — eXTREMESLAND Stage 2 (CST)",
+      "url": "https://www.twitch.tv/extremeslandasia",
+      "status": "confirmed",
+      "last_verified": "2026-12-18",
+      "verified_by": "official",
+      "teams": {
+        "away": {
+          "id": "tbd-1876567-away",
+          "code": "TBD",
+          "name": "TBD"
+        },
+        "home": {
+          "id": "tbd-1876567-home",
+          "code": "TBD",
+          "name": "TBD"
+        }
+      },
+      "details": {
+        "赛事": "eXTREMESLAND",
+        "赛季": "Stage 2",
+        "阶段": "季后赛",
+        "赛制": "BO3"
+      },
+      "bracket": {
+        "tournament_id": "22675",
+        "panda_match_id": "1876567",
+        "lane": "upper",
+        "round_key": "semifinal",
+        "round_order": 1,
+        "slot_index": 1,
+        "label": "四强 2",
+        "label_en": "Semifinal 2",
+        "label_zh": "四强 2",
+        "previous_matches": []
+      }
+    },
+    {
+      "id": "cs2-2026-m1876568",
+      "name": "eXTREMESLAND Stage 2 · 季后赛 · TBD vs TBD",
+      "name_en": "eXTREMESLAND Stage 2 · Playoffs · TBD vs TBD",
+      "date": "2026-12-20",
+      "time": "18:00",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "TBD vs TBD — eXTREMESLAND Stage 2（北京时间）",
+      "description_en": "TBD vs TBD — eXTREMESLAND Stage 2 (CST)",
+      "url": "https://www.douyu.com/601514",
+      "status": "confirmed",
+      "last_verified": "2026-12-18",
+      "verified_by": "official",
+      "teams": {
+        "away": {
+          "id": "tbd-1876568-away",
+          "code": "TBD",
+          "name": "TBD"
+        },
+        "home": {
+          "id": "tbd-1876568-home",
+          "code": "TBD",
+          "name": "TBD"
+        }
+      },
+      "details": {
+        "赛事": "eXTREMESLAND",
+        "赛季": "Stage 2",
+        "阶段": "季后赛",
+        "赛制": "BO3"
+      },
+      "bracket": {
+        "tournament_id": "22675",
+        "panda_match_id": "1876568",
+        "lane": "grand",
+        "round_key": "grand_final",
+        "round_order": 0,
+        "slot_index": 0,
+        "label": "总决赛",
+        "label_en": "Grand Final",
+        "label_zh": "总决赛",
+        "previous_matches": [
+          {
+            "panda_match_id": "1876566",
+            "type": "winner"
+          },
+          {
+            "panda_match_id": "1876567",
             "type": "winner"
           }
         ]
