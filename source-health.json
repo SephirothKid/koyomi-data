@@ -8,9 +8,8 @@
     },
     "judicial-exam": {
       "category": "exam",
-      "checked_at": "2026-12-17",
-      "outcome": "skipped",
-      "last_error": "fetch failed: http://legalinfo.moj.gov.cn/zhpfsearch/es/getTrsNewsByParams?keyWords=2026%E5%B9%B4%E5%9B%BD%E5%AE%B6%E7%BB%9F%E4%B8%80%E6%B3%95%E5%BE%8B%E8%81%8C%E4%B8%9A%E8%B5%84%E6%A0%BC%E8%80%83%E8%AF%95&pageNum=1&pageSize=10 (fetch failed; ETIMEDOUT; ETIMEDOUT: connect ETIMEDOUT 36.158.231.195:80; ENETUNREACH: connect ENETUNREACH 2409:8c50:a00:2163:8000::5:80 - Local (:::0); ETIMEDOUT: connect ETIMEDOUT 27.155.113.149:80; ENETUNREACH: connect ENETUNREACH 240e:95c:806:40::417:80 - Local (:::0)); fetch failed; ETIMEDOUT; ETIMEDOUT: connect ETIMEDOUT 36.158.231.195:80; ENETUNREACH: connect ENETUNREACH 2409:8c50:a00:2163:8000::5:80 - Local (:::0); ETIMEDOUT: connect ETIMEDOUT 27.155.113.149:80; ENETUNREACH: connect ENETUNREACH 240e:95c:806:40::417:80 - Local (:::0)"
+      "checked_at": "2026-12-18",
+      "outcome": "unchanged"
     },
     "fgo": {
       "category": "gaming",
@@ -212,21 +211,18 @@
     },
     "genshin-impact": {
       "category": "gaming",
-      "checked_at": "2026-12-17",
-      "outcome": "skipped",
-      "last_error": "fetch failed: https://act-api-takumi-static.mihoyo.com/content_v2_user/app/16471662a82d418a/getContentList?iAppId=43&iChanId=721&iPageSize=20&iPage=1&sLangKey=zh-cn (fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 125.210.229.20:443, 125.210.229.32:443, 125.210.229.17:443, 125.210.229.33:443, 125.210.229.18:443, 125.210.229.34:443, 125.210.229.19:443, 125.210.229.31:443, timeout: 10000ms)); fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 125.210.229.20:443, 125.210.229.32:443, 125.210.229.17:443, 125.210.229.33:443, 125.210.229.18:443, 125.210.229.34:443, 125.210.229.19:443, 125.210.229.31:443, timeout: 10000ms)"
+      "checked_at": "2026-12-18",
+      "outcome": "updated"
     },
     "honkai-star-rail": {
       "category": "gaming",
-      "checked_at": "2026-12-17",
-      "outcome": "skipped",
-      "last_error": "fetch failed: https://act-api-takumi-static.mihoyo.com/content_v2_user/app/1963de8dc19e461c/getContentList?iChanId=255&iPageSize=20&iPage=1&sLangKey=zh-cn (fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 125.210.229.31:443, 125.210.229.17:443, 125.210.229.20:443, 125.210.229.32:443, 125.210.229.18:443, 125.210.229.34:443, 125.210.229.33:443, 125.210.229.19:443, timeout: 10000ms)); fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 125.210.229.31:443, 125.210.229.17:443, 125.210.229.20:443, 125.210.229.32:443, 125.210.229.18:443, 125.210.229.34:443, 125.210.229.33:443, 125.210.229.19:443, timeout: 10000ms)"
+      "checked_at": "2026-12-18",
+      "outcome": "unchanged"
     },
     "zenless-zone-zero": {
       "category": "gaming",
-      "checked_at": "2026-12-17",
-      "outcome": "skipped",
-      "last_error": "fetch failed: https://act-api-takumi-static.mihoyo.com/content_v2_user/app/706fd13a87294881/getContentList?iChanId=279&iPageSize=20&iPage=1&sLangKey=zh-cn (fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 103.43.210.192:443, 103.43.210.195:443, 103.43.210.191:443, 103.43.210.194:443, 103.43.210.196:443, 103.43.210.198:443, 103.43.210.197:443, 103.43.210.193:443, timeout: 10000ms)); fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 103.43.210.192:443, 103.43.210.195:443, 103.43.210.191:443, 103.43.210.194:443, 103.43.210.196:443, 103.43.210.198:443, 103.43.210.197:443, 103.43.210.193:443, timeout: 10000ms)"
+      "checked_at": "2026-12-18",
+      "outcome": "unchanged"
     },
     "rawg-releases": {
       "category": "gaming",
@@ -370,9 +366,8 @@
     },
     "civil-service-national": {
       "category": "exam",
-      "checked_at": "2026-12-17",
-      "outcome": "skipped",
-      "last_error": "fetch failed: http://legalinfo.moj.gov.cn/zhpfsearch/es/getTrsNewsByParams?keyWords=2027%E5%B9%B4%E5%BA%A6%E8%80%83%E8%AF%95%E5%BD%95%E7%94%A8%E5%85%AC%E5%8A%A1%E5%91%98&pageNum=1&pageSize=10 (fetch failed; ETIMEDOUT; ETIMEDOUT: connect ETIMEDOUT 27.155.113.149:80; ENETUNREACH: connect ENETUNREACH 240e:95c:806:40::417:80 - Local (:::0); ETIMEDOUT: connect ETIMEDOUT 36.158.231.195:80; ENETUNREACH: connect ENETUNREACH 2409:8c50:a00:2163:8000::5:80 - Local (:::0)); fetch failed; ETIMEDOUT; ETIMEDOUT: connect ETIMEDOUT 27.155.113.149:80; ENETUNREACH: connect ENETUNREACH 240e:95c:806:40::417:80 - Local (:::0); ETIMEDOUT: connect ETIMEDOUT 36.158.231.195:80; ENETUNREACH: connect ENETUNREACH 2409:8c50:a00:2163:8000::5:80 - Local (:::0)"
+      "checked_at": "2026-12-18",
+      "outcome": "unchanged"
     },
     "postgraduate-exam": {
       "category": "exam",
@@ -564,9 +559,8 @@
     },
     "jlpt-cn": {
       "category": "exam",
-      "checked_at": "2026-12-17",
-      "outcome": "skipped",
-      "last_error": "fetch failed: https://hwks.ntu.edu.cn/tzgg/list.htm (fetch failed; ETIMEDOUT; ETIMEDOUT: connect ETIMEDOUT 210.29.66.225:443; ENETUNREACH: connect ENETUNREACH 2001:250:500a:4001::225:443 - Local (:::0)); fetch failed; ETIMEDOUT; ETIMEDOUT: connect ETIMEDOUT 210.29.66.225:443; ENETUNREACH: connect ENETUNREACH 2001:250:500a:4001::225:443 - Local (:::0)"
+      "checked_at": "2026-12-18",
+      "outcome": "unchanged"
     },
     "ps-plus-hk": {
       "category": "gaming",
