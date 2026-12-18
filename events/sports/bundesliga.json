@@ -18225,7 +18225,7 @@
       "description": "不来梅 作客 拜仁慕尼黑（德甲 2026-27 赛季，北京时间）",
       "description_en": "Werder Bremen at Bayern Munich (Bundesliga 2026-27, Beijing time)",
       "url": "https://www.bundesliga.com/en/bundesliga/matchday",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2026-12-18",
       "verified_by": "auto",
       "teams": {
@@ -18245,8 +18245,15 @@
       "details": {
         "主场": "拜仁慕尼黑",
         "客场": "不来梅",
+        "比分": "拜仁慕尼黑 2 - 0 不来梅",
         "场馆": "Allianz Arena",
         "城市": "München"
+      },
+      "result": {
+        "home_score": 2,
+        "away_score": 0,
+        "winner": "home",
+        "status": "FT"
       }
     },
     {
