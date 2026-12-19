@@ -22998,7 +22998,7 @@
       "description": "热刺 作客 利物浦（英超 2026-27 赛季，北京时间）",
       "description_en": "Tottenham Hotspur at Liverpool (Premier League 2026-27, Beijing time)",
       "url": "https://www.premierleague.com/fixtures",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2026-12-19",
       "verified_by": "auto",
       "teams": {
@@ -23018,8 +23018,15 @@
       "details": {
         "主场": "利物浦",
         "客场": "热刺",
+        "比分": "利物浦 2 - 1 热刺",
         "场馆": "Anfield",
         "城市": "Liverpool"
+      },
+      "result": {
+        "home_score": 2,
+        "away_score": 1,
+        "winner": "home",
+        "status": "FT"
       }
     },
     {

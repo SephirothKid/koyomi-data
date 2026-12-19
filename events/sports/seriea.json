@@ -22955,7 +22955,7 @@
       "description": "科莫 作客 AC米兰（意甲 2026-27 赛季，北京时间）",
       "description_en": "Como at AC Milan (Serie A 2026-27, Beijing time)",
       "url": "https://www.legaseriea.it/en/serie-a/fixture-results",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2026-12-19",
       "verified_by": "auto",
       "teams": {
@@ -22975,8 +22975,15 @@
       "details": {
         "主场": "AC米兰",
         "客场": "科莫",
+        "比分": "AC米兰 1 - 1 科莫",
         "场馆": "San Siro",
         "城市": "Milano"
+      },
+      "result": {
+        "home_score": 1,
+        "away_score": 1,
+        "winner": "draw",
+        "status": "FT"
       }
     },
     {
@@ -22991,7 +22998,7 @@
       "description": "尤文图斯 作客 罗马（意甲 2026-27 赛季，北京时间）",
       "description_en": "Juventus at AS Roma (Serie A 2026-27, Beijing time)",
       "url": "https://www.legaseriea.it/en/serie-a/fixture-results",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2026-12-19",
       "verified_by": "auto",
       "teams": {
@@ -23011,8 +23018,15 @@
       "details": {
         "主场": "罗马",
         "客场": "尤文图斯",
+        "比分": "罗马 0 - 3 尤文图斯",
         "场馆": "Olimpico",
         "城市": "Roma"
+      },
+      "result": {
+        "home_score": 0,
+        "away_score": 3,
+        "winner": "away",
+        "status": "FT"
       }
     },
     {
