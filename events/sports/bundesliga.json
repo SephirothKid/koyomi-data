@@ -18526,7 +18526,7 @@
       "description": "霍芬海姆 作客 柏林联合（德甲 2026-27 赛季，北京时间）",
       "description_en": "TSG Hoffenheim at 1. FC Union Berlin (Bundesliga 2026-27, Beijing time)",
       "url": "https://www.bundesliga.com/en/bundesliga/matchday",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2026-12-20",
       "verified_by": "auto",
       "teams": {
@@ -18546,8 +18546,15 @@
       "details": {
         "主场": "柏林联合",
         "客场": "霍芬海姆",
+        "比分": "柏林联合 1 - 5 霍芬海姆",
         "场馆": "Stadion An der Alten Försterei",
         "城市": "Berlin"
+      },
+      "result": {
+        "home_score": 1,
+        "away_score": 5,
+        "winner": "away",
+        "status": "FT"
       }
     },
     {
@@ -18562,7 +18569,7 @@
       "description": "门兴格拉德巴赫 作客 沙尔克04（德甲 2026-27 赛季，北京时间）",
       "description_en": "Borussia Mönchengladbach at Schalke 04 (Bundesliga 2026-27, Beijing time)",
       "url": "https://www.bundesliga.com/en/bundesliga/matchday",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2026-12-20",
       "verified_by": "auto",
       "teams": {
@@ -18582,8 +18589,15 @@
       "details": {
         "主场": "沙尔克04",
         "客场": "门兴格拉德巴赫",
+        "比分": "沙尔克04 2 - 1 门兴格拉德巴赫",
         "场馆": "Veltins Arena",
         "城市": "Gelsenkirchen"
+      },
+      "result": {
+        "home_score": 2,
+        "away_score": 1,
+        "winner": "home",
+        "status": "FT"
       }
     },
     {

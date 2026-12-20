@@ -105,7 +105,8 @@
     "csl": {
       "category": "sports",
       "checked_at": "2026-12-20",
-      "outcome": "unchanged"
+      "outcome": "skipped",
+      "last_error": "fetch failed: https://api.cfl-china.cn/frontweb/api/tournaments?competition_code=CSL (fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 218.244.8.21:443, 218.244.8.28:443, 218.244.8.24:443, 218.244.8.25:443, 218.244.8.22:443, 218.244.8.23:443, 218.244.8.27:443, 218.244.8.26:443, timeout: 10000ms)); fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 218.244.8.21:443, 218.244.8.28:443, 218.244.8.24:443, 218.244.8.25:443, 218.244.8.22:443, 218.244.8.23:443, 218.244.8.27:443, 218.244.8.26:443, timeout: 10000ms)"
     },
     "epl": {
       "category": "sports",
@@ -130,7 +131,7 @@
     "nba": {
       "category": "sports",
       "checked_at": "2026-12-20",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "seriea": {
       "category": "sports",

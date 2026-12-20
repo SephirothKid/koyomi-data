@@ -23600,7 +23600,7 @@
       "description": "埃尔切 作客 阿拉维斯（西甲 2026-27 赛季，北京时间）",
       "description_en": "Elche at Alavés (La Liga 2026-27, Beijing time)",
       "url": "https://www.laliga.com/laliga-ea-sports",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2026-12-20",
       "verified_by": "auto",
       "teams": {
@@ -23620,8 +23620,15 @@
       "details": {
         "主场": "阿拉维斯",
         "客场": "埃尔切",
+        "比分": "阿拉维斯 2 - 0 埃尔切",
         "场馆": "Mendizorrotza",
         "城市": "Vitoria-Gasteiz"
+      },
+      "result": {
+        "home_score": 2,
+        "away_score": 0,
+        "winner": "home",
+        "status": "FT"
       }
     },
     {
@@ -23636,7 +23643,7 @@
       "description": "莱万特 作客 赫塔费（西甲 2026-27 赛季，北京时间）",
       "description_en": "Levante at Getafe (La Liga 2026-27, Beijing time)",
       "url": "https://www.laliga.com/laliga-ea-sports",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2026-12-20",
       "verified_by": "auto",
       "teams": {
@@ -23656,8 +23663,15 @@
       "details": {
         "主场": "赫塔费",
         "客场": "莱万特",
+        "比分": "赫塔费 1 - 0 莱万特",
         "场馆": "Estadio Coliseum",
         "城市": "Getafe"
+      },
+      "result": {
+        "home_score": 1,
+        "away_score": 0,
+        "winner": "home",
+        "status": "FT"
       }
     },
     {
@@ -23672,7 +23686,7 @@
       "description": "皇家马德里 作客 拉科鲁尼亚（西甲 2026-27 赛季，北京时间）",
       "description_en": "Real Madrid at Deportivo (La Liga 2026-27, Beijing time)",
       "url": "https://www.laliga.com/laliga-ea-sports",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2026-12-20",
       "verified_by": "auto",
       "teams": {
@@ -23692,8 +23706,15 @@
       "details": {
         "主场": "拉科鲁尼亚",
         "客场": "皇家马德里",
+        "比分": "拉科鲁尼亚 0 - 3 皇家马德里",
         "场馆": "Riazor",
         "城市": "La Coruña"
+      },
+      "result": {
+        "home_score": 0,
+        "away_score": 3,
+        "winner": "away",
+        "status": "FT"
       }
     },
     {

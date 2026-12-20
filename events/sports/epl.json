@@ -23170,7 +23170,7 @@
       "description": "曼联 作客 阿森纳（英超 2026-27 赛季，北京时间）",
       "description_en": "Manchester United at Arsenal (Premier League 2026-27, Beijing time)",
       "url": "https://www.premierleague.com/fixtures",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2026-12-20",
       "verified_by": "auto",
       "teams": {
@@ -23190,8 +23190,15 @@
       "details": {
         "主场": "阿森纳",
         "客场": "曼联",
+        "比分": "阿森纳 3 - 2 曼联",
         "场馆": "Emirates Stadium",
         "城市": "London"
+      },
+      "result": {
+        "home_score": 3,
+        "away_score": 2,
+        "winner": "home",
+        "status": "FT"
       }
     },
     {
