@@ -109,7 +109,7 @@
     "epl": {
       "category": "sports",
       "checked_at": "2026-12-22",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "f1": {
       "category": "sports",
@@ -470,12 +470,14 @@
     "vnl-men": {
       "category": "sports",
       "checked_at": "2026-12-22",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "VNL: invalid fixture season or season list"
     },
     "vnl-women": {
       "category": "sports",
       "checked_at": "2026-12-22",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "VNL: invalid fixture season or season list"
     },
     "atp": {
       "category": "sports",
