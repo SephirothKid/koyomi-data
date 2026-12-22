@@ -77,7 +77,12 @@ for (const file of collectJsonFiles(EVENTS_DIR)) {
       healthErrors.push({ sourceId: source.id, sourceName: source.name, reason: `checked_at ${sourceHealth.checked_at}（${daysSinceChecked} 天前）` })
     }
   }
-  if (sourceHealth?.outcome === 'failed' || sourceHealth?.outcome === 'skipped') {
+  // checked_at has day precision. Only tolerate a transient skip on the
+  // last successful UTC day or the following day. Never move checked_at.
+  const age = (Date.parse(todayStr) - Date.parse(sourceHealth?.checked_at)) / 86400000
+  if (sourceHealth?.outcome === 'skipped' && age >= 0 && age <= 1) {
+    console.warn(`⚠ ${source.id} 暂时跳过，上次成功核验于 ${sourceHealth.checked_at}`)
+  } else if (sourceHealth?.outcome === 'failed' || sourceHealth?.outcome === 'skipped') {
     healthErrors.push({ sourceId: source.id, sourceName: source.name, reason: `最近抓取结果为 ${sourceHealth.outcome}` })
   }
 

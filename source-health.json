@@ -98,9 +98,8 @@
     },
     "cba": {
       "category": "sports",
-      "checked_at": "2026-12-18",
-      "outcome": "skipped",
-      "last_error": "HTTP 500: https://data-server.cbaleague.com/api/team-match-datas/team-child-schedule?pageNumber=1&pageSize=200"
+      "checked_at": "2026-12-22",
+      "outcome": "updated"
     },
     "csl": {
       "category": "sports",
@@ -140,26 +139,22 @@
     "australian-open": {
       "category": "sports",
       "checked_at": "2026-12-22",
-      "outcome": "failed",
-      "last_error": "HTTP 403: https://api.wtatennis.com/tennis/tournaments/?from=2026-01-01&to=2026-12-31&page=0&pageSize=100&excludeLevels=ITF"
+      "outcome": "unchanged"
     },
     "roland-garros": {
       "category": "sports",
       "checked_at": "2026-12-22",
-      "outcome": "failed",
-      "last_error": "HTTP 403: https://api.wtatennis.com/tennis/tournaments/?from=2026-01-01&to=2026-12-31&page=0&pageSize=100&excludeLevels=ITF"
+      "outcome": "unchanged"
     },
     "us-open": {
       "category": "sports",
       "checked_at": "2026-12-22",
-      "outcome": "failed",
-      "last_error": "HTTP 403: https://api.wtatennis.com/tennis/tournaments/?from=2026-01-01&to=2026-12-31&page=0&pageSize=100&excludeLevels=ITF"
+      "outcome": "unchanged"
     },
     "wimbledon": {
       "category": "sports",
       "checked_at": "2026-12-22",
-      "outcome": "failed",
-      "last_error": "HTTP 403: https://api.wtatennis.com/tennis/tournaments/?from=2026-01-01&to=2026-12-31&page=0&pageSize=100&excludeLevels=ITF"
+      "outcome": "unchanged"
     },
     "ucl": {
       "category": "sports",
@@ -454,8 +449,7 @@
     "motogp": {
       "category": "sports",
       "checked_at": "2026-12-22",
-      "outcome": "failed",
-      "last_error": "HTTP 403: https://api.pulselive.motogp.com/motogp/v1/events?seasonYear=2026"
+      "outcome": "unchanged"
     },
     "wec": {
       "category": "sports",
@@ -470,26 +464,22 @@
     "wta": {
       "category": "sports",
       "checked_at": "2026-12-22",
-      "outcome": "failed",
-      "last_error": "HTTP 403: https://api.wtatennis.com/tennis/tournaments/?from=2026-01-01&to=2026-12-31&page=0&pageSize=100&excludeLevels=ITF"
+      "outcome": "unchanged"
     },
     "vnl-men": {
       "category": "sports",
-      "checked_at": "2026-12-21",
-      "outcome": "failed",
-      "last_error": "VNL: invalid fixture season or season list"
+      "checked_at": "2026-12-22",
+      "outcome": "unchanged"
     },
     "vnl-women": {
       "category": "sports",
-      "checked_at": "2026-12-21",
-      "outcome": "failed",
-      "last_error": "VNL: invalid fixture season or season list"
+      "checked_at": "2026-12-22",
+      "outcome": "unchanged"
     },
     "atp": {
       "category": "sports",
       "checked_at": "2026-12-22",
-      "outcome": "failed",
-      "last_error": "HTTP 403: https://atptourexperiences.com/calendar-of-events"
+      "outcome": "unchanged"
     },
     "shenzhen-marathon": {
       "category": "sports",
