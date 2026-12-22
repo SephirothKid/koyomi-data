@@ -878,19 +878,6 @@ URL;VALUE=URI:https://www.laliga.com/laliga-ea-sports
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:laliga-laliga-2026-401882737@koyomi.cast
-SEQUENCE:0
-DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270110T013000
-DTEND;TZID=Asia/Shanghai:20270110T023000
-SUMMARY:LaLiga Schedule · La Liga · Málaga @ Valencia
-DESCRIPTION:Málaga at Valencia (La Liga 2026-27\, Beijing time)\n\nSource
- : https://www.laliga.com/laliga-ea-sports
-CATEGORIES:LaLiga Schedule
-URL;VALUE=URI:https://www.laliga.com/laliga-ea-sports
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:laliga-laliga-2026-401882739@koyomi.cast
 SEQUENCE:0
 DTSTAMP:20261222T000000
@@ -925,6 +912,19 @@ DTEND;TZID=Asia/Shanghai:20270111T001500
 SUMMARY:LaLiga Schedule · La Liga · Real Betis @ Espanyol
 DESCRIPTION:Real Betis at Espanyol (La Liga 2026-27\, Beijing time)\n\nSou
  rce: https://www.laliga.com/laliga-ea-sports
+CATEGORIES:LaLiga Schedule
+URL;VALUE=URI:https://www.laliga.com/laliga-ea-sports
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:laliga-laliga-2026-401882737@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20261222T000000
+DTSTART;TZID=Asia/Shanghai:20270110T231500
+DTEND;TZID=Asia/Shanghai:20270111T001500
+SUMMARY:LaLiga Schedule · La Liga · Málaga @ Valencia
+DESCRIPTION:Málaga at Valencia (La Liga 2026-27\, Beijing time)\n\nSource
+ : https://www.laliga.com/laliga-ea-sports
 CATEGORIES:LaLiga Schedule
 URL;VALUE=URI:https://www.laliga.com/laliga-ea-sports
 STATUS:CONFIRMED
