@@ -1863,15 +1863,29 @@ URL;VALUE=URI:https://www.premierleague.com/fixtures
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:epl-epl-2026-401878712@koyomi.cast
+UID:epl-epl-2026-401878710@koyomi.cast
 SEQUENCE:0
 DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270206T230000
-DTEND;TZID=Asia/Shanghai:20270207T000000
-SUMMARY:英超赛程 · 英超 · 利物浦 @ 阿森纳
-DESCRIPTION:利物浦 作客 阿森纳（英超 2026-27 赛季，北京时
- 间）\n\n主场: 阿森纳\n客场: 利物浦\n场馆: Emirates Stadium\n
- 城市: London\n\n来源: https://www.premierleague.com/fixtures
+DTSTART;TZID=Asia/Shanghai:20270206T040000
+DTEND;TZID=Asia/Shanghai:20270206T050000
+SUMMARY:英超赛程 · 英超 · 伯恩茅斯 @ 利兹联
+DESCRIPTION:伯恩茅斯 作客 利兹联（英超 2026-27 赛季，北京
+ 时间）\n\n主场: 利兹联\n客场: 伯恩茅斯\n场馆: Elland Road\
+ n城市: Leeds\n\n来源: https://www.premierleague.com/fixtures
+CATEGORIES:英超赛程
+URL;VALUE=URI:https://www.premierleague.com/fixtures
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-epl-2026-401879149@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20261222T000000
+DTSTART;TZID=Asia/Shanghai:20270206T203000
+DTEND;TZID=Asia/Shanghai:20270206T213000
+SUMMARY:英超赛程 · 英超 · 热刺 @ 伊普斯维奇
+DESCRIPTION:热刺 作客 伊普斯维奇（英超 2026-27 赛季，北京
+ 时间）\n\n主场: 伊普斯维奇\n客场: 热刺\n场馆: Portman Road
+ \n城市: Ipswich\n\n来源: https://www.premierleague.com/fixtures
 CATEGORIES:英超赛程
 URL;VALUE=URI:https://www.premierleague.com/fixtures
 STATUS:CONFIRMED
@@ -1901,77 +1915,6 @@ DESCRIPTION:考文垂 作客 克里斯托尔宫（英超 2026-27 赛季，
  北京时间）\n\n主场: 克里斯托尔宫\n客场: 考文垂\n场馆: 
  Selhurst Park\n城市: London\n\n来源: https://www.premierleague.com/fix
  tures
-CATEGORIES:英超赛程
-URL;VALUE=URI:https://www.premierleague.com/fixtures
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:epl-epl-2026-401879151@koyomi.cast
-SEQUENCE:0
-DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270206T230000
-DTEND;TZID=Asia/Shanghai:20270207T000000
-SUMMARY:英超赛程 · 英超 · 纽卡斯尔联 @ 埃弗顿
-DESCRIPTION:纽卡斯尔联 作客 埃弗顿（英超 2026-27 赛季，北
- 京时间）\n\n主场: 埃弗顿\n客场: 纽卡斯尔联\n场馆: Hill D
- ickinson Stadium\n城市: Liverpool\n\n来源: https://www.premierleague.c
- om/fixtures
-CATEGORIES:英超赛程
-URL;VALUE=URI:https://www.premierleague.com/fixtures
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:epl-epl-2026-401879150@koyomi.cast
-SEQUENCE:0
-DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270206T230000
-DTEND;TZID=Asia/Shanghai:20270207T000000
-SUMMARY:英超赛程 · 英超 · 曼城 @ 富勒姆
-DESCRIPTION:曼城 作客 富勒姆（英超 2026-27 赛季，北京时间
- ）\n\n主场: 富勒姆\n客场: 曼城\n场馆: Craven Cottage\n城市: 
- London\n\n来源: https://www.premierleague.com/fixtures
-CATEGORIES:英超赛程
-URL;VALUE=URI:https://www.premierleague.com/fixtures
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:epl-epl-2026-401879149@koyomi.cast
-SEQUENCE:0
-DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270206T230000
-DTEND;TZID=Asia/Shanghai:20270207T000000
-SUMMARY:英超赛程 · 英超 · 热刺 @ 伊普斯维奇
-DESCRIPTION:热刺 作客 伊普斯维奇（英超 2026-27 赛季，北京
- 时间）\n\n主场: 伊普斯维奇\n客场: 热刺\n场馆: Portman Road
- \n城市: Ipswich\n\n来源: https://www.premierleague.com/fixtures
-CATEGORIES:英超赛程
-URL;VALUE=URI:https://www.premierleague.com/fixtures
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:epl-epl-2026-401878710@koyomi.cast
-SEQUENCE:0
-DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270206T230000
-DTEND;TZID=Asia/Shanghai:20270207T000000
-SUMMARY:英超赛程 · 英超 · 伯恩茅斯 @ 利兹联
-DESCRIPTION:伯恩茅斯 作客 利兹联（英超 2026-27 赛季，北京
- 时间）\n\n主场: 利兹联\n客场: 伯恩茅斯\n场馆: Elland Road\
- n城市: Leeds\n\n来源: https://www.premierleague.com/fixtures
-CATEGORIES:英超赛程
-URL;VALUE=URI:https://www.premierleague.com/fixtures
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:epl-epl-2026-401879148@koyomi.cast
-SEQUENCE:0
-DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270206T230000
-DTEND;TZID=Asia/Shanghai:20270207T000000
-SUMMARY:英超赛程 · 英超 · 切尔西 @ 曼联
-DESCRIPTION:切尔西 作客 曼联（英超 2026-27 赛季，北京时间
- ）\n\n主场: 曼联\n客场: 切尔西\n场馆: Old Trafford\n城市: Ma
- nchester\n\n来源: https://www.premierleague.com/fixtures
 CATEGORIES:英超赛程
 URL;VALUE=URI:https://www.premierleague.com/fixtures
 STATUS:CONFIRMED
@@ -2007,11 +1950,68 @@ URL;VALUE=URI:https://www.premierleague.com/fixtures
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:epl-epl-2026-401879148@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20261222T000000
+DTSTART;TZID=Asia/Shanghai:20270207T013000
+DTEND;TZID=Asia/Shanghai:20270207T023000
+SUMMARY:英超赛程 · 英超 · 切尔西 @ 曼联
+DESCRIPTION:切尔西 作客 曼联（英超 2026-27 赛季，北京时间
+ ）\n\n主场: 曼联\n客场: 切尔西\n场馆: Old Trafford\n城市: Ma
+ nchester\n\n来源: https://www.premierleague.com/fixtures
+CATEGORIES:英超赛程
+URL;VALUE=URI:https://www.premierleague.com/fixtures
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-epl-2026-401879151@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20261222T000000
+DTSTART;TZID=Asia/Shanghai:20270207T220000
+DTEND;TZID=Asia/Shanghai:20270207T230000
+SUMMARY:英超赛程 · 英超 · 纽卡斯尔联 @ 埃弗顿
+DESCRIPTION:纽卡斯尔联 作客 埃弗顿（英超 2026-27 赛季，北
+ 京时间）\n\n主场: 埃弗顿\n客场: 纽卡斯尔联\n场馆: Hill D
+ ickinson Stadium\n城市: Liverpool\n\n来源: https://www.premierleague.c
+ om/fixtures
+CATEGORIES:英超赛程
+URL;VALUE=URI:https://www.premierleague.com/fixtures
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-epl-2026-401879150@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20261222T000000
+DTSTART;TZID=Asia/Shanghai:20270207T220000
+DTEND;TZID=Asia/Shanghai:20270207T230000
+SUMMARY:英超赛程 · 英超 · 曼城 @ 富勒姆
+DESCRIPTION:曼城 作客 富勒姆（英超 2026-27 赛季，北京时间
+ ）\n\n主场: 富勒姆\n客场: 曼城\n场馆: Craven Cottage\n城市: 
+ London\n\n来源: https://www.premierleague.com/fixtures
+CATEGORIES:英超赛程
+URL;VALUE=URI:https://www.premierleague.com/fixtures
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-epl-2026-401878712@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20261222T000000
+DTSTART;TZID=Asia/Shanghai:20270208T003000
+DTEND;TZID=Asia/Shanghai:20270208T013000
+SUMMARY:英超赛程 · 英超 · 利物浦 @ 阿森纳
+DESCRIPTION:利物浦 作客 阿森纳（英超 2026-27 赛季，北京时
+ 间）\n\n主场: 阿森纳\n客场: 利物浦\n场馆: Emirates Stadium\n
+ 城市: London\n\n来源: https://www.premierleague.com/fixtures
+CATEGORIES:英超赛程
+URL;VALUE=URI:https://www.premierleague.com/fixtures
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:epl-epl-2026-401879146@koyomi.cast
 SEQUENCE:0
 DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270211T040000
-DTEND;TZID=Asia/Shanghai:20270211T050000
+DTSTART;TZID=Asia/Shanghai:20270210T033000
+DTEND;TZID=Asia/Shanghai:20270210T043000
 SUMMARY:英超赛程 · 英超 · 伯恩茅斯 @ 阿斯顿维拉
 DESCRIPTION:伯恩茅斯 作客 阿斯顿维拉（英超 2026-27 赛季，
  北京时间）\n\n主场: 阿斯顿维拉\n客场: 伯恩茅斯\n场馆: 
@@ -2022,26 +2022,11 @@ URL;VALUE=URI:https://www.premierleague.com/fixtures
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:epl-epl-2026-401879145@koyomi.cast
-SEQUENCE:0
-DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270211T040000
-DTEND;TZID=Asia/Shanghai:20270211T050000
-SUMMARY:英超赛程 · 英超 · 利物浦 @ 考文垂
-DESCRIPTION:利物浦 作客 考文垂（英超 2026-27 赛季，北京时
- 间）\n\n主场: 考文垂\n客场: 利物浦\n场馆: Coventry Building 
- Society Arena\n城市: Coventry\n\n来源: https://www.premierleague.com/f
- ixtures
-CATEGORIES:英超赛程
-URL;VALUE=URI:https://www.premierleague.com/fixtures
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:epl-epl-2026-401878708@koyomi.cast
 SEQUENCE:0
 DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270211T040000
-DTEND;TZID=Asia/Shanghai:20270211T050000
+DTSTART;TZID=Asia/Shanghai:20270210T033000
+DTEND;TZID=Asia/Shanghai:20270210T043000
 SUMMARY:英超赛程 · 英超 · 布伦特福德 @ 克里斯托尔宫
 DESCRIPTION:布伦特福德 作客 克里斯托尔宫（英超 2026-27 赛
  季，北京时间）\n\n主场: 克里斯托尔宫\n客场: 布伦特福
@@ -2052,11 +2037,54 @@ URL;VALUE=URI:https://www.premierleague.com/fixtures
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:epl-epl-2026-401879143@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20261222T000000
+DTSTART;TZID=Asia/Shanghai:20270210T033000
+DTEND;TZID=Asia/Shanghai:20270210T043000
+SUMMARY:英超赛程 · 英超 · 桑德兰 @ 赫尔城
+DESCRIPTION:桑德兰 作客 赫尔城（英超 2026-27 赛季，北京时
+ 间）\n\n主场: 赫尔城\n客场: 桑德兰\n场馆: The MKM Stadium\n
+ 城市: Hull\n\n来源: https://www.premierleague.com/fixtures
+CATEGORIES:英超赛程
+URL;VALUE=URI:https://www.premierleague.com/fixtures
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-epl-2026-401879142@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20261222T000000
+DTSTART;TZID=Asia/Shanghai:20270210T041500
+DTEND;TZID=Asia/Shanghai:20270210T051500
+SUMMARY:英超赛程 · 英超 · 布莱顿 @ 曼联
+DESCRIPTION:布莱顿 作客 曼联（英超 2026-27 赛季，北京时间
+ ）\n\n主场: 曼联\n客场: 布莱顿\n场馆: Old Trafford\n城市: Ma
+ nchester\n\n来源: https://www.premierleague.com/fixtures
+CATEGORIES:英超赛程
+URL;VALUE=URI:https://www.premierleague.com/fixtures
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-epl-2026-401879145@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20261222T000000
+DTSTART;TZID=Asia/Shanghai:20270211T033000
+DTEND;TZID=Asia/Shanghai:20270211T043000
+SUMMARY:英超赛程 · 英超 · 利物浦 @ 考文垂
+DESCRIPTION:利物浦 作客 考文垂（英超 2026-27 赛季，北京时
+ 间）\n\n主场: 考文垂\n客场: 利物浦\n场馆: Coventry Building 
+ Society Arena\n城市: Coventry\n\n来源: https://www.premierleague.com/f
+ ixtures
+CATEGORIES:英超赛程
+URL;VALUE=URI:https://www.premierleague.com/fixtures
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:epl-epl-2026-401878707@koyomi.cast
 SEQUENCE:0
 DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270211T040000
-DTEND;TZID=Asia/Shanghai:20270211T050000
+DTSTART;TZID=Asia/Shanghai:20270211T033000
+DTEND;TZID=Asia/Shanghai:20270211T043000
 SUMMARY:英超赛程 · 英超 · 利兹联 @ 埃弗顿
 DESCRIPTION:利兹联 作客 埃弗顿（英超 2026-27 赛季，北京时
  间）\n\n主场: 埃弗顿\n客场: 利兹联\n场馆: Hill Dickinson Sta
@@ -2069,8 +2097,8 @@ BEGIN:VEVENT
 UID:epl-epl-2026-401879144@koyomi.cast
 SEQUENCE:0
 DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270211T040000
-DTEND;TZID=Asia/Shanghai:20270211T050000
+DTSTART;TZID=Asia/Shanghai:20270211T033000
+DTEND;TZID=Asia/Shanghai:20270211T043000
 SUMMARY:英超赛程 · 英超 · 诺丁汉森林 @ 富勒姆
 DESCRIPTION:诺丁汉森林 作客 富勒姆（英超 2026-27 赛季，北
  京时间）\n\n主场: 富勒姆\n客场: 诺丁汉森林\n场馆: Craven
@@ -2080,53 +2108,11 @@ URL;VALUE=URI:https://www.premierleague.com/fixtures
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:epl-epl-2026-401879143@koyomi.cast
-SEQUENCE:0
-DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270211T040000
-DTEND;TZID=Asia/Shanghai:20270211T050000
-SUMMARY:英超赛程 · 英超 · 桑德兰 @ 赫尔城
-DESCRIPTION:桑德兰 作客 赫尔城（英超 2026-27 赛季，北京时
- 间）\n\n主场: 赫尔城\n客场: 桑德兰\n场馆: The MKM Stadium\n
- 城市: Hull\n\n来源: https://www.premierleague.com/fixtures
-CATEGORIES:英超赛程
-URL;VALUE=URI:https://www.premierleague.com/fixtures
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:epl-epl-2026-401878706@koyomi.cast
-SEQUENCE:0
-DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270211T040000
-DTEND;TZID=Asia/Shanghai:20270211T050000
-SUMMARY:英超赛程 · 英超 · 阿森纳 @ 伊普斯维奇
-DESCRIPTION:阿森纳 作客 伊普斯维奇（英超 2026-27 赛季，北
- 京时间）\n\n主场: 伊普斯维奇\n客场: 阿森纳\n场馆: Portma
- n Road\n城市: Ipswich\n\n来源: https://www.premierleague.com/fixtures
-CATEGORIES:英超赛程
-URL;VALUE=URI:https://www.premierleague.com/fixtures
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:epl-epl-2026-401879142@koyomi.cast
-SEQUENCE:0
-DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270211T040000
-DTEND;TZID=Asia/Shanghai:20270211T050000
-SUMMARY:英超赛程 · 英超 · 布莱顿 @ 曼联
-DESCRIPTION:布莱顿 作客 曼联（英超 2026-27 赛季，北京时间
- ）\n\n主场: 曼联\n客场: 布莱顿\n场馆: Old Trafford\n城市: Ma
- nchester\n\n来源: https://www.premierleague.com/fixtures
-CATEGORIES:英超赛程
-URL;VALUE=URI:https://www.premierleague.com/fixtures
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:epl-epl-2026-401879141@koyomi.cast
 SEQUENCE:0
 DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270211T040000
-DTEND;TZID=Asia/Shanghai:20270211T050000
+DTSTART;TZID=Asia/Shanghai:20270211T033000
+DTEND;TZID=Asia/Shanghai:20270211T043000
 SUMMARY:英超赛程 · 英超 · 切尔西 @ 纽卡斯尔联
 DESCRIPTION:切尔西 作客 纽卡斯尔联（英超 2026-27 赛季，北
  京时间）\n\n主场: 纽卡斯尔联\n客场: 切尔西\n场馆: St. Ja
@@ -2140,12 +2126,40 @@ BEGIN:VEVENT
 UID:epl-epl-2026-401879140@koyomi.cast
 SEQUENCE:0
 DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270211T040000
-DTEND;TZID=Asia/Shanghai:20270211T050000
+DTSTART;TZID=Asia/Shanghai:20270211T041500
+DTEND;TZID=Asia/Shanghai:20270211T051500
 SUMMARY:英超赛程 · 英超 · 曼城 @ 热刺
 DESCRIPTION:曼城 作客 热刺（英超 2026-27 赛季，北京时间）
  \n\n主场: 热刺\n客场: 曼城\n场馆: Tottenham Hotspur Stadium\n城
  市: London\n\n来源: https://www.premierleague.com/fixtures
+CATEGORIES:英超赛程
+URL;VALUE=URI:https://www.premierleague.com/fixtures
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-epl-2026-401878706@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20261222T000000
+DTSTART;TZID=Asia/Shanghai:20270212T040000
+DTEND;TZID=Asia/Shanghai:20270212T050000
+SUMMARY:英超赛程 · 英超 · 阿森纳 @ 伊普斯维奇
+DESCRIPTION:阿森纳 作客 伊普斯维奇（英超 2026-27 赛季，北
+ 京时间）\n\n主场: 伊普斯维奇\n客场: 阿森纳\n场馆: Portma
+ n Road\n城市: Ipswich\n\n来源: https://www.premierleague.com/fixtures
+CATEGORIES:英超赛程
+URL;VALUE=URI:https://www.premierleague.com/fixtures
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-epl-2026-401878705@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20261222T000000
+DTSTART;TZID=Asia/Shanghai:20270220T203000
+DTEND;TZID=Asia/Shanghai:20270220T213000
+SUMMARY:英超赛程 · 英超 · 富勒姆 @ 阿森纳
+DESCRIPTION:富勒姆 作客 阿森纳（英超 2026-27 赛季，北京时
+ 间）\n\n主场: 阿森纳\n客场: 富勒姆\n场馆: Emirates Stadium\n
+ 城市: London\n\n来源: https://www.premierleague.com/fixtures
 CATEGORIES:英超赛程
 URL;VALUE=URI:https://www.premierleague.com/fixtures
 STATUS:CONFIRMED
@@ -2166,20 +2180,6 @@ URL;VALUE=URI:https://www.premierleague.com/fixtures
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:epl-epl-2026-401878705@koyomi.cast
-SEQUENCE:0
-DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270220T230000
-DTEND;TZID=Asia/Shanghai:20270221T000000
-SUMMARY:英超赛程 · 英超 · 富勒姆 @ 阿森纳
-DESCRIPTION:富勒姆 作客 阿森纳（英超 2026-27 赛季，北京时
- 间）\n\n主场: 阿森纳\n客场: 富勒姆\n场馆: Emirates Stadium\n
- 城市: London\n\n来源: https://www.premierleague.com/fixtures
-CATEGORIES:英超赛程
-URL;VALUE=URI:https://www.premierleague.com/fixtures
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:epl-epl-2026-401879138@koyomi.cast
 SEQUENCE:0
 DTSTAMP:20261222T000000
@@ -2190,20 +2190,6 @@ DESCRIPTION:考文垂 作客 布伦特福德（英超 2026-27 赛季，北
  京时间）\n\n主场: 布伦特福德\n客场: 考文垂\n场馆: Gtech 
  Community Stadium\n城市: Brentford\n\n来源: https://www.premierleague.
  com/fixtures
-CATEGORIES:英超赛程
-URL;VALUE=URI:https://www.premierleague.com/fixtures
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:epl-epl-2026-401879137@koyomi.cast
-SEQUENCE:0
-DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270220T230000
-DTEND;TZID=Asia/Shanghai:20270221T000000
-SUMMARY:英超赛程 · 英超 · 热刺 @ 布莱顿
-DESCRIPTION:热刺 作客 布莱顿（英超 2026-27 赛季，北京时间
- ）\n\n主场: 布莱顿\n客场: 热刺\n场馆: American Express Stadium
- \n城市: Falmer\n\n来源: https://www.premierleague.com/fixtures
 CATEGORIES:英超赛程
 URL;VALUE=URI:https://www.premierleague.com/fixtures
 STATUS:CONFIRMED
@@ -2238,48 +2224,6 @@ URL;VALUE=URI:https://www.premierleague.com/fixtures
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:epl-epl-2026-401878703@koyomi.cast
-SEQUENCE:0
-DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270220T230000
-DTEND;TZID=Asia/Shanghai:20270221T000000
-SUMMARY:英超赛程 · 英超 · 赫尔城 @ 利物浦
-DESCRIPTION:赫尔城 作客 利物浦（英超 2026-27 赛季，北京时
- 间）\n\n主场: 利物浦\n客场: 赫尔城\n场馆: Anfield\n城市: L
- iverpool\n\n来源: https://www.premierleague.com/fixtures
-CATEGORIES:英超赛程
-URL;VALUE=URI:https://www.premierleague.com/fixtures
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:epl-epl-2026-401879135@koyomi.cast
-SEQUENCE:0
-DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270220T230000
-DTEND;TZID=Asia/Shanghai:20270221T000000
-SUMMARY:英超赛程 · 英超 · 纽卡斯尔联 @ 曼城
-DESCRIPTION:纽卡斯尔联 作客 曼城（英超 2026-27 赛季，北京
- 时间）\n\n主场: 曼城\n客场: 纽卡斯尔联\n场馆: Etihad Stadi
- um\n城市: Manchester\n\n来源: https://www.premierleague.com/fixtures
-CATEGORIES:英超赛程
-URL;VALUE=URI:https://www.premierleague.com/fixtures
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:epl-epl-2026-401879134@koyomi.cast
-SEQUENCE:0
-DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270220T230000
-DTEND;TZID=Asia/Shanghai:20270221T000000
-SUMMARY:英超赛程 · 英超 · 曼联 @ 诺丁汉森林
-DESCRIPTION:曼联 作客 诺丁汉森林（英超 2026-27 赛季，北京
- 时间）\n\n主场: 诺丁汉森林\n客场: 曼联\n场馆: The City Gro
- und\n城市: Nottingham\n\n来源: https://www.premierleague.com/fixtures
-CATEGORIES:英超赛程
-URL;VALUE=URI:https://www.premierleague.com/fixtures
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:epl-epl-2026-401878702@koyomi.cast
 SEQUENCE:0
 DTSTAMP:20261222T000000
@@ -2294,15 +2238,85 @@ URL;VALUE=URI:https://www.premierleague.com/fixtures
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:epl-epl-2026-401879133@koyomi.cast
+UID:epl-epl-2026-401879135@koyomi.cast
 SEQUENCE:0
 DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270227T230000
-DTEND;TZID=Asia/Shanghai:20270228T000000
-SUMMARY:英超赛程 · 英超 · 切尔西 @ 阿斯顿维拉
-DESCRIPTION:切尔西 作客 阿斯顿维拉（英超 2026-27 赛季，北
- 京时间）\n\n主场: 阿斯顿维拉\n客场: 切尔西\n场馆: Villa 
- Park\n城市: Birmingham\n\n来源: https://www.premierleague.com/fixtures
+DTSTART;TZID=Asia/Shanghai:20270221T013000
+DTEND;TZID=Asia/Shanghai:20270221T023000
+SUMMARY:英超赛程 · 英超 · 纽卡斯尔联 @ 曼城
+DESCRIPTION:纽卡斯尔联 作客 曼城（英超 2026-27 赛季，北京
+ 时间）\n\n主场: 曼城\n客场: 纽卡斯尔联\n场馆: Etihad Stadi
+ um\n城市: Manchester\n\n来源: https://www.premierleague.com/fixtures
+CATEGORIES:英超赛程
+URL;VALUE=URI:https://www.premierleague.com/fixtures
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-epl-2026-401878703@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20261222T000000
+DTSTART;TZID=Asia/Shanghai:20270221T220000
+DTEND;TZID=Asia/Shanghai:20270221T230000
+SUMMARY:英超赛程 · 英超 · 赫尔城 @ 利物浦
+DESCRIPTION:赫尔城 作客 利物浦（英超 2026-27 赛季，北京时
+ 间）\n\n主场: 利物浦\n客场: 赫尔城\n场馆: Anfield\n城市: L
+ iverpool\n\n来源: https://www.premierleague.com/fixtures
+CATEGORIES:英超赛程
+URL;VALUE=URI:https://www.premierleague.com/fixtures
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-epl-2026-401879134@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20261222T000000
+DTSTART;TZID=Asia/Shanghai:20270222T003000
+DTEND;TZID=Asia/Shanghai:20270222T013000
+SUMMARY:英超赛程 · 英超 · 曼联 @ 诺丁汉森林
+DESCRIPTION:曼联 作客 诺丁汉森林（英超 2026-27 赛季，北京
+ 时间）\n\n主场: 诺丁汉森林\n客场: 曼联\n场馆: The City Gro
+ und\n城市: Nottingham\n\n来源: https://www.premierleague.com/fixtures
+CATEGORIES:英超赛程
+URL;VALUE=URI:https://www.premierleague.com/fixtures
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-epl-2026-401879137@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20261222T000000
+DTSTART;TZID=Asia/Shanghai:20270223T040000
+DTEND;TZID=Asia/Shanghai:20270223T050000
+SUMMARY:英超赛程 · 英超 · 热刺 @ 布莱顿
+DESCRIPTION:热刺 作客 布莱顿（英超 2026-27 赛季，北京时间
+ ）\n\n主场: 布莱顿\n客场: 热刺\n场馆: American Express Stadium
+ \n城市: Falmer\n\n来源: https://www.premierleague.com/fixtures
+CATEGORIES:英超赛程
+URL;VALUE=URI:https://www.premierleague.com/fixtures
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-epl-2026-401878699@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20261222T000000
+DTSTART;TZID=Asia/Shanghai:20270227T040000
+DTEND;TZID=Asia/Shanghai:20270227T050000
+SUMMARY:英超赛程 · 英超 · 利兹联 @ 富勒姆
+DESCRIPTION:利兹联 作客 富勒姆（英超 2026-27 赛季，北京时
+ 间）\n\n主场: 富勒姆\n客场: 利兹联\n场馆: Craven Cottage\n
+ 城市: London\n\n来源: https://www.premierleague.com/fixtures
+CATEGORIES:英超赛程
+URL;VALUE=URI:https://www.premierleague.com/fixtures
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-epl-2026-401878698@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20261222T000000
+DTSTART;TZID=Asia/Shanghai:20270227T203000
+DTEND;TZID=Asia/Shanghai:20270227T213000
+SUMMARY:英超赛程 · 英超 · 曼城 @ 赫尔城
+DESCRIPTION:曼城 作客 赫尔城（英超 2026-27 赛季，北京时间
+ ）\n\n主场: 赫尔城\n客场: 曼城\n场馆: The MKM Stadium\n城市:
+  Hull\n\n来源: https://www.premierleague.com/fixtures
 CATEGORIES:英超赛程
 URL;VALUE=URI:https://www.premierleague.com/fixtures
 STATUS:CONFIRMED
@@ -2353,34 +2367,6 @@ URL;VALUE=URI:https://www.premierleague.com/fixtures
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:epl-epl-2026-401878699@koyomi.cast
-SEQUENCE:0
-DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270227T230000
-DTEND;TZID=Asia/Shanghai:20270228T000000
-SUMMARY:英超赛程 · 英超 · 利兹联 @ 富勒姆
-DESCRIPTION:利兹联 作客 富勒姆（英超 2026-27 赛季，北京时
- 间）\n\n主场: 富勒姆\n客场: 利兹联\n场馆: Craven Cottage\n
- 城市: London\n\n来源: https://www.premierleague.com/fixtures
-CATEGORIES:英超赛程
-URL;VALUE=URI:https://www.premierleague.com/fixtures
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:epl-epl-2026-401878698@koyomi.cast
-SEQUENCE:0
-DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270227T230000
-DTEND;TZID=Asia/Shanghai:20270228T000000
-SUMMARY:英超赛程 · 英超 · 曼城 @ 赫尔城
-DESCRIPTION:曼城 作客 赫尔城（英超 2026-27 赛季，北京时间
- ）\n\n主场: 赫尔城\n客场: 曼城\n场馆: The MKM Stadium\n城市:
-  Hull\n\n来源: https://www.premierleague.com/fixtures
-CATEGORIES:英超赛程
-URL;VALUE=URI:https://www.premierleague.com/fixtures
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:epl-epl-2026-401879131@koyomi.cast
 SEQUENCE:0
 DTSTAMP:20261222T000000
@@ -2390,20 +2376,6 @@ SUMMARY:英超赛程 · 英超 · 布莱顿 @ 伊普斯维奇
 DESCRIPTION:布莱顿 作客 伊普斯维奇（英超 2026-27 赛季，北
  京时间）\n\n主场: 伊普斯维奇\n客场: 布莱顿\n场馆: Portma
  n Road\n城市: Ipswich\n\n来源: https://www.premierleague.com/fixtures
-CATEGORIES:英超赛程
-URL;VALUE=URI:https://www.premierleague.com/fixtures
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:epl-epl-2026-401878697@koyomi.cast
-SEQUENCE:0
-DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270227T230000
-DTEND;TZID=Asia/Shanghai:20270228T000000
-SUMMARY:英超赛程 · 英超 · 阿森纳 @ 曼联
-DESCRIPTION:阿森纳 作客 曼联（英超 2026-27 赛季，北京时间
- ）\n\n主场: 曼联\n客场: 阿森纳\n场馆: Old Trafford\n城市: Ma
- nchester\n\n来源: https://www.premierleague.com/fixtures
 CATEGORIES:英超赛程
 URL;VALUE=URI:https://www.premierleague.com/fixtures
 STATUS:CONFIRMED
@@ -2427,12 +2399,40 @@ BEGIN:VEVENT
 UID:epl-epl-2026-401879129@koyomi.cast
 SEQUENCE:0
 DTSTAMP:20261222T000000
-DTSTART;TZID=Asia/Shanghai:20270227T230000
-DTEND;TZID=Asia/Shanghai:20270228T000000
+DTSTART;TZID=Asia/Shanghai:20270228T013000
+DTEND;TZID=Asia/Shanghai:20270228T023000
 SUMMARY:英超赛程 · 英超 · 利物浦 @ 热刺
 DESCRIPTION:利物浦 作客 热刺（英超 2026-27 赛季，北京时间
  ）\n\n主场: 热刺\n客场: 利物浦\n场馆: Tottenham Hotspur Stadiu
  m\n城市: London\n\n来源: https://www.premierleague.com/fixtures
+CATEGORIES:英超赛程
+URL;VALUE=URI:https://www.premierleague.com/fixtures
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-epl-2026-401879133@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20261222T000000
+DTSTART;TZID=Asia/Shanghai:20270228T220000
+DTEND;TZID=Asia/Shanghai:20270228T230000
+SUMMARY:英超赛程 · 英超 · 切尔西 @ 阿斯顿维拉
+DESCRIPTION:切尔西 作客 阿斯顿维拉（英超 2026-27 赛季，北
+ 京时间）\n\n主场: 阿斯顿维拉\n客场: 切尔西\n场馆: Villa 
+ Park\n城市: Birmingham\n\n来源: https://www.premierleague.com/fixtures
+CATEGORIES:英超赛程
+URL;VALUE=URI:https://www.premierleague.com/fixtures
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-epl-2026-401878697@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20261222T000000
+DTSTART;TZID=Asia/Shanghai:20270301T003000
+DTEND;TZID=Asia/Shanghai:20270301T013000
+SUMMARY:英超赛程 · 英超 · 阿森纳 @ 曼联
+DESCRIPTION:阿森纳 作客 曼联（英超 2026-27 赛季，北京时间
+ ）\n\n主场: 曼联\n客场: 阿森纳\n场馆: Old Trafford\n城市: Ma
+ nchester\n\n来源: https://www.premierleague.com/fixtures
 CATEGORIES:英超赛程
 URL;VALUE=URI:https://www.premierleague.com/fixtures
 STATUS:CONFIRMED

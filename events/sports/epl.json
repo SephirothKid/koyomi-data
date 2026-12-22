@@ -25765,39 +25765,75 @@
       }
     },
     {
-      "id": "epl-2026-401878712",
-      "name": "英超 · 利物浦 @ 阿森纳",
-      "name_en": "Premier League · Liverpool @ Arsenal",
+      "id": "epl-2026-401878710",
+      "name": "英超 · 伯恩茅斯 @ 利兹联",
+      "name_en": "Premier League · AFC Bournemouth @ Leeds United",
       "date": "2027-02-06",
-      "time": "23:00",
+      "time": "04:00",
       "timezone": "Asia/Shanghai",
       "type": "event",
       "year": 2026,
-      "description": "利物浦 作客 阿森纳（英超 2026-27 赛季，北京时间）",
-      "description_en": "Liverpool at Arsenal (Premier League 2026-27, Beijing time)",
+      "description": "伯恩茅斯 作客 利兹联（英超 2026-27 赛季，北京时间）",
+      "description_en": "AFC Bournemouth at Leeds United (Premier League 2026-27, Beijing time)",
       "url": "https://www.premierleague.com/fixtures",
       "status": "confirmed",
       "last_verified": "2026-12-22",
       "verified_by": "auto",
       "teams": {
         "home": {
-          "id": "ars",
-          "code": "ARS",
-          "name": "阿森纳",
-          "name_en": "Arsenal"
+          "id": "lee",
+          "code": "LEE",
+          "name": "利兹联",
+          "name_en": "Leeds United"
         },
         "away": {
-          "id": "liv",
-          "code": "LIV",
-          "name": "利物浦",
-          "name_en": "Liverpool"
+          "id": "bou",
+          "code": "BOU",
+          "name": "伯恩茅斯",
+          "name_en": "AFC Bournemouth"
         }
       },
       "details": {
-        "主场": "阿森纳",
-        "客场": "利物浦",
-        "场馆": "Emirates Stadium",
-        "城市": "London"
+        "主场": "利兹联",
+        "客场": "伯恩茅斯",
+        "场馆": "Elland Road",
+        "城市": "Leeds"
+      }
+    },
+    {
+      "id": "epl-2026-401879149",
+      "name": "英超 · 热刺 @ 伊普斯维奇",
+      "name_en": "Premier League · Tottenham Hotspur @ Ipswich Town",
+      "date": "2027-02-06",
+      "time": "20:30",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "热刺 作客 伊普斯维奇（英超 2026-27 赛季，北京时间）",
+      "description_en": "Tottenham Hotspur at Ipswich Town (Premier League 2026-27, Beijing time)",
+      "url": "https://www.premierleague.com/fixtures",
+      "status": "confirmed",
+      "last_verified": "2026-12-22",
+      "verified_by": "auto",
+      "teams": {
+        "home": {
+          "id": "ips",
+          "code": "IPS",
+          "name": "伊普斯维奇",
+          "name_en": "Ipswich Town"
+        },
+        "away": {
+          "id": "tot",
+          "code": "TOT",
+          "name": "热刺",
+          "name_en": "Tottenham Hotspur"
+        }
+      },
+      "details": {
+        "主场": "伊普斯维奇",
+        "客场": "热刺",
+        "场馆": "Portman Road",
+        "城市": "Ipswich"
       }
     },
     {
@@ -25873,186 +25909,6 @@
       }
     },
     {
-      "id": "epl-2026-401879151",
-      "name": "英超 · 纽卡斯尔联 @ 埃弗顿",
-      "name_en": "Premier League · Newcastle United @ Everton",
-      "date": "2027-02-06",
-      "time": "23:00",
-      "timezone": "Asia/Shanghai",
-      "type": "event",
-      "year": 2026,
-      "description": "纽卡斯尔联 作客 埃弗顿（英超 2026-27 赛季，北京时间）",
-      "description_en": "Newcastle United at Everton (Premier League 2026-27, Beijing time)",
-      "url": "https://www.premierleague.com/fixtures",
-      "status": "confirmed",
-      "last_verified": "2026-12-22",
-      "verified_by": "auto",
-      "teams": {
-        "home": {
-          "id": "eve",
-          "code": "EVE",
-          "name": "埃弗顿",
-          "name_en": "Everton"
-        },
-        "away": {
-          "id": "new",
-          "code": "NEW",
-          "name": "纽卡斯尔联",
-          "name_en": "Newcastle United"
-        }
-      },
-      "details": {
-        "主场": "埃弗顿",
-        "客场": "纽卡斯尔联",
-        "场馆": "Hill Dickinson Stadium",
-        "城市": "Liverpool"
-      }
-    },
-    {
-      "id": "epl-2026-401879150",
-      "name": "英超 · 曼城 @ 富勒姆",
-      "name_en": "Premier League · Manchester City @ Fulham",
-      "date": "2027-02-06",
-      "time": "23:00",
-      "timezone": "Asia/Shanghai",
-      "type": "event",
-      "year": 2026,
-      "description": "曼城 作客 富勒姆（英超 2026-27 赛季，北京时间）",
-      "description_en": "Manchester City at Fulham (Premier League 2026-27, Beijing time)",
-      "url": "https://www.premierleague.com/fixtures",
-      "status": "confirmed",
-      "last_verified": "2026-12-22",
-      "verified_by": "auto",
-      "teams": {
-        "home": {
-          "id": "ful",
-          "code": "FUL",
-          "name": "富勒姆",
-          "name_en": "Fulham"
-        },
-        "away": {
-          "id": "mnc",
-          "code": "MNC",
-          "name": "曼城",
-          "name_en": "Manchester City"
-        }
-      },
-      "details": {
-        "主场": "富勒姆",
-        "客场": "曼城",
-        "场馆": "Craven Cottage",
-        "城市": "London"
-      }
-    },
-    {
-      "id": "epl-2026-401879149",
-      "name": "英超 · 热刺 @ 伊普斯维奇",
-      "name_en": "Premier League · Tottenham Hotspur @ Ipswich Town",
-      "date": "2027-02-06",
-      "time": "23:00",
-      "timezone": "Asia/Shanghai",
-      "type": "event",
-      "year": 2026,
-      "description": "热刺 作客 伊普斯维奇（英超 2026-27 赛季，北京时间）",
-      "description_en": "Tottenham Hotspur at Ipswich Town (Premier League 2026-27, Beijing time)",
-      "url": "https://www.premierleague.com/fixtures",
-      "status": "confirmed",
-      "last_verified": "2026-12-22",
-      "verified_by": "auto",
-      "teams": {
-        "home": {
-          "id": "ips",
-          "code": "IPS",
-          "name": "伊普斯维奇",
-          "name_en": "Ipswich Town"
-        },
-        "away": {
-          "id": "tot",
-          "code": "TOT",
-          "name": "热刺",
-          "name_en": "Tottenham Hotspur"
-        }
-      },
-      "details": {
-        "主场": "伊普斯维奇",
-        "客场": "热刺",
-        "场馆": "Portman Road",
-        "城市": "Ipswich"
-      }
-    },
-    {
-      "id": "epl-2026-401878710",
-      "name": "英超 · 伯恩茅斯 @ 利兹联",
-      "name_en": "Premier League · AFC Bournemouth @ Leeds United",
-      "date": "2027-02-06",
-      "time": "23:00",
-      "timezone": "Asia/Shanghai",
-      "type": "event",
-      "year": 2026,
-      "description": "伯恩茅斯 作客 利兹联（英超 2026-27 赛季，北京时间）",
-      "description_en": "AFC Bournemouth at Leeds United (Premier League 2026-27, Beijing time)",
-      "url": "https://www.premierleague.com/fixtures",
-      "status": "confirmed",
-      "last_verified": "2026-12-22",
-      "verified_by": "auto",
-      "teams": {
-        "home": {
-          "id": "lee",
-          "code": "LEE",
-          "name": "利兹联",
-          "name_en": "Leeds United"
-        },
-        "away": {
-          "id": "bou",
-          "code": "BOU",
-          "name": "伯恩茅斯",
-          "name_en": "AFC Bournemouth"
-        }
-      },
-      "details": {
-        "主场": "利兹联",
-        "客场": "伯恩茅斯",
-        "场馆": "Elland Road",
-        "城市": "Leeds"
-      }
-    },
-    {
-      "id": "epl-2026-401879148",
-      "name": "英超 · 切尔西 @ 曼联",
-      "name_en": "Premier League · Chelsea @ Manchester United",
-      "date": "2027-02-06",
-      "time": "23:00",
-      "timezone": "Asia/Shanghai",
-      "type": "event",
-      "year": 2026,
-      "description": "切尔西 作客 曼联（英超 2026-27 赛季，北京时间）",
-      "description_en": "Chelsea at Manchester United (Premier League 2026-27, Beijing time)",
-      "url": "https://www.premierleague.com/fixtures",
-      "status": "confirmed",
-      "last_verified": "2026-12-22",
-      "verified_by": "auto",
-      "teams": {
-        "home": {
-          "id": "man",
-          "code": "MAN",
-          "name": "曼联",
-          "name_en": "Manchester United"
-        },
-        "away": {
-          "id": "che",
-          "code": "CHE",
-          "name": "切尔西",
-          "name_en": "Chelsea"
-        }
-      },
-      "details": {
-        "主场": "曼联",
-        "客场": "切尔西",
-        "场馆": "Old Trafford",
-        "城市": "Manchester"
-      }
-    },
-    {
       "id": "epl-2026-401879147",
       "name": "英超 · 布伦特福德 @ 诺丁汉森林",
       "name_en": "Premier League · Brentford @ Nottingham Forest",
@@ -26125,11 +25981,155 @@
       }
     },
     {
+      "id": "epl-2026-401879148",
+      "name": "英超 · 切尔西 @ 曼联",
+      "name_en": "Premier League · Chelsea @ Manchester United",
+      "date": "2027-02-07",
+      "time": "01:30",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "切尔西 作客 曼联（英超 2026-27 赛季，北京时间）",
+      "description_en": "Chelsea at Manchester United (Premier League 2026-27, Beijing time)",
+      "url": "https://www.premierleague.com/fixtures",
+      "status": "confirmed",
+      "last_verified": "2026-12-22",
+      "verified_by": "auto",
+      "teams": {
+        "home": {
+          "id": "man",
+          "code": "MAN",
+          "name": "曼联",
+          "name_en": "Manchester United"
+        },
+        "away": {
+          "id": "che",
+          "code": "CHE",
+          "name": "切尔西",
+          "name_en": "Chelsea"
+        }
+      },
+      "details": {
+        "主场": "曼联",
+        "客场": "切尔西",
+        "场馆": "Old Trafford",
+        "城市": "Manchester"
+      }
+    },
+    {
+      "id": "epl-2026-401879151",
+      "name": "英超 · 纽卡斯尔联 @ 埃弗顿",
+      "name_en": "Premier League · Newcastle United @ Everton",
+      "date": "2027-02-07",
+      "time": "22:00",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "纽卡斯尔联 作客 埃弗顿（英超 2026-27 赛季，北京时间）",
+      "description_en": "Newcastle United at Everton (Premier League 2026-27, Beijing time)",
+      "url": "https://www.premierleague.com/fixtures",
+      "status": "confirmed",
+      "last_verified": "2026-12-22",
+      "verified_by": "auto",
+      "teams": {
+        "home": {
+          "id": "eve",
+          "code": "EVE",
+          "name": "埃弗顿",
+          "name_en": "Everton"
+        },
+        "away": {
+          "id": "new",
+          "code": "NEW",
+          "name": "纽卡斯尔联",
+          "name_en": "Newcastle United"
+        }
+      },
+      "details": {
+        "主场": "埃弗顿",
+        "客场": "纽卡斯尔联",
+        "场馆": "Hill Dickinson Stadium",
+        "城市": "Liverpool"
+      }
+    },
+    {
+      "id": "epl-2026-401879150",
+      "name": "英超 · 曼城 @ 富勒姆",
+      "name_en": "Premier League · Manchester City @ Fulham",
+      "date": "2027-02-07",
+      "time": "22:00",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "曼城 作客 富勒姆（英超 2026-27 赛季，北京时间）",
+      "description_en": "Manchester City at Fulham (Premier League 2026-27, Beijing time)",
+      "url": "https://www.premierleague.com/fixtures",
+      "status": "confirmed",
+      "last_verified": "2026-12-22",
+      "verified_by": "auto",
+      "teams": {
+        "home": {
+          "id": "ful",
+          "code": "FUL",
+          "name": "富勒姆",
+          "name_en": "Fulham"
+        },
+        "away": {
+          "id": "mnc",
+          "code": "MNC",
+          "name": "曼城",
+          "name_en": "Manchester City"
+        }
+      },
+      "details": {
+        "主场": "富勒姆",
+        "客场": "曼城",
+        "场馆": "Craven Cottage",
+        "城市": "London"
+      }
+    },
+    {
+      "id": "epl-2026-401878712",
+      "name": "英超 · 利物浦 @ 阿森纳",
+      "name_en": "Premier League · Liverpool @ Arsenal",
+      "date": "2027-02-08",
+      "time": "00:30",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "利物浦 作客 阿森纳（英超 2026-27 赛季，北京时间）",
+      "description_en": "Liverpool at Arsenal (Premier League 2026-27, Beijing time)",
+      "url": "https://www.premierleague.com/fixtures",
+      "status": "confirmed",
+      "last_verified": "2026-12-22",
+      "verified_by": "auto",
+      "teams": {
+        "home": {
+          "id": "ars",
+          "code": "ARS",
+          "name": "阿森纳",
+          "name_en": "Arsenal"
+        },
+        "away": {
+          "id": "liv",
+          "code": "LIV",
+          "name": "利物浦",
+          "name_en": "Liverpool"
+        }
+      },
+      "details": {
+        "主场": "阿森纳",
+        "客场": "利物浦",
+        "场馆": "Emirates Stadium",
+        "城市": "London"
+      }
+    },
+    {
       "id": "epl-2026-401879146",
       "name": "英超 · 伯恩茅斯 @ 阿斯顿维拉",
       "name_en": "Premier League · AFC Bournemouth @ Aston Villa",
-      "date": "2027-02-11",
-      "time": "04:00",
+      "date": "2027-02-10",
+      "time": "03:30",
       "timezone": "Asia/Shanghai",
       "type": "event",
       "year": 2026,
@@ -26161,47 +26161,11 @@
       }
     },
     {
-      "id": "epl-2026-401879145",
-      "name": "英超 · 利物浦 @ 考文垂",
-      "name_en": "Premier League · Liverpool @ Coventry City",
-      "date": "2027-02-11",
-      "time": "04:00",
-      "timezone": "Asia/Shanghai",
-      "type": "event",
-      "year": 2026,
-      "description": "利物浦 作客 考文垂（英超 2026-27 赛季，北京时间）",
-      "description_en": "Liverpool at Coventry City (Premier League 2026-27, Beijing time)",
-      "url": "https://www.premierleague.com/fixtures",
-      "status": "confirmed",
-      "last_verified": "2026-12-22",
-      "verified_by": "auto",
-      "teams": {
-        "home": {
-          "id": "cov",
-          "code": "COV",
-          "name": "考文垂",
-          "name_en": "Coventry City"
-        },
-        "away": {
-          "id": "liv",
-          "code": "LIV",
-          "name": "利物浦",
-          "name_en": "Liverpool"
-        }
-      },
-      "details": {
-        "主场": "考文垂",
-        "客场": "利物浦",
-        "场馆": "Coventry Building Society Arena",
-        "城市": "Coventry"
-      }
-    },
-    {
       "id": "epl-2026-401878708",
       "name": "英超 · 布伦特福德 @ 克里斯托尔宫",
       "name_en": "Premier League · Brentford @ Crystal Palace",
-      "date": "2027-02-11",
-      "time": "04:00",
+      "date": "2027-02-10",
+      "time": "03:30",
       "timezone": "Asia/Shanghai",
       "type": "event",
       "year": 2026,
@@ -26233,11 +26197,119 @@
       }
     },
     {
+      "id": "epl-2026-401879143",
+      "name": "英超 · 桑德兰 @ 赫尔城",
+      "name_en": "Premier League · Sunderland @ Hull City",
+      "date": "2027-02-10",
+      "time": "03:30",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "桑德兰 作客 赫尔城（英超 2026-27 赛季，北京时间）",
+      "description_en": "Sunderland at Hull City (Premier League 2026-27, Beijing time)",
+      "url": "https://www.premierleague.com/fixtures",
+      "status": "confirmed",
+      "last_verified": "2026-12-22",
+      "verified_by": "auto",
+      "teams": {
+        "home": {
+          "id": "hul",
+          "code": "HUL",
+          "name": "赫尔城",
+          "name_en": "Hull City"
+        },
+        "away": {
+          "id": "sun",
+          "code": "SUN",
+          "name": "桑德兰",
+          "name_en": "Sunderland"
+        }
+      },
+      "details": {
+        "主场": "赫尔城",
+        "客场": "桑德兰",
+        "场馆": "The MKM Stadium",
+        "城市": "Hull"
+      }
+    },
+    {
+      "id": "epl-2026-401879142",
+      "name": "英超 · 布莱顿 @ 曼联",
+      "name_en": "Premier League · Brighton & Hove Albion @ Manchester United",
+      "date": "2027-02-10",
+      "time": "04:15",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "布莱顿 作客 曼联（英超 2026-27 赛季，北京时间）",
+      "description_en": "Brighton & Hove Albion at Manchester United (Premier League 2026-27, Beijing time)",
+      "url": "https://www.premierleague.com/fixtures",
+      "status": "confirmed",
+      "last_verified": "2026-12-22",
+      "verified_by": "auto",
+      "teams": {
+        "home": {
+          "id": "man",
+          "code": "MAN",
+          "name": "曼联",
+          "name_en": "Manchester United"
+        },
+        "away": {
+          "id": "bha",
+          "code": "BHA",
+          "name": "布莱顿",
+          "name_en": "Brighton & Hove Albion"
+        }
+      },
+      "details": {
+        "主场": "曼联",
+        "客场": "布莱顿",
+        "场馆": "Old Trafford",
+        "城市": "Manchester"
+      }
+    },
+    {
+      "id": "epl-2026-401879145",
+      "name": "英超 · 利物浦 @ 考文垂",
+      "name_en": "Premier League · Liverpool @ Coventry City",
+      "date": "2027-02-11",
+      "time": "03:30",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "利物浦 作客 考文垂（英超 2026-27 赛季，北京时间）",
+      "description_en": "Liverpool at Coventry City (Premier League 2026-27, Beijing time)",
+      "url": "https://www.premierleague.com/fixtures",
+      "status": "confirmed",
+      "last_verified": "2026-12-22",
+      "verified_by": "auto",
+      "teams": {
+        "home": {
+          "id": "cov",
+          "code": "COV",
+          "name": "考文垂",
+          "name_en": "Coventry City"
+        },
+        "away": {
+          "id": "liv",
+          "code": "LIV",
+          "name": "利物浦",
+          "name_en": "Liverpool"
+        }
+      },
+      "details": {
+        "主场": "考文垂",
+        "客场": "利物浦",
+        "场馆": "Coventry Building Society Arena",
+        "城市": "Coventry"
+      }
+    },
+    {
       "id": "epl-2026-401878707",
       "name": "英超 · 利兹联 @ 埃弗顿",
       "name_en": "Premier League · Leeds United @ Everton",
       "date": "2027-02-11",
-      "time": "04:00",
+      "time": "03:30",
       "timezone": "Asia/Shanghai",
       "type": "event",
       "year": 2026,
@@ -26273,7 +26345,7 @@
       "name": "英超 · 诺丁汉森林 @ 富勒姆",
       "name_en": "Premier League · Nottingham Forest @ Fulham",
       "date": "2027-02-11",
-      "time": "04:00",
+      "time": "03:30",
       "timezone": "Asia/Shanghai",
       "type": "event",
       "year": 2026,
@@ -26305,119 +26377,11 @@
       }
     },
     {
-      "id": "epl-2026-401879143",
-      "name": "英超 · 桑德兰 @ 赫尔城",
-      "name_en": "Premier League · Sunderland @ Hull City",
-      "date": "2027-02-11",
-      "time": "04:00",
-      "timezone": "Asia/Shanghai",
-      "type": "event",
-      "year": 2026,
-      "description": "桑德兰 作客 赫尔城（英超 2026-27 赛季，北京时间）",
-      "description_en": "Sunderland at Hull City (Premier League 2026-27, Beijing time)",
-      "url": "https://www.premierleague.com/fixtures",
-      "status": "confirmed",
-      "last_verified": "2026-12-22",
-      "verified_by": "auto",
-      "teams": {
-        "home": {
-          "id": "hul",
-          "code": "HUL",
-          "name": "赫尔城",
-          "name_en": "Hull City"
-        },
-        "away": {
-          "id": "sun",
-          "code": "SUN",
-          "name": "桑德兰",
-          "name_en": "Sunderland"
-        }
-      },
-      "details": {
-        "主场": "赫尔城",
-        "客场": "桑德兰",
-        "场馆": "The MKM Stadium",
-        "城市": "Hull"
-      }
-    },
-    {
-      "id": "epl-2026-401878706",
-      "name": "英超 · 阿森纳 @ 伊普斯维奇",
-      "name_en": "Premier League · Arsenal @ Ipswich Town",
-      "date": "2027-02-11",
-      "time": "04:00",
-      "timezone": "Asia/Shanghai",
-      "type": "event",
-      "year": 2026,
-      "description": "阿森纳 作客 伊普斯维奇（英超 2026-27 赛季，北京时间）",
-      "description_en": "Arsenal at Ipswich Town (Premier League 2026-27, Beijing time)",
-      "url": "https://www.premierleague.com/fixtures",
-      "status": "confirmed",
-      "last_verified": "2026-12-22",
-      "verified_by": "auto",
-      "teams": {
-        "home": {
-          "id": "ips",
-          "code": "IPS",
-          "name": "伊普斯维奇",
-          "name_en": "Ipswich Town"
-        },
-        "away": {
-          "id": "ars",
-          "code": "ARS",
-          "name": "阿森纳",
-          "name_en": "Arsenal"
-        }
-      },
-      "details": {
-        "主场": "伊普斯维奇",
-        "客场": "阿森纳",
-        "场馆": "Portman Road",
-        "城市": "Ipswich"
-      }
-    },
-    {
-      "id": "epl-2026-401879142",
-      "name": "英超 · 布莱顿 @ 曼联",
-      "name_en": "Premier League · Brighton & Hove Albion @ Manchester United",
-      "date": "2027-02-11",
-      "time": "04:00",
-      "timezone": "Asia/Shanghai",
-      "type": "event",
-      "year": 2026,
-      "description": "布莱顿 作客 曼联（英超 2026-27 赛季，北京时间）",
-      "description_en": "Brighton & Hove Albion at Manchester United (Premier League 2026-27, Beijing time)",
-      "url": "https://www.premierleague.com/fixtures",
-      "status": "confirmed",
-      "last_verified": "2026-12-22",
-      "verified_by": "auto",
-      "teams": {
-        "home": {
-          "id": "man",
-          "code": "MAN",
-          "name": "曼联",
-          "name_en": "Manchester United"
-        },
-        "away": {
-          "id": "bha",
-          "code": "BHA",
-          "name": "布莱顿",
-          "name_en": "Brighton & Hove Albion"
-        }
-      },
-      "details": {
-        "主场": "曼联",
-        "客场": "布莱顿",
-        "场馆": "Old Trafford",
-        "城市": "Manchester"
-      }
-    },
-    {
       "id": "epl-2026-401879141",
       "name": "英超 · 切尔西 @ 纽卡斯尔联",
       "name_en": "Premier League · Chelsea @ Newcastle United",
       "date": "2027-02-11",
-      "time": "04:00",
+      "time": "03:30",
       "timezone": "Asia/Shanghai",
       "type": "event",
       "year": 2026,
@@ -26453,7 +26417,7 @@
       "name": "英超 · 曼城 @ 热刺",
       "name_en": "Premier League · Manchester City @ Tottenham Hotspur",
       "date": "2027-02-11",
-      "time": "04:00",
+      "time": "04:15",
       "timezone": "Asia/Shanghai",
       "type": "event",
       "year": 2026,
@@ -26481,6 +26445,78 @@
         "主场": "热刺",
         "客场": "曼城",
         "场馆": "Tottenham Hotspur Stadium",
+        "城市": "London"
+      }
+    },
+    {
+      "id": "epl-2026-401878706",
+      "name": "英超 · 阿森纳 @ 伊普斯维奇",
+      "name_en": "Premier League · Arsenal @ Ipswich Town",
+      "date": "2027-02-12",
+      "time": "04:00",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "阿森纳 作客 伊普斯维奇（英超 2026-27 赛季，北京时间）",
+      "description_en": "Arsenal at Ipswich Town (Premier League 2026-27, Beijing time)",
+      "url": "https://www.premierleague.com/fixtures",
+      "status": "confirmed",
+      "last_verified": "2026-12-22",
+      "verified_by": "auto",
+      "teams": {
+        "home": {
+          "id": "ips",
+          "code": "IPS",
+          "name": "伊普斯维奇",
+          "name_en": "Ipswich Town"
+        },
+        "away": {
+          "id": "ars",
+          "code": "ARS",
+          "name": "阿森纳",
+          "name_en": "Arsenal"
+        }
+      },
+      "details": {
+        "主场": "伊普斯维奇",
+        "客场": "阿森纳",
+        "场馆": "Portman Road",
+        "城市": "Ipswich"
+      }
+    },
+    {
+      "id": "epl-2026-401878705",
+      "name": "英超 · 富勒姆 @ 阿森纳",
+      "name_en": "Premier League · Fulham @ Arsenal",
+      "date": "2027-02-20",
+      "time": "20:30",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "富勒姆 作客 阿森纳（英超 2026-27 赛季，北京时间）",
+      "description_en": "Fulham at Arsenal (Premier League 2026-27, Beijing time)",
+      "url": "https://www.premierleague.com/fixtures",
+      "status": "confirmed",
+      "last_verified": "2026-12-22",
+      "verified_by": "auto",
+      "teams": {
+        "home": {
+          "id": "ars",
+          "code": "ARS",
+          "name": "阿森纳",
+          "name_en": "Arsenal"
+        },
+        "away": {
+          "id": "ful",
+          "code": "FUL",
+          "name": "富勒姆",
+          "name_en": "Fulham"
+        }
+      },
+      "details": {
+        "主场": "阿森纳",
+        "客场": "富勒姆",
+        "场馆": "Emirates Stadium",
         "城市": "London"
       }
     },
@@ -26521,42 +26557,6 @@
       }
     },
     {
-      "id": "epl-2026-401878705",
-      "name": "英超 · 富勒姆 @ 阿森纳",
-      "name_en": "Premier League · Fulham @ Arsenal",
-      "date": "2027-02-20",
-      "time": "23:00",
-      "timezone": "Asia/Shanghai",
-      "type": "event",
-      "year": 2026,
-      "description": "富勒姆 作客 阿森纳（英超 2026-27 赛季，北京时间）",
-      "description_en": "Fulham at Arsenal (Premier League 2026-27, Beijing time)",
-      "url": "https://www.premierleague.com/fixtures",
-      "status": "confirmed",
-      "last_verified": "2026-12-22",
-      "verified_by": "auto",
-      "teams": {
-        "home": {
-          "id": "ars",
-          "code": "ARS",
-          "name": "阿森纳",
-          "name_en": "Arsenal"
-        },
-        "away": {
-          "id": "ful",
-          "code": "FUL",
-          "name": "富勒姆",
-          "name_en": "Fulham"
-        }
-      },
-      "details": {
-        "主场": "阿森纳",
-        "客场": "富勒姆",
-        "场馆": "Emirates Stadium",
-        "城市": "London"
-      }
-    },
-    {
       "id": "epl-2026-401879138",
       "name": "英超 · 考文垂 @ 布伦特福德",
       "name_en": "Premier League · Coventry City @ Brentford",
@@ -26590,42 +26590,6 @@
         "客场": "考文垂",
         "场馆": "Gtech Community Stadium",
         "城市": "Brentford"
-      }
-    },
-    {
-      "id": "epl-2026-401879137",
-      "name": "英超 · 热刺 @ 布莱顿",
-      "name_en": "Premier League · Tottenham Hotspur @ Brighton & Hove Albion",
-      "date": "2027-02-20",
-      "time": "23:00",
-      "timezone": "Asia/Shanghai",
-      "type": "event",
-      "year": 2026,
-      "description": "热刺 作客 布莱顿（英超 2026-27 赛季，北京时间）",
-      "description_en": "Tottenham Hotspur at Brighton & Hove Albion (Premier League 2026-27, Beijing time)",
-      "url": "https://www.premierleague.com/fixtures",
-      "status": "confirmed",
-      "last_verified": "2026-12-22",
-      "verified_by": "auto",
-      "teams": {
-        "home": {
-          "id": "bha",
-          "code": "BHA",
-          "name": "布莱顿",
-          "name_en": "Brighton & Hove Albion"
-        },
-        "away": {
-          "id": "tot",
-          "code": "TOT",
-          "name": "热刺",
-          "name_en": "Tottenham Hotspur"
-        }
-      },
-      "details": {
-        "主场": "布莱顿",
-        "客场": "热刺",
-        "场馆": "American Express Stadium",
-        "城市": "Falmer"
       }
     },
     {
@@ -26701,114 +26665,6 @@
       }
     },
     {
-      "id": "epl-2026-401878703",
-      "name": "英超 · 赫尔城 @ 利物浦",
-      "name_en": "Premier League · Hull City @ Liverpool",
-      "date": "2027-02-20",
-      "time": "23:00",
-      "timezone": "Asia/Shanghai",
-      "type": "event",
-      "year": 2026,
-      "description": "赫尔城 作客 利物浦（英超 2026-27 赛季，北京时间）",
-      "description_en": "Hull City at Liverpool (Premier League 2026-27, Beijing time)",
-      "url": "https://www.premierleague.com/fixtures",
-      "status": "confirmed",
-      "last_verified": "2026-12-22",
-      "verified_by": "auto",
-      "teams": {
-        "home": {
-          "id": "liv",
-          "code": "LIV",
-          "name": "利物浦",
-          "name_en": "Liverpool"
-        },
-        "away": {
-          "id": "hul",
-          "code": "HUL",
-          "name": "赫尔城",
-          "name_en": "Hull City"
-        }
-      },
-      "details": {
-        "主场": "利物浦",
-        "客场": "赫尔城",
-        "场馆": "Anfield",
-        "城市": "Liverpool"
-      }
-    },
-    {
-      "id": "epl-2026-401879135",
-      "name": "英超 · 纽卡斯尔联 @ 曼城",
-      "name_en": "Premier League · Newcastle United @ Manchester City",
-      "date": "2027-02-20",
-      "time": "23:00",
-      "timezone": "Asia/Shanghai",
-      "type": "event",
-      "year": 2026,
-      "description": "纽卡斯尔联 作客 曼城（英超 2026-27 赛季，北京时间）",
-      "description_en": "Newcastle United at Manchester City (Premier League 2026-27, Beijing time)",
-      "url": "https://www.premierleague.com/fixtures",
-      "status": "confirmed",
-      "last_verified": "2026-12-22",
-      "verified_by": "auto",
-      "teams": {
-        "home": {
-          "id": "mnc",
-          "code": "MNC",
-          "name": "曼城",
-          "name_en": "Manchester City"
-        },
-        "away": {
-          "id": "new",
-          "code": "NEW",
-          "name": "纽卡斯尔联",
-          "name_en": "Newcastle United"
-        }
-      },
-      "details": {
-        "主场": "曼城",
-        "客场": "纽卡斯尔联",
-        "场馆": "Etihad Stadium",
-        "城市": "Manchester"
-      }
-    },
-    {
-      "id": "epl-2026-401879134",
-      "name": "英超 · 曼联 @ 诺丁汉森林",
-      "name_en": "Premier League · Manchester United @ Nottingham Forest",
-      "date": "2027-02-20",
-      "time": "23:00",
-      "timezone": "Asia/Shanghai",
-      "type": "event",
-      "year": 2026,
-      "description": "曼联 作客 诺丁汉森林（英超 2026-27 赛季，北京时间）",
-      "description_en": "Manchester United at Nottingham Forest (Premier League 2026-27, Beijing time)",
-      "url": "https://www.premierleague.com/fixtures",
-      "status": "confirmed",
-      "last_verified": "2026-12-22",
-      "verified_by": "auto",
-      "teams": {
-        "home": {
-          "id": "nfo",
-          "code": "NFO",
-          "name": "诺丁汉森林",
-          "name_en": "Nottingham Forest"
-        },
-        "away": {
-          "id": "man",
-          "code": "MAN",
-          "name": "曼联",
-          "name_en": "Manchester United"
-        }
-      },
-      "details": {
-        "主场": "诺丁汉森林",
-        "客场": "曼联",
-        "场馆": "The City Ground",
-        "城市": "Nottingham"
-      }
-    },
-    {
       "id": "epl-2026-401878702",
       "name": "英超 · 埃弗顿 @ 桑德兰",
       "name_en": "Premier League · Everton @ Sunderland",
@@ -26845,39 +26701,219 @@
       }
     },
     {
-      "id": "epl-2026-401879133",
-      "name": "英超 · 切尔西 @ 阿斯顿维拉",
-      "name_en": "Premier League · Chelsea @ Aston Villa",
-      "date": "2027-02-27",
-      "time": "23:00",
+      "id": "epl-2026-401879135",
+      "name": "英超 · 纽卡斯尔联 @ 曼城",
+      "name_en": "Premier League · Newcastle United @ Manchester City",
+      "date": "2027-02-21",
+      "time": "01:30",
       "timezone": "Asia/Shanghai",
       "type": "event",
       "year": 2026,
-      "description": "切尔西 作客 阿斯顿维拉（英超 2026-27 赛季，北京时间）",
-      "description_en": "Chelsea at Aston Villa (Premier League 2026-27, Beijing time)",
+      "description": "纽卡斯尔联 作客 曼城（英超 2026-27 赛季，北京时间）",
+      "description_en": "Newcastle United at Manchester City (Premier League 2026-27, Beijing time)",
       "url": "https://www.premierleague.com/fixtures",
       "status": "confirmed",
       "last_verified": "2026-12-22",
       "verified_by": "auto",
       "teams": {
         "home": {
-          "id": "avl",
-          "code": "AVL",
-          "name": "阿斯顿维拉",
-          "name_en": "Aston Villa"
+          "id": "mnc",
+          "code": "MNC",
+          "name": "曼城",
+          "name_en": "Manchester City"
         },
         "away": {
-          "id": "che",
-          "code": "CHE",
-          "name": "切尔西",
-          "name_en": "Chelsea"
+          "id": "new",
+          "code": "NEW",
+          "name": "纽卡斯尔联",
+          "name_en": "Newcastle United"
         }
       },
       "details": {
-        "主场": "阿斯顿维拉",
-        "客场": "切尔西",
-        "场馆": "Villa Park",
-        "城市": "Birmingham"
+        "主场": "曼城",
+        "客场": "纽卡斯尔联",
+        "场馆": "Etihad Stadium",
+        "城市": "Manchester"
+      }
+    },
+    {
+      "id": "epl-2026-401878703",
+      "name": "英超 · 赫尔城 @ 利物浦",
+      "name_en": "Premier League · Hull City @ Liverpool",
+      "date": "2027-02-21",
+      "time": "22:00",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "赫尔城 作客 利物浦（英超 2026-27 赛季，北京时间）",
+      "description_en": "Hull City at Liverpool (Premier League 2026-27, Beijing time)",
+      "url": "https://www.premierleague.com/fixtures",
+      "status": "confirmed",
+      "last_verified": "2026-12-22",
+      "verified_by": "auto",
+      "teams": {
+        "home": {
+          "id": "liv",
+          "code": "LIV",
+          "name": "利物浦",
+          "name_en": "Liverpool"
+        },
+        "away": {
+          "id": "hul",
+          "code": "HUL",
+          "name": "赫尔城",
+          "name_en": "Hull City"
+        }
+      },
+      "details": {
+        "主场": "利物浦",
+        "客场": "赫尔城",
+        "场馆": "Anfield",
+        "城市": "Liverpool"
+      }
+    },
+    {
+      "id": "epl-2026-401879134",
+      "name": "英超 · 曼联 @ 诺丁汉森林",
+      "name_en": "Premier League · Manchester United @ Nottingham Forest",
+      "date": "2027-02-22",
+      "time": "00:30",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "曼联 作客 诺丁汉森林（英超 2026-27 赛季，北京时间）",
+      "description_en": "Manchester United at Nottingham Forest (Premier League 2026-27, Beijing time)",
+      "url": "https://www.premierleague.com/fixtures",
+      "status": "confirmed",
+      "last_verified": "2026-12-22",
+      "verified_by": "auto",
+      "teams": {
+        "home": {
+          "id": "nfo",
+          "code": "NFO",
+          "name": "诺丁汉森林",
+          "name_en": "Nottingham Forest"
+        },
+        "away": {
+          "id": "man",
+          "code": "MAN",
+          "name": "曼联",
+          "name_en": "Manchester United"
+        }
+      },
+      "details": {
+        "主场": "诺丁汉森林",
+        "客场": "曼联",
+        "场馆": "The City Ground",
+        "城市": "Nottingham"
+      }
+    },
+    {
+      "id": "epl-2026-401879137",
+      "name": "英超 · 热刺 @ 布莱顿",
+      "name_en": "Premier League · Tottenham Hotspur @ Brighton & Hove Albion",
+      "date": "2027-02-23",
+      "time": "04:00",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "热刺 作客 布莱顿（英超 2026-27 赛季，北京时间）",
+      "description_en": "Tottenham Hotspur at Brighton & Hove Albion (Premier League 2026-27, Beijing time)",
+      "url": "https://www.premierleague.com/fixtures",
+      "status": "confirmed",
+      "last_verified": "2026-12-22",
+      "verified_by": "auto",
+      "teams": {
+        "home": {
+          "id": "bha",
+          "code": "BHA",
+          "name": "布莱顿",
+          "name_en": "Brighton & Hove Albion"
+        },
+        "away": {
+          "id": "tot",
+          "code": "TOT",
+          "name": "热刺",
+          "name_en": "Tottenham Hotspur"
+        }
+      },
+      "details": {
+        "主场": "布莱顿",
+        "客场": "热刺",
+        "场馆": "American Express Stadium",
+        "城市": "Falmer"
+      }
+    },
+    {
+      "id": "epl-2026-401878699",
+      "name": "英超 · 利兹联 @ 富勒姆",
+      "name_en": "Premier League · Leeds United @ Fulham",
+      "date": "2027-02-27",
+      "time": "04:00",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "利兹联 作客 富勒姆（英超 2026-27 赛季，北京时间）",
+      "description_en": "Leeds United at Fulham (Premier League 2026-27, Beijing time)",
+      "url": "https://www.premierleague.com/fixtures",
+      "status": "confirmed",
+      "last_verified": "2026-12-22",
+      "verified_by": "auto",
+      "teams": {
+        "home": {
+          "id": "ful",
+          "code": "FUL",
+          "name": "富勒姆",
+          "name_en": "Fulham"
+        },
+        "away": {
+          "id": "lee",
+          "code": "LEE",
+          "name": "利兹联",
+          "name_en": "Leeds United"
+        }
+      },
+      "details": {
+        "主场": "富勒姆",
+        "客场": "利兹联",
+        "场馆": "Craven Cottage",
+        "城市": "London"
+      }
+    },
+    {
+      "id": "epl-2026-401878698",
+      "name": "英超 · 曼城 @ 赫尔城",
+      "name_en": "Premier League · Manchester City @ Hull City",
+      "date": "2027-02-27",
+      "time": "20:30",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "曼城 作客 赫尔城（英超 2026-27 赛季，北京时间）",
+      "description_en": "Manchester City at Hull City (Premier League 2026-27, Beijing time)",
+      "url": "https://www.premierleague.com/fixtures",
+      "status": "confirmed",
+      "last_verified": "2026-12-22",
+      "verified_by": "auto",
+      "teams": {
+        "home": {
+          "id": "hul",
+          "code": "HUL",
+          "name": "赫尔城",
+          "name_en": "Hull City"
+        },
+        "away": {
+          "id": "mnc",
+          "code": "MNC",
+          "name": "曼城",
+          "name_en": "Manchester City"
+        }
+      },
+      "details": {
+        "主场": "赫尔城",
+        "客场": "曼城",
+        "场馆": "The MKM Stadium",
+        "城市": "Hull"
       }
     },
     {
@@ -26989,78 +27025,6 @@
       }
     },
     {
-      "id": "epl-2026-401878699",
-      "name": "英超 · 利兹联 @ 富勒姆",
-      "name_en": "Premier League · Leeds United @ Fulham",
-      "date": "2027-02-27",
-      "time": "23:00",
-      "timezone": "Asia/Shanghai",
-      "type": "event",
-      "year": 2026,
-      "description": "利兹联 作客 富勒姆（英超 2026-27 赛季，北京时间）",
-      "description_en": "Leeds United at Fulham (Premier League 2026-27, Beijing time)",
-      "url": "https://www.premierleague.com/fixtures",
-      "status": "confirmed",
-      "last_verified": "2026-12-22",
-      "verified_by": "auto",
-      "teams": {
-        "home": {
-          "id": "ful",
-          "code": "FUL",
-          "name": "富勒姆",
-          "name_en": "Fulham"
-        },
-        "away": {
-          "id": "lee",
-          "code": "LEE",
-          "name": "利兹联",
-          "name_en": "Leeds United"
-        }
-      },
-      "details": {
-        "主场": "富勒姆",
-        "客场": "利兹联",
-        "场馆": "Craven Cottage",
-        "城市": "London"
-      }
-    },
-    {
-      "id": "epl-2026-401878698",
-      "name": "英超 · 曼城 @ 赫尔城",
-      "name_en": "Premier League · Manchester City @ Hull City",
-      "date": "2027-02-27",
-      "time": "23:00",
-      "timezone": "Asia/Shanghai",
-      "type": "event",
-      "year": 2026,
-      "description": "曼城 作客 赫尔城（英超 2026-27 赛季，北京时间）",
-      "description_en": "Manchester City at Hull City (Premier League 2026-27, Beijing time)",
-      "url": "https://www.premierleague.com/fixtures",
-      "status": "confirmed",
-      "last_verified": "2026-12-22",
-      "verified_by": "auto",
-      "teams": {
-        "home": {
-          "id": "hul",
-          "code": "HUL",
-          "name": "赫尔城",
-          "name_en": "Hull City"
-        },
-        "away": {
-          "id": "mnc",
-          "code": "MNC",
-          "name": "曼城",
-          "name_en": "Manchester City"
-        }
-      },
-      "details": {
-        "主场": "赫尔城",
-        "客场": "曼城",
-        "场馆": "The MKM Stadium",
-        "城市": "Hull"
-      }
-    },
-    {
       "id": "epl-2026-401879131",
       "name": "英超 · 布莱顿 @ 伊普斯维奇",
       "name_en": "Premier League · Brighton & Hove Albion @ Ipswich Town",
@@ -27094,42 +27058,6 @@
         "客场": "布莱顿",
         "场馆": "Portman Road",
         "城市": "Ipswich"
-      }
-    },
-    {
-      "id": "epl-2026-401878697",
-      "name": "英超 · 阿森纳 @ 曼联",
-      "name_en": "Premier League · Arsenal @ Manchester United",
-      "date": "2027-02-27",
-      "time": "23:00",
-      "timezone": "Asia/Shanghai",
-      "type": "event",
-      "year": 2026,
-      "description": "阿森纳 作客 曼联（英超 2026-27 赛季，北京时间）",
-      "description_en": "Arsenal at Manchester United (Premier League 2026-27, Beijing time)",
-      "url": "https://www.premierleague.com/fixtures",
-      "status": "confirmed",
-      "last_verified": "2026-12-22",
-      "verified_by": "auto",
-      "teams": {
-        "home": {
-          "id": "man",
-          "code": "MAN",
-          "name": "曼联",
-          "name_en": "Manchester United"
-        },
-        "away": {
-          "id": "ars",
-          "code": "ARS",
-          "name": "阿森纳",
-          "name_en": "Arsenal"
-        }
-      },
-      "details": {
-        "主场": "曼联",
-        "客场": "阿森纳",
-        "场馆": "Old Trafford",
-        "城市": "Manchester"
       }
     },
     {
@@ -27172,8 +27100,8 @@
       "id": "epl-2026-401879129",
       "name": "英超 · 利物浦 @ 热刺",
       "name_en": "Premier League · Liverpool @ Tottenham Hotspur",
-      "date": "2027-02-27",
-      "time": "23:00",
+      "date": "2027-02-28",
+      "time": "01:30",
       "timezone": "Asia/Shanghai",
       "type": "event",
       "year": 2026,
@@ -27202,6 +27130,78 @@
         "客场": "利物浦",
         "场馆": "Tottenham Hotspur Stadium",
         "城市": "London"
+      }
+    },
+    {
+      "id": "epl-2026-401879133",
+      "name": "英超 · 切尔西 @ 阿斯顿维拉",
+      "name_en": "Premier League · Chelsea @ Aston Villa",
+      "date": "2027-02-28",
+      "time": "22:00",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "切尔西 作客 阿斯顿维拉（英超 2026-27 赛季，北京时间）",
+      "description_en": "Chelsea at Aston Villa (Premier League 2026-27, Beijing time)",
+      "url": "https://www.premierleague.com/fixtures",
+      "status": "confirmed",
+      "last_verified": "2026-12-22",
+      "verified_by": "auto",
+      "teams": {
+        "home": {
+          "id": "avl",
+          "code": "AVL",
+          "name": "阿斯顿维拉",
+          "name_en": "Aston Villa"
+        },
+        "away": {
+          "id": "che",
+          "code": "CHE",
+          "name": "切尔西",
+          "name_en": "Chelsea"
+        }
+      },
+      "details": {
+        "主场": "阿斯顿维拉",
+        "客场": "切尔西",
+        "场馆": "Villa Park",
+        "城市": "Birmingham"
+      }
+    },
+    {
+      "id": "epl-2026-401878697",
+      "name": "英超 · 阿森纳 @ 曼联",
+      "name_en": "Premier League · Arsenal @ Manchester United",
+      "date": "2027-03-01",
+      "time": "00:30",
+      "timezone": "Asia/Shanghai",
+      "type": "event",
+      "year": 2026,
+      "description": "阿森纳 作客 曼联（英超 2026-27 赛季，北京时间）",
+      "description_en": "Arsenal at Manchester United (Premier League 2026-27, Beijing time)",
+      "url": "https://www.premierleague.com/fixtures",
+      "status": "confirmed",
+      "last_verified": "2026-12-22",
+      "verified_by": "auto",
+      "teams": {
+        "home": {
+          "id": "man",
+          "code": "MAN",
+          "name": "曼联",
+          "name_en": "Manchester United"
+        },
+        "away": {
+          "id": "ars",
+          "code": "ARS",
+          "name": "阿森纳",
+          "name_en": "Arsenal"
+        }
+      },
+      "details": {
+        "主场": "曼联",
+        "客场": "阿森纳",
+        "场馆": "Old Trafford",
+        "城市": "Manchester"
       }
     },
     {
