@@ -99,12 +99,13 @@
     "cba": {
       "category": "sports",
       "checked_at": "2026-12-24",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "csl": {
       "category": "sports",
       "checked_at": "2026-12-24",
-      "outcome": "unchanged"
+      "outcome": "skipped",
+      "last_error": "fetch failed: https://api.cfl-china.cn/frontweb/api/tournaments?competition_code=CSL (fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 124.193.244.32:443, 124.193.244.27:443, 124.193.244.29:443, 124.193.244.33:443, 124.193.244.28:443, 124.193.244.34:443, 124.193.244.31:443, 124.193.244.30:443, timeout: 10000ms)); fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 124.193.244.32:443, 124.193.244.27:443, 124.193.244.29:443, 124.193.244.33:443, 124.193.244.28:443, 124.193.244.34:443, 124.193.244.31:443, 124.193.244.30:443, timeout: 10000ms)"
     },
     "epl": {
       "category": "sports",
@@ -129,7 +130,7 @@
     "nba": {
       "category": "sports",
       "checked_at": "2026-12-24",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "seriea": {
       "category": "sports",
@@ -446,7 +447,7 @@
     "bwf-world-tour": {
       "category": "sports",
       "checked_at": "2026-12-24",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "motogp": {
       "category": "sports",
@@ -471,12 +472,14 @@
     "vnl-men": {
       "category": "sports",
       "checked_at": "2026-12-24",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "VNL: invalid fixture season or season list"
     },
     "vnl-women": {
       "category": "sports",
       "checked_at": "2026-12-24",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "VNL: invalid fixture season or season list"
     },
     "atp": {
       "category": "sports",
@@ -516,17 +519,17 @@
     "snooker-masters": {
       "category": "sports",
       "checked_at": "2026-12-24",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "snooker-uk-championship": {
       "category": "sports",
       "checked_at": "2026-12-24",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "snooker-world-championship": {
       "category": "sports",
       "checked_at": "2026-12-24",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "hkdse": {
       "category": "exam",
