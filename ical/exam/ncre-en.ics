@@ -9,4 +9,21 @@ X-WR-CALDESC:NCRE exam dates and results/certificate announcements. Provin
  ual sessions follow the admission ticket.
 TIMEZONE-ID:Asia/Shanghai
 X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:ncre-ncre-2027-m03-exam@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20261224T000000
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270330
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:National Computer Rank Examination · March NCRE
+DESCRIPTION:National exam dates. Provincial authorities set registration\,
+  payment and admission-ticket dates\; individual sessions follow the admis
+ sion ticket.\n\nSource: https://ncre.neea.edu.cn/html1/report/2612/54-1.ht
+ m
+CATEGORIES:National Computer Rank Examination
+URL;VALUE=URI:https://ncre.neea.edu.cn/html1/report/2612/54-1.htm
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
