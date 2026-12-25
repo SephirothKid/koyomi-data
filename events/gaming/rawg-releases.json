@@ -13166,28 +13166,28 @@
       "year": 2026,
       "timezone": "Asia/Shanghai",
       "time_kind": "date",
-      "name": "DRAMAtical Murder re:code NITRO ARCHIVE 等 7 款发售",
-      "name_en": "DRAMAtical Murder re:code NITRO ARCHIVE + 6 more releases",
-      "description": "当天发售：DRAMAtical Murder re:code NITRO ARCHIVE、Misbloody 终极版、Room for Homicide、动力赛车合集4、奇异鸭博士、节奏医生、被遗忘的宝藏",
-      "description_en": "Releases this day: DRAMAtical Murder re:code NITRO ARCHIVE, Misblood, Room for Homicide, Power Racing Bundle 4, Doctor Odd Duck, Rhythm Doctor, Forgotten Treasures.",
+      "name": "DRAMAtical Murder re:code NITRO ARCHIVE 等 8 款发售",
+      "name_en": "DRAMAtical Murder re:code NITRO ARCHIVE + 7 more releases",
+      "description": "当天发售：DRAMAtical Murder re:code NITRO ARCHIVE、Misbloody 终极版、动力赛车合集4、奇异鸭博士、星之海、烘焙糕手、节奏医生、被遗忘的宝藏",
+      "description_en": "Releases this day: DRAMAtical Murder re:code NITRO ARCHIVE, Misblood, Power Racing Bundle 4, Doctor Odd Duck, Game pc:900225241, Bake Masters, Rhythm Doctor, Forgotten Treasures.",
       "type": "event",
       "status": "active",
       "url": "https://www.xiaoheihe.cn/",
       "last_verified": "2026-12-25",
       "verified_by": "auto",
       "details": {
-        "游戏数量": "7",
-        "发售游戏": "DRAMAtical Murder re:code NITRO ARCHIVE、Misbloody 终极版、Room for Homicide、动力赛车合集4、奇异鸭博士、节奏医生、被遗忘的宝藏",
-        "平台": "PC / PlayStation / Switch",
+        "游戏数量": "8",
+        "发售游戏": "DRAMAtical Murder re:code NITRO ARCHIVE、Misbloody 终极版、动力赛车合集4、奇异鸭博士、星之海、烘焙糕手、节奏医生、被遗忘的宝藏",
+        "平台": "PC / Switch",
         "数据来源": "小黑盒",
-        "来源链接": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798128000&filter_hot=hot&filter_platform=pc\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798128000&filter_hot=all&filter_platform=switch\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798128000&filter_hot=all&filter_platform=ps4"
+        "来源链接": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798128000&filter_hot=hot&filter_platform=pc\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798128000&filter_hot=all&filter_platform=switch"
       },
       "details_en": {
-        "Game count": "7",
-        "Games": "DRAMAtical Murder re:code NITRO ARCHIVE, Misblood, Room for Homicide, Power Racing Bundle 4, Doctor Odd Duck, Rhythm Doctor, Forgotten Treasures",
-        "Platforms": "PC / PlayStation / Switch",
+        "Game count": "8",
+        "Games": "DRAMAtical Murder re:code NITRO ARCHIVE, Misblood, Power Racing Bundle 4, Doctor Odd Duck, Game pc:900225241, Bake Masters, Rhythm Doctor, Forgotten Treasures",
+        "Platforms": "PC / Switch",
         "Data source": "Heybox",
-        "Source links": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798128000&filter_hot=hot&filter_platform=pc\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798128000&filter_hot=all&filter_platform=switch\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798128000&filter_hot=all&filter_platform=ps4"
+        "Source links": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798128000&filter_hot=hot&filter_platform=pc\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798128000&filter_hot=all&filter_platform=switch"
       },
       "games": [
         {
@@ -13218,18 +13218,6 @@
           "release_kind": "unknown"
         },
         {
-          "title": "Room for Homicide",
-          "platforms": [
-            "PlayStation"
-          ],
-          "provider": "heybox",
-          "provider_id": "console:900224389",
-          "title_en": "Room for Homicide",
-          "store_url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900224389&game_type=console",
-          "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798128000&filter_hot=all&filter_platform=ps4",
-          "release_kind": "unknown"
-        },
-        {
           "title": "动力赛车合集4",
           "platforms": [
             "Switch"
@@ -13254,6 +13242,33 @@
           "store_url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900224889&game_type=console",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798128000&filter_hot=all&filter_platform=switch",
           "release_kind": "unknown"
+        },
+        {
+          "title": "星之海",
+          "platforms": [
+            "PC"
+          ],
+          "provider": "heybox",
+          "provider_id": "pc:900225241",
+          "title_zh": "星之海",
+          "store_url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900225241&game_type=pc",
+          "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798128000&filter_hot=hot&filter_platform=pc",
+          "release_kind": "unknown"
+        },
+        {
+          "title": "烘焙糕手",
+          "platforms": [
+            "PC"
+          ],
+          "provider": "heybox",
+          "provider_id": "pc:4663870",
+          "title_zh": "烘焙糕手",
+          "steam_appid": "4663870",
+          "store_url": "https://store.steampowered.com/app/4663870/",
+          "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798128000&filter_hot=hot&filter_platform=pc",
+          "release_kind": "unknown",
+          "title_en": "Bake Masters",
+          "steam_checked_at": "2026-12-25"
         },
         {
           "title": "节奏医生",
@@ -13416,30 +13431,42 @@
       "year": 2026,
       "timezone": "Asia/Shanghai",
       "time_kind": "date",
-      "name": "幽灵守护者 发售",
-      "name_en": "Ghost Keeper release",
-      "description": "当天发售：幽灵守护者",
-      "description_en": "Releases this day: Ghost Keeper.",
+      "name": "Overhours 等 2 款发售",
+      "name_en": "Overhours + 1 more releases",
+      "description": "当天发售：Overhours、幽灵守护者",
+      "description_en": "Releases this day: Overhours, Ghost Keeper.",
       "type": "event",
       "status": "planned",
-      "url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900222873&game_type=console",
+      "url": "https://www.xiaoheihe.cn/",
       "last_verified": "2026-12-25",
       "verified_by": "auto",
       "details": {
-        "游戏数量": "1",
-        "发售游戏": "幽灵守护者",
+        "游戏数量": "2",
+        "发售游戏": "Overhours、幽灵守护者",
         "平台": "Xbox",
         "数据来源": "小黑盒",
         "来源链接": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798473600&filter_hot=all&filter_platform=xbox"
       },
       "details_en": {
-        "Game count": "1",
-        "Games": "Ghost Keeper",
+        "Game count": "2",
+        "Games": "Overhours, Ghost Keeper",
         "Platforms": "Xbox",
         "Data source": "Heybox",
         "Source links": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798473600&filter_hot=all&filter_platform=xbox"
       },
       "games": [
+        {
+          "title": "Overhours",
+          "platforms": [
+            "Xbox"
+          ],
+          "provider": "heybox",
+          "provider_id": "console:900225231",
+          "title_en": "Overhours",
+          "store_url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900225231&game_type=console",
+          "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798473600&filter_hot=all&filter_platform=xbox",
+          "release_kind": "unknown"
+        },
         {
           "title": "幽灵守护者",
           "platforms": [
@@ -13461,28 +13488,28 @@
       "year": 2026,
       "timezone": "Asia/Shanghai",
       "time_kind": "date",
-      "name": "Bad Magpie 发售",
-      "name_en": "Bad Magpie release",
-      "description": "当天发售：Bad Magpie",
-      "description_en": "Releases this day: Bad Magpie.",
+      "name": "Bad Magpie 等 2 款发售",
+      "name_en": "Bad Magpie + 1 more releases",
+      "description": "当天发售：Bad Magpie、Minimal Chroma Enigma",
+      "description_en": "Releases this day: Bad Magpie, Minimal Chroma Enigma.",
       "type": "event",
       "status": "planned",
-      "url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900216047&game_type=console",
+      "url": "https://www.xiaoheihe.cn/",
       "last_verified": "2026-12-25",
       "verified_by": "auto",
       "details": {
-        "游戏数量": "1",
-        "发售游戏": "Bad Magpie",
-        "平台": "Xbox",
+        "游戏数量": "2",
+        "发售游戏": "Bad Magpie、Minimal Chroma Enigma",
+        "平台": "PlayStation / Xbox",
         "数据来源": "小黑盒",
-        "来源链接": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798560000&filter_hot=all&filter_platform=xbox"
+        "来源链接": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798560000&filter_hot=all&filter_platform=xbox\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798560000&filter_hot=all&filter_platform=ps4"
       },
       "details_en": {
-        "Game count": "1",
-        "Games": "Bad Magpie",
-        "Platforms": "Xbox",
+        "Game count": "2",
+        "Games": "Bad Magpie, Minimal Chroma Enigma",
+        "Platforms": "PlayStation / Xbox",
         "Data source": "Heybox",
-        "Source links": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798560000&filter_hot=all&filter_platform=xbox"
+        "Source links": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798560000&filter_hot=all&filter_platform=xbox\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798560000&filter_hot=all&filter_platform=ps4"
       },
       "games": [
         {
@@ -13495,6 +13522,18 @@
           "title_en": "Bad Magpie",
           "store_url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900216047&game_type=console",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798560000&filter_hot=all&filter_platform=xbox",
+          "release_kind": "unknown"
+        },
+        {
+          "title": "Minimal Chroma Enigma",
+          "platforms": [
+            "PlayStation"
+          ],
+          "provider": "heybox",
+          "provider_id": "console:900225261",
+          "title_en": "Minimal Chroma Enigma",
+          "store_url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900225261&game_type=console",
+          "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798560000&filter_hot=all&filter_platform=ps4",
           "release_kind": "unknown"
         }
       ]
@@ -13885,7 +13924,7 @@
       "name": "Breaking Gates 等 26 款发售",
       "name_en": "Breaking Gates + 25 more releases",
       "description": "当天发售：Breaking Gates、DASH n CRY: Bursting、Dice Mice、Duck Flood、Everholm、Is Simon There?、Kite Fight、Make it! Steak、Misremember: Spot The Difference、Palisade Provisions、Pierogi Hero、Plushy Valley、垃圾清运工、引导冥想 - 全身放松、恐龙公园模拟器、文件.BMR.01208、永恒岛梦旅、海滨温馨农场、火星点击器、破门、第100个黎明：农场与塔防、菲涅斯特拉：我的专注，她的未来、贴纸挑选者、赫尔的海底都市计划、阿玛塔斯、鲨鱼猴子松鼠恐龙鸟蜜蜂大决战！",
-      "description_en": "Releases this day: Breaking Gates, DASH n CRY: Bursting, Dice Mice, Duck Flood, Everholm, Is Simon There?, Kite Fight, Make it! Steak, Misremember: Spot The Difference, Palisade Provisions, Pierogi Hero, Plushy Valley, Garbage Man, Guided Meditations - Full-Body Relax, Dino Park Sims, File.BMR.01208, Everholm, Game console:900225149, Mars Clicker, Breaking Gates, 100th Dawn: Farm & Defense, Fenestra: my focus, her future, Sticker Picker, Game console:900225137, Game console:900222307, The great battle of Shark Monkey Squirrel Dinossaur Bird Bee.",
+      "description_en": "Releases this day: Breaking Gates, DASH n CRY: Bursting, Dice Mice, Duck Flood, Everholm, Is Simon There?, Kite Fight, Make it! Steak, Misremember: Spot The Difference, Palisade Provisions, Pierogi Hero, Plushy Valley, Garbage Man, Guided Meditations - Full-Body Relax, Dino Park Sims, File.BMR.01208, Everholm, Game console:900225149, Mars Clicker, Breaking Gates, 100th Dawn: Farm & Defense, Fenestra: my focus, her future, Sticker Picker, Helle's Undersea City Project, Game console:900222307, The great battle of Shark Monkey Squirrel Dinossaur Bird Bee.",
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
@@ -13900,7 +13939,7 @@
       },
       "details_en": {
         "Game count": "26",
-        "Games": "Breaking Gates, DASH n CRY: Bursting, Dice Mice, Duck Flood, Everholm, Is Simon There?, Kite Fight, Make it! Steak, Misremember: Spot The Difference, Palisade Provisions, Pierogi Hero, Plushy Valley, Garbage Man, Guided Meditations - Full-Body Relax, Dino Park Sims, File.BMR.01208, Everholm, Game console:900225149, Mars Clicker, Breaking Gates, 100th Dawn: Farm & Defense, Fenestra: my focus, her future, Sticker Picker, Game console:900225137, Game console:900222307, The great battle of Shark Monkey Squirrel Dinossaur Bird Bee",
+        "Games": "Breaking Gates, DASH n CRY: Bursting, Dice Mice, Duck Flood, Everholm, Is Simon There?, Kite Fight, Make it! Steak, Misremember: Spot The Difference, Palisade Provisions, Pierogi Hero, Plushy Valley, Garbage Man, Guided Meditations - Full-Body Relax, Dino Park Sims, File.BMR.01208, Everholm, Game console:900225149, Mars Clicker, Breaking Gates, 100th Dawn: Farm & Defense, Fenestra: my focus, her future, Sticker Picker, Helle's Undersea City Project, Game console:900222307, The great battle of Shark Monkey Squirrel Dinossaur Bird Bee",
         "Platforms": "PC / PlayStation / Switch / Xbox",
         "Data source": "Heybox",
         "Source links": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799251200&filter_hot=all&filter_platform=xbox\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799251200&filter_hot=all&filter_platform=switch\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799251200&filter_hot=all&filter_platform=ps4\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799251200&filter_hot=hot&filter_platform=pc"
@@ -14201,6 +14240,7 @@
           ],
           "provider": "heybox",
           "provider_id": "console:900225137",
+          "title_en": "Helle's Undersea City Project",
           "title_zh": "赫尔的海底都市计划",
           "store_url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900225137&game_type=console",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799251200&filter_hot=all&filter_platform=switch",
@@ -15374,25 +15414,25 @@
       "year": 2027,
       "timezone": "Asia/Shanghai",
       "time_kind": "date",
-      "name": "Bring It 等 11 款发售",
-      "name_en": "Bring It + 10 more releases",
-      "description": "当天发售：Bring It、CardForge（抢先体验）、Instant Farmer、Soulburst Survivors: Slayer of the Demons、健身拳击\n刀剑乱舞 -出阵！锻炼本丸-、坦克狂途 TankRat、异于天堂、无限大、泰坦之旅2、生物机械地狱、霓虹深处",
-      "description_en": "Releases this day: Bring It, CardForge (Early Access), Instant Farmer, Soulburst Survivors: Slayer of the Demons, Game console:900219239, TankRat, STRANGER THAN HEAVEN, Game console:900222876, Titan Quest II, Biomech Hell, Neon Depth.",
+      "name": "Bring It 等 12 款发售",
+      "name_en": "Bring It + 11 more releases",
+      "description": "当天发售：Bring It、CardForge（抢先体验）、HELLMART、Instant Farmer、Soulburst Survivors: Slayer of the Demons、健身拳击\n刀剑乱舞 -出阵！锻炼本丸-、坦克狂途 TankRat、异于天堂、无限大、泰坦之旅2、生物机械地狱、霓虹深处",
+      "description_en": "Releases this day: Bring It, CardForge (Early Access), HELLMART, Instant Farmer, Soulburst Survivors: Slayer of the Demons, Game console:900219239, TankRat, STRANGER THAN HEAVEN, Game console:900222876, Titan Quest II, Biomech Hell, Neon Depth.",
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
       "last_verified": "2026-12-25",
       "verified_by": "auto",
       "details": {
-        "游戏数量": "11",
-        "发售游戏": "Bring It、CardForge（抢先体验）、Instant Farmer、Soulburst Survivors: Slayer of the Demons、健身拳击\n刀剑乱舞 -出阵！锻炼本丸-、坦克狂途 TankRat、异于天堂、无限大、泰坦之旅2、生物机械地狱、霓虹深处",
+        "游戏数量": "12",
+        "发售游戏": "Bring It、CardForge（抢先体验）、HELLMART、Instant Farmer、Soulburst Survivors: Slayer of the Demons、健身拳击\n刀剑乱舞 -出阵！锻炼本丸-、坦克狂途 TankRat、异于天堂、无限大、泰坦之旅2、生物机械地狱、霓虹深处",
         "平台": "PC / PlayStation / Switch / Xbox",
         "数据来源": "小黑盒",
         "来源链接": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799942400&filter_hot=all&filter_platform=ps4\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799942400&filter_hot=hot&filter_platform=pc\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799942400&filter_hot=all&filter_platform=xbox\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799942400&filter_hot=all&filter_platform=switch"
       },
       "details_en": {
-        "Game count": "11",
-        "Games": "Bring It, CardForge (Early Access), Instant Farmer, Soulburst Survivors: Slayer of the Demons, Game console:900219239, TankRat, STRANGER THAN HEAVEN, Game console:900222876, Titan Quest II, Biomech Hell, Neon Depth",
+        "Game count": "12",
+        "Games": "Bring It, CardForge (Early Access), HELLMART, Instant Farmer, Soulburst Survivors: Slayer of the Demons, Game console:900219239, TankRat, STRANGER THAN HEAVEN, Game console:900222876, Titan Quest II, Biomech Hell, Neon Depth",
         "Platforms": "PC / PlayStation / Switch / Xbox",
         "Data source": "Heybox",
         "Source links": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799942400&filter_hot=all&filter_platform=ps4\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799942400&filter_hot=hot&filter_platform=pc\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799942400&filter_hot=all&filter_platform=xbox\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799942400&filter_hot=all&filter_platform=switch"
@@ -15423,6 +15463,18 @@
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799942400&filter_hot=hot&filter_platform=pc",
           "release_kind": "early-access",
           "steam_checked_at": "2026-12-22"
+        },
+        {
+          "title": "HELLMART",
+          "platforms": [
+            "Xbox"
+          ],
+          "provider": "heybox",
+          "provider_id": "console:900225244",
+          "title_en": "HELLMART",
+          "store_url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900225244&game_type=console",
+          "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799942400&filter_hot=all&filter_platform=xbox",
+          "release_kind": "unknown"
         },
         {
           "title": "Instant Farmer",
@@ -15693,25 +15745,25 @@
       "year": 2027,
       "timezone": "Asia/Shanghai",
       "time_kind": "date",
-      "name": "Burger Patrol 等 13 款发售",
-      "name_en": "Burger Patrol + 12 more releases",
-      "description": "当天发售：Burger Patrol、Dungeons of Dreadrock 1、Dungeons of Dreadrock 2、Grr Grr Gnomes、Nitro Kid、Songs of Rats、Songs of Rats、Tiny Shop: make it cozy、建筑模拟器：进化（抢先体验）、沉默大陆、泰坦之旅2、胜利旗帜（抢先体验）、血色鹿影",
-      "description_en": "Releases this day: Burger Patrol, Dungeons of Dreadrock 1 - The Dead King's Crypt, Dungeons of Dreadrock 2 - The Dead King's Secret, Grr Grr Gnomes, Nitro Kid, Songs of Rats, Songs of Rats, Tiny Shop: make it cozy, Construction Simulator: Evolution (Early Access), Silent Mainland, Titan Quest II, Victory Banner (Early Access), Game console:900218896.",
+      "name": "Burger Patrol 等 14 款发售",
+      "name_en": "Burger Patrol + 13 more releases",
+      "description": "当天发售：Burger Patrol、Dungeons of Dreadrock 1、Dungeons of Dreadrock 2、Grr Grr Gnomes、Hostile Mars、Nitro Kid、Songs of Rats、Songs of Rats、Tiny Shop: make it cozy、建筑模拟器：进化（抢先体验）、沉默大陆、泰坦之旅2、胜利旗帜（抢先体验）、血色鹿影",
+      "description_en": "Releases this day: Burger Patrol, Dungeons of Dreadrock 1 - The Dead King's Crypt, Dungeons of Dreadrock 2 - The Dead King's Secret, Grr Grr Gnomes, Hostile Mars, Nitro Kid, Songs of Rats, Songs of Rats, Tiny Shop: make it cozy, Construction Simulator: Evolution (Early Access), Silent Mainland, Titan Quest II, Victory Banner (Early Access), Game console:900218896.",
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
       "last_verified": "2026-12-25",
       "verified_by": "auto",
       "details": {
-        "游戏数量": "13",
-        "发售游戏": "Burger Patrol、Dungeons of Dreadrock 1、Dungeons of Dreadrock 2、Grr Grr Gnomes、Nitro Kid、Songs of Rats、Songs of Rats、Tiny Shop: make it cozy、建筑模拟器：进化（抢先体验）、沉默大陆、泰坦之旅2、胜利旗帜（抢先体验）、血色鹿影",
+        "游戏数量": "14",
+        "发售游戏": "Burger Patrol、Dungeons of Dreadrock 1、Dungeons of Dreadrock 2、Grr Grr Gnomes、Hostile Mars、Nitro Kid、Songs of Rats、Songs of Rats、Tiny Shop: make it cozy、建筑模拟器：进化（抢先体验）、沉默大陆、泰坦之旅2、胜利旗帜（抢先体验）、血色鹿影",
         "平台": "PC / PlayStation / Xbox",
         "数据来源": "小黑盒",
         "来源链接": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800288000&filter_hot=all&filter_platform=xbox\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800288000&filter_hot=hot&filter_platform=pc\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800288000&filter_hot=all&filter_platform=ps4"
       },
       "details_en": {
-        "Game count": "13",
-        "Games": "Burger Patrol, Dungeons of Dreadrock 1 - The Dead King's Crypt, Dungeons of Dreadrock 2 - The Dead King's Secret, Grr Grr Gnomes, Nitro Kid, Songs of Rats, Songs of Rats, Tiny Shop: make it cozy, Construction Simulator: Evolution (Early Access), Silent Mainland, Titan Quest II, Victory Banner (Early Access), Game console:900218896",
+        "Game count": "14",
+        "Games": "Burger Patrol, Dungeons of Dreadrock 1 - The Dead King's Crypt, Dungeons of Dreadrock 2 - The Dead King's Secret, Grr Grr Gnomes, Hostile Mars, Nitro Kid, Songs of Rats, Songs of Rats, Tiny Shop: make it cozy, Construction Simulator: Evolution (Early Access), Silent Mainland, Titan Quest II, Victory Banner (Early Access), Game console:900218896",
         "Platforms": "PC / PlayStation / Xbox",
         "Data source": "Heybox",
         "Source links": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800288000&filter_hot=all&filter_platform=xbox\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800288000&filter_hot=hot&filter_platform=pc\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800288000&filter_hot=all&filter_platform=ps4"
@@ -15766,6 +15818,20 @@
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800288000&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
           "steam_checked_at": "2026-12-23"
+        },
+        {
+          "title": "Hostile Mars",
+          "platforms": [
+            "PC"
+          ],
+          "provider": "heybox",
+          "provider_id": "pc:1402820",
+          "title_en": "Hostile Mars",
+          "steam_appid": "1402820",
+          "store_url": "https://store.steampowered.com/app/1402820/",
+          "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800288000&filter_hot=hot&filter_platform=pc",
+          "release_kind": "full-release",
+          "steam_checked_at": "2026-12-25"
         },
         {
           "title": "Nitro Kid",
@@ -16076,7 +16142,7 @@
       "name": "Arizona Sunshine 等 29 款发售",
       "name_en": "Arizona Sunshine® + 28 more releases",
       "description": "当天发售：Arizona Sunshine、CALX、Crystals of Irm、Delve Survivors™: A Dungeon Roguelike、Family Time、Find My Frogs: Branches、Gaelco Sports、Gaelco 运动合集、One King is Enough、Panzer Dragoon Zwei: Remake、Penguin Lifter、Pixel Wars、TALAKA、TALAKA、Temtem: Swarm、万圣节幸存者、古骸低语、地狱卡牌2、断剑：烟镜、殊途落幕 ─蝶华的鸟笼─、海蒂的馈赠：大山在呼唤、漩光奇旅：争分夺秒、纸房子、节奏旅社、节奏旅社、诡域深行（抢先体验）、赛马疾驰DX、雪原列车（抢先体验）、鬼怪幸存者",
-      "description_en": "Releases this day: Arizona Sunshine®, CALX, Crystals of Irm, Delve Survivors™: A Dungeon Roguelike, Family Time, Find My Frogs: Branches, Gaelco Sports Collection (QUByte Classics), Gaelco Sports Collection (QUByte Classics), One King is Enough, Panzer Dragoon Zwei: Remake, Penguin Lifter, Pixel Wars, TALAKA, TALAKA, Temtem: Swarm, Halloween Hellweave, Game console:900223121, HELLCARD II, Broken Sword - The Smoking Mirror: Reforged, Game console:900224350, Heidi's Legacy : Mountains Calling, Whirlight - No Time To Trip, Game console:900225208, Rhythm Hotel, Rhythm Hotel, Into The Haunted Land (Early Access), Horse Runner DX, Frostrail (Early Access), Game console:900222198.",
+      "description_en": "Releases this day: Arizona Sunshine®, CALX, Crystals of Irm, Delve Survivors™: A Dungeon Roguelike, Family Time, Find My Frogs: Branches, Gaelco Sports Collection (QUByte Classics), Gaelco Sports Collection (QUByte Classics), One King is Enough, Panzer Dragoon Zwei: Remake, Penguin Lifter, Pixel Wars, TALAKA, TALAKA, Temtem: Swarm, Halloween Hellweave, Game console:900223121, HELLCARD II, Broken Sword - The Smoking Mirror: Reforged, Game console:900224350, Heidi's Legacy : Mountains Calling, Whirlight - No Time To Trip, Sweet Home, Rhythm Hotel, Rhythm Hotel, Into The Haunted Land (Early Access), Horse Runner DX, Frostrail (Early Access), Game console:900222198.",
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
@@ -16091,7 +16157,7 @@
       },
       "details_en": {
         "Game count": "29",
-        "Games": "Arizona Sunshine®, CALX, Crystals of Irm, Delve Survivors™: A Dungeon Roguelike, Family Time, Find My Frogs: Branches, Gaelco Sports Collection (QUByte Classics), Gaelco Sports Collection (QUByte Classics), One King is Enough, Panzer Dragoon Zwei: Remake, Penguin Lifter, Pixel Wars, TALAKA, TALAKA, Temtem: Swarm, Halloween Hellweave, Game console:900223121, HELLCARD II, Broken Sword - The Smoking Mirror: Reforged, Game console:900224350, Heidi's Legacy : Mountains Calling, Whirlight - No Time To Trip, Game console:900225208, Rhythm Hotel, Rhythm Hotel, Into The Haunted Land (Early Access), Horse Runner DX, Frostrail (Early Access), Game console:900222198",
+        "Games": "Arizona Sunshine®, CALX, Crystals of Irm, Delve Survivors™: A Dungeon Roguelike, Family Time, Find My Frogs: Branches, Gaelco Sports Collection (QUByte Classics), Gaelco Sports Collection (QUByte Classics), One King is Enough, Panzer Dragoon Zwei: Remake, Penguin Lifter, Pixel Wars, TALAKA, TALAKA, Temtem: Swarm, Halloween Hellweave, Game console:900223121, HELLCARD II, Broken Sword - The Smoking Mirror: Reforged, Game console:900224350, Heidi's Legacy : Mountains Calling, Whirlight - No Time To Trip, Sweet Home, Rhythm Hotel, Rhythm Hotel, Into The Haunted Land (Early Access), Horse Runner DX, Frostrail (Early Access), Game console:900222198",
         "Platforms": "PC / PlayStation / Switch / Xbox",
         "Data source": "Heybox",
         "Source links": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800460800&filter_hot=all&filter_platform=ps4\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800460800&filter_hot=all&filter_platform=xbox\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800460800&filter_hot=all&filter_platform=switch\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800460800&filter_hot=hot&filter_platform=pc"
@@ -16378,6 +16444,7 @@
           ],
           "provider": "heybox",
           "provider_id": "console:900225208",
+          "title_en": "Sweet Home",
           "title_zh": "纸房子",
           "store_url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900225208&game_type=console",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800460800&filter_hot=all&filter_platform=switch",
@@ -17040,9 +17107,9 @@
       "timezone": "Asia/Shanghai",
       "time_kind": "date",
       "name": "Caladrius２/ Dark Element 等 37 款发售",
-      "name_en": "Caladrius2/Dark Element + 36 more releases",
+      "name_en": "Caladrius２/ Dark Element + 36 more releases",
       "description": "当天发售：Caladrius２/ Dark Element、Fate/EXTRA Record、Gloomgrave 幽暗墓穴、Mago：超美味版、Microvania、Mirth Island、Mirth Island、Monster Meals、Oar'some Adventures、ONI II 隐忍传说、ONI III 黑之破坏神、ONI IV 鬼神之血族、ONI V 隐忍继承者、Pulse Grid、The James Pond Legacy: The Pond Is Not Enough、UNDERGROUNDED -怀旧地下城-、Voivod: The Nuclear Warrior、Warhammer 40,000: 黑暗异端、仁王３、卡拉斯 -Re:亡灵之朦胧- 新秩序、君色帕特拉IF、地球防卫军6 for Nintendo Switch 2、太东里程碑5、密特罗德 绝境嗜生、巫奇魔法学院、巫奇魔法学院 Witchbrook、幕末降临传 ONI、幸福结局再来一次：传说冒险、感谢聆听、歌兽经理、海岛大亨7、海岛大亨7、火线后勤：伊萨拉战争、萌卡收纳师、虚拟主播的无尽安可、鬼忍降魔录 ONI、鬼神降临传 ONI",
-      "description_en": "Releases this day: Caladrius2/Dark Element, Fate/EXTRA Record, Gloomgrave, Mago: Hyperdelicious Edition, Microvania, Mirth Island, Mirth Island, Monster Meals, Oar'some Adventures, Game console:900224101, Game console:900224088, Game console:900224089, Game console:900224087, Pulse Grid, The James Pond Legacy: The Pond Is Not Enough, UNDERGROUNDED, Voivod: The Nuclear Warrior, Warhammer 40,000: Dark Heresy, Game console:900222300, Karous -The Blur of Re:venant- New Order, Game console:900225146, EARTH DEFENSE FORCE 6 for Nintendo Switch 2, Game console:900222384, Metroid™ Ravenous, Witchbrook, Witchbrook, Game console:900224096, Ever After Again: A Stories Adventure, Thank You For Listening, ROCKBEASTS, Tropico 7 (PC), Tropico 7, Frontline Logistics: Isarian Warfare, Tidy Little Cards, VIRTUAL ENCORE, Game console:900224098, Game console:900224080.",
+      "description_en": "Releases this day: Caladrius２/ Dark Element, Fate/EXTRA Record, Gloomgrave, Mago: Hyperdelicious Edition, Microvania, Mirth Island, Mirth Island, Monster Meals, Oar'some Adventures, Game console:900224101, Game console:900224088, Game console:900224089, Game console:900224087, Pulse Grid, The James Pond Legacy: The Pond Is Not Enough, UNDERGROUNDED, Voivod: The Nuclear Warrior, Warhammer 40,000: Dark Heresy, Game console:900222300, Karous -The Blur of Re:venant- New Order, Game console:900225146, EARTH DEFENSE FORCE 6 for Nintendo Switch 2, Game console:900222384, Metroid™ Ravenous, Witchbrook, Witchbrook, Game console:900224096, Ever After Again: A Stories Adventure, Thank You For Listening, ROCKBEASTS, Tropico 7 (PC), Tropico 7, Frontline Logistics: Isarian Warfare, Tidy Little Cards, VIRTUAL ENCORE, Game console:900224098, Game console:900224080.",
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
@@ -17057,7 +17124,7 @@
       },
       "details_en": {
         "Game count": "37",
-        "Games": "Caladrius2/Dark Element, Fate/EXTRA Record, Gloomgrave, Mago: Hyperdelicious Edition, Microvania, Mirth Island, Mirth Island, Monster Meals, Oar'some Adventures, Game console:900224101, Game console:900224088, Game console:900224089, Game console:900224087, Pulse Grid, The James Pond Legacy: The Pond Is Not Enough, UNDERGROUNDED, Voivod: The Nuclear Warrior, Warhammer 40,000: Dark Heresy, Game console:900222300, Karous -The Blur of Re:venant- New Order, Game console:900225146, EARTH DEFENSE FORCE 6 for Nintendo Switch 2, Game console:900222384, Metroid™ Ravenous, Witchbrook, Witchbrook, Game console:900224096, Ever After Again: A Stories Adventure, Thank You For Listening, ROCKBEASTS, Tropico 7 (PC), Tropico 7, Frontline Logistics: Isarian Warfare, Tidy Little Cards, VIRTUAL ENCORE, Game console:900224098, Game console:900224080",
+        "Games": "Caladrius２/ Dark Element, Fate/EXTRA Record, Gloomgrave, Mago: Hyperdelicious Edition, Microvania, Mirth Island, Mirth Island, Monster Meals, Oar'some Adventures, Game console:900224101, Game console:900224088, Game console:900224089, Game console:900224087, Pulse Grid, The James Pond Legacy: The Pond Is Not Enough, UNDERGROUNDED, Voivod: The Nuclear Warrior, Warhammer 40,000: Dark Heresy, Game console:900222300, Karous -The Blur of Re:venant- New Order, Game console:900225146, EARTH DEFENSE FORCE 6 for Nintendo Switch 2, Game console:900222384, Metroid™ Ravenous, Witchbrook, Witchbrook, Game console:900224096, Ever After Again: A Stories Adventure, Thank You For Listening, ROCKBEASTS, Tropico 7 (PC), Tropico 7, Frontline Logistics: Isarian Warfare, Tidy Little Cards, VIRTUAL ENCORE, Game console:900224098, Game console:900224080",
         "Platforms": "PC / PlayStation / Switch / Xbox",
         "Data source": "Heybox",
         "Source links": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1801065600&filter_hot=all&filter_platform=switch\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1801065600&filter_hot=hot&filter_platform=pc\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1801065600&filter_hot=all&filter_platform=xbox\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1801065600&filter_hot=all&filter_platform=ps4"
@@ -17070,7 +17137,7 @@
           ],
           "provider": "heybox",
           "provider_id": "console:900225206",
-          "title_en": "Caladrius2/Dark Element",
+          "title_en": "Caladrius２/ Dark Element",
           "store_url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900225206&game_type=console",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1801065600&filter_hot=all&filter_platform=switch",
           "release_kind": "unknown"
@@ -18843,12 +18910,12 @@
           ],
           "provider": "heybox",
           "provider_id": "pc:3371050",
+          "title_en": "Zeverland",
           "title_zh": "废土乐园",
           "steam_appid": "3371050",
           "store_url": "https://store.steampowered.com/app/3371050/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1802793600&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "title_en": "Zeverland",
           "steam_checked_at": "2026-12-25"
         }
       ]
@@ -20276,12 +20343,12 @@
           ],
           "provider": "heybox",
           "provider_id": "pc:4803230",
+          "title_en": "WHITE ALBUM2 Visual Enhanced",
           "title_zh": "白色相簿2 Visual Enhanced",
           "steam_appid": "4803230",
           "store_url": "https://store.steampowered.com/app/4803230/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1805817600&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "title_en": "WHITE ALBUM2 Visual Enhanced",
           "steam_checked_at": "2026-12-25"
         },
         {
@@ -21788,5 +21855,5 @@
       ]
     }
   ],
-  "last_updated": "2026-12-24"
+  "last_updated": "2026-12-25"
 }
