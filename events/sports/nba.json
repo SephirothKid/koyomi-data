@@ -76558,7 +76558,13 @@
       "description_en": "San Antonio Spurs at New York Knicks (Beijing time)",
       "description_zh": "圣安东尼奥马刺 @ 纽约尼克斯（北京时间）",
       "url": "https://www.nba.com/schedule",
-      "status": "active",
+      "status": "completed",
+      "result": {
+        "home_score": 91,
+        "away_score": 93,
+        "winner": "away",
+        "status": "FT"
+      },
       "last_verified": "2026-12-25",
       "verified_by": "auto",
       "teams": {
@@ -76595,7 +76601,13 @@
       "description_en": "Miami Heat at Boston Celtics (Beijing time)",
       "description_zh": "迈阿密热火 @ 波士顿凯尔特人（北京时间）",
       "url": "https://www.nba.com/schedule",
-      "status": "confirmed",
+      "status": "completed",
+      "result": {
+        "home_score": 131,
+        "away_score": 85,
+        "winner": "home",
+        "status": "FT"
+      },
       "last_verified": "2026-12-25",
       "verified_by": "auto",
       "teams": {
@@ -76632,7 +76644,7 @@
       "description_en": "Philadelphia 76ers at Los Angeles Lakers (Beijing time)",
       "description_zh": "费城76人 @ 洛杉矶湖人（北京时间）",
       "url": "https://www.nba.com/schedule",
-      "status": "confirmed",
+      "status": "active",
       "last_verified": "2026-12-25",
       "verified_by": "auto",
       "teams": {
