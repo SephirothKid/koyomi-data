@@ -99,7 +99,7 @@
     "cba": {
       "category": "sports",
       "checked_at": "2026-12-26",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "csl": {
       "category": "sports",
@@ -109,7 +109,7 @@
     "epl": {
       "category": "sports",
       "checked_at": "2026-12-26",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "f1": {
       "category": "sports",
@@ -179,7 +179,7 @@
     "arknights": {
       "category": "gaming",
       "checked_at": "2026-12-26",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "cs2-tournaments": {
       "category": "gaming",
@@ -189,7 +189,7 @@
     "epic-free": {
       "category": "gaming",
       "checked_at": "2026-12-26",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "kpl": {
       "category": "gaming",
@@ -234,7 +234,8 @@
     "wuthering-waves": {
       "category": "gaming",
       "checked_at": "2026-12-26",
-      "outcome": "unchanged"
+      "outcome": "skipped",
+      "last_error": "fetch failed: https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/ArticleMenu.json (fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 45.116.154.15:443, 45.116.154.17:443, 45.116.154.11:443, 45.116.154.16:443, 45.116.154.18:443, 45.116.154.12:443, 45.116.154.13:443, 45.116.154.14:443, timeout: 10000ms)); fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 45.116.154.15:443, 45.116.154.17:443, 45.116.154.11:443, 45.116.154.16:443, 45.116.154.18:443, 45.116.154.12:443, 45.116.154.13:443, 45.116.154.14:443, timeout: 10000ms)"
     },
     "accounting-qualification": {
       "category": "exam",
@@ -409,7 +410,7 @@
     "valorant-esports": {
       "category": "gaming",
       "checked_at": "2026-12-26",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "mo-public-holidays": {
       "category": "holidays",
@@ -504,7 +505,7 @@
     "reverse1999": {
       "category": "gaming",
       "checked_at": "2026-12-26",
-      "outcome": "unchanged"
+      "outcome": "updated"
     },
     "worldcup-qualifiers-afc": {
       "category": "sports",
@@ -609,12 +610,12 @@
     "nikke-cn": {
       "category": "gaming",
       "checked_at": "2026-12-26",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "honkai-impact-3rd": {
       "category": "gaming",
       "checked_at": "2026-12-26",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "pc-game-pass": {
       "category": "gaming",

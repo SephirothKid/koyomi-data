@@ -13309,7 +13309,7 @@
       "description": "当天发售：.农场",
       "description_en": "Releases this day: .Farm.",
       "type": "event",
-      "status": "active",
+      "status": "completed",
       "url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900223761&game_type=console",
       "last_verified": "2026-12-26",
       "verified_by": "auto",
@@ -13356,7 +13356,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "4",
@@ -13438,7 +13438,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -13495,7 +13495,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -13544,25 +13544,25 @@
       "year": 2026,
       "timezone": "Asia/Shanghai",
       "time_kind": "date",
-      "name": "Flavouride 等 9 款发售",
-      "name_en": "Flavouride + 8 more releases",
-      "description": "当天发售：Flavouride、Flavouride、Flavouride、Reloadian、SWAT Commander Simulator、Toy Machines: Playroom Rally、奥伦与水晶洞窟、我们的大学：求学生涯（抢先体验）、越界恋人!!",
-      "description_en": "Releases this day: Flavouride, Flavouride (Windows), Flavouride (Xbox One), Reloadian, SWAT Commander Simulator, Toy Machines: Playroom Rally, Owlen and the Crystal Caves, Our University: Student Years (Early Access), Dimension Contortion Lover!!.",
+      "name": "Flavouride 等 10 款发售",
+      "name_en": "Flavouride + 9 more releases",
+      "description": "当天发售：Flavouride、Flavouride、Flavouride、Reloadian、SWAT Commander Simulator、Toy Machines: Playroom Rally、奥伦与水晶洞窟、我们的大学：求学生涯（抢先体验）、挂机王座、越界恋人!!",
+      "description_en": "Releases this day: Flavouride, Flavouride (Windows), Flavouride (Xbox One), Reloadian, SWAT Commander Simulator, Toy Machines: Playroom Rally, Owlen and the Crystal Caves, Our University: Student Years (Early Access), AFK Throne, Dimension Contortion Lover!!.",
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
-        "游戏数量": "9",
-        "发售游戏": "Flavouride、Flavouride、Flavouride、Reloadian、SWAT Commander Simulator、Toy Machines: Playroom Rally、奥伦与水晶洞窟、我们的大学：求学生涯（抢先体验）、越界恋人!!",
+        "游戏数量": "10",
+        "发售游戏": "Flavouride、Flavouride、Flavouride、Reloadian、SWAT Commander Simulator、Toy Machines: Playroom Rally、奥伦与水晶洞窟、我们的大学：求学生涯（抢先体验）、挂机王座、越界恋人!!",
         "平台": "PC / PlayStation / Switch / Xbox",
         "数据来源": "小黑盒",
         "来源链接": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798646400&filter_hot=all&filter_platform=xbox\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798646400&filter_hot=all&filter_platform=ps4\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798646400&filter_hot=all&filter_platform=switch\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798646400&filter_hot=hot&filter_platform=pc"
       },
       "details_en": {
-        "Game count": "9",
-        "Games": "Flavouride, Flavouride (Windows), Flavouride (Xbox One), Reloadian, SWAT Commander Simulator, Toy Machines: Playroom Rally, Owlen and the Crystal Caves, Our University: Student Years (Early Access), Dimension Contortion Lover!!",
+        "Game count": "10",
+        "Games": "Flavouride, Flavouride (Windows), Flavouride (Xbox One), Reloadian, SWAT Commander Simulator, Toy Machines: Playroom Rally, Owlen and the Crystal Caves, Our University: Student Years (Early Access), AFK Throne, Dimension Contortion Lover!!",
         "Platforms": "PC / PlayStation / Switch / Xbox",
         "Data source": "Heybox",
         "Source links": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798646400&filter_hot=all&filter_platform=xbox\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798646400&filter_hot=all&filter_platform=ps4\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798646400&filter_hot=all&filter_platform=switch\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798646400&filter_hot=hot&filter_platform=pc"
@@ -13669,6 +13669,21 @@
           "steam_checked_at": "2026-12-22"
         },
         {
+          "title": "挂机王座",
+          "platforms": [
+            "PC"
+          ],
+          "provider": "heybox",
+          "provider_id": "pc:5588000",
+          "title_zh": "挂机王座",
+          "steam_appid": "5588000",
+          "store_url": "https://store.steampowered.com/app/5588000/",
+          "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798646400&filter_hot=hot&filter_platform=pc",
+          "release_kind": "full-release",
+          "title_en": "AFK Throne",
+          "steam_checked_at": "2026-12-27"
+        },
+        {
           "title": "越界恋人!!",
           "platforms": [
             "PC"
@@ -13698,7 +13713,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -13758,7 +13773,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "4",
@@ -13843,7 +13858,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "5",
@@ -13941,7 +13956,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "26",
@@ -14299,7 +14314,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "13",
@@ -14511,7 +14526,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/4836110/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -14558,7 +14573,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/5175020/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -14604,7 +14619,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -14663,7 +14678,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "6",
@@ -14772,7 +14787,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "11",
@@ -14945,7 +14960,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "36",
@@ -15448,7 +15463,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "12",
@@ -15635,7 +15650,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/3082660/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -15681,7 +15696,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "5",
@@ -15779,7 +15794,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "14",
@@ -15995,7 +16010,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "11",
@@ -16173,7 +16188,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "29",
@@ -16575,7 +16590,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "14",
@@ -16799,7 +16814,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/5501560/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -16845,7 +16860,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -16906,7 +16921,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "8",
@@ -17043,7 +17058,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "5",
@@ -17140,7 +17155,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "37",
@@ -17645,7 +17660,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "5",
@@ -17749,7 +17764,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "5",
@@ -17849,7 +17864,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "5",
@@ -17952,7 +17967,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "6",
@@ -18064,7 +18079,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "7",
@@ -18183,7 +18198,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "8",
@@ -18328,7 +18343,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/2849490/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -18375,7 +18390,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/2409660/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -18422,7 +18437,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/5523250/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -18468,7 +18483,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "9",
@@ -18616,7 +18631,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -18672,7 +18687,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/3558670/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -18719,7 +18734,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -18775,7 +18790,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "4",
@@ -18861,7 +18876,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "5",
@@ -18960,7 +18975,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "4",
@@ -19044,7 +19059,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -19102,7 +19117,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -19159,7 +19174,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "4",
@@ -19242,7 +19257,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "5",
@@ -19338,7 +19353,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/5105050/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -19385,7 +19400,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -19443,7 +19458,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "12",
@@ -19636,7 +19651,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -19698,7 +19713,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -19755,7 +19770,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -19814,7 +19829,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "3",
@@ -19889,7 +19904,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "6",
@@ -19997,7 +20012,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "6",
@@ -20114,7 +20129,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/2581850/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -20161,7 +20176,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -20217,7 +20232,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "3",
@@ -20290,7 +20305,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900225199&game_type=console",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -20334,7 +20349,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "3",
@@ -20408,7 +20423,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -20467,7 +20482,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/3699910/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -20514,7 +20529,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900224371&game_type=console",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -20558,7 +20573,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -20617,7 +20632,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/3211720/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -20664,7 +20679,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/1602300/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -20711,7 +20726,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900223564&game_type=console",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -20755,7 +20770,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "4",
@@ -20841,7 +20856,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/3600740/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -20888,7 +20903,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/2153760/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -20935,7 +20950,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/4113000/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -20981,7 +20996,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "3",
@@ -21054,7 +21069,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900223565&game_type=console",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21098,7 +21113,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -21157,7 +21172,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -21219,7 +21234,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900223561&game_type=console",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21263,7 +21278,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900199547&game_type=pc",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21307,7 +21322,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/3233860/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21354,7 +21369,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "3",
@@ -21426,7 +21441,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900220101&game_type=console",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21470,7 +21485,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900219901&game_type=console",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21514,7 +21529,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900219263&game_type=console",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21558,7 +21573,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -21620,7 +21635,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900221240&game_type=console",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21665,7 +21680,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/2573060/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21711,7 +21726,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/4107780/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21758,7 +21773,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/4045720/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21804,7 +21819,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/3254990/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21850,7 +21865,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/1687540/",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21897,7 +21912,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900220863&game_type=console",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
