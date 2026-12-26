@@ -2,7 +2,7 @@ name: Check Freshness
 
 on:
   schedule:
-    - cron: '0 2 * * *'  # 每日凌晨 02:00 UTC
+    - cron: '35 17 * * *'  # 在美洲跨日及 13:00 UTC 状态更新后检查
   workflow_dispatch:
 
 env:
