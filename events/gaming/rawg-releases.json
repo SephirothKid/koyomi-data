@@ -13354,7 +13354,7 @@
       "description": "当天发售：EXD - Extra Dimensional、哀悼潮汐、尼摩船长、灾厄之石",
       "description_en": "Releases this day: EXD - Extra Dimensional, Mourning Tide, Game console:900223859, Blightstone.",
       "type": "event",
-      "status": "active",
+      "status": "completed",
       "url": "https://www.xiaoheihe.cn/",
       "last_verified": "2026-12-28",
       "verified_by": "auto",
@@ -13436,9 +13436,9 @@
       "description": "当天发售：Overhours、幽灵守护者",
       "description_en": "Releases this day: Overhours, Ghost Keeper.",
       "type": "event",
-      "status": "planned",
+      "status": "active",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -13495,7 +13495,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -13551,7 +13551,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "10",
@@ -13666,7 +13666,7 @@
           "store_url": "https://store.steampowered.com/app/1104400/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798646400&filter_hot=hot&filter_platform=pc",
           "release_kind": "early-access",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "挂机王座",
@@ -13713,7 +13713,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -13766,25 +13766,25 @@
       "year": 2027,
       "timezone": "Asia/Shanghai",
       "time_kind": "date",
-      "name": "Gravity Storm: First Mission 等 4 款发售",
-      "name_en": "Gravity Storm: First Mission + 3 more releases",
-      "description": "当天发售：Gravity Storm: First Mission、Waking Tides、橘香仲夏、纸人叁：明河城",
-      "description_en": "Releases this day: Gravity Storm: First Mission, Waking Tides, Citrus Summer, Game pc:5693470.",
+      "name": "Gravity Storm: First Mission 等 5 款发售",
+      "name_en": "Gravity Storm: First Mission + 4 more releases",
+      "description": "当天发售：Gravity Storm: First Mission、Waking Tides、巨神的遗址、橘香仲夏、纸人叁：明河城",
+      "description_en": "Releases this day: Gravity Storm: First Mission, Waking Tides, Ruins of The Titan, Citrus Summer, Game pc:5693470.",
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
-        "游戏数量": "4",
-        "发售游戏": "Gravity Storm: First Mission、Waking Tides、橘香仲夏、纸人叁：明河城",
+        "游戏数量": "5",
+        "发售游戏": "Gravity Storm: First Mission、Waking Tides、巨神的遗址、橘香仲夏、纸人叁：明河城",
         "平台": "PC / PlayStation / Xbox",
         "数据来源": "小黑盒",
         "来源链接": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799078400&filter_hot=all&filter_platform=ps4\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799078400&filter_hot=all&filter_platform=xbox\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799078400&filter_hot=hot&filter_platform=pc"
       },
       "details_en": {
-        "Game count": "4",
-        "Games": "Gravity Storm: First Mission, Waking Tides, Citrus Summer, Game pc:5693470",
+        "Game count": "5",
+        "Games": "Gravity Storm: First Mission, Waking Tides, Ruins of The Titan, Citrus Summer, Game pc:5693470",
         "Platforms": "PC / PlayStation / Xbox",
         "Data source": "Heybox",
         "Source links": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799078400&filter_hot=all&filter_platform=ps4\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799078400&filter_hot=all&filter_platform=xbox\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799078400&filter_hot=hot&filter_platform=pc"
@@ -13815,6 +13815,21 @@
           "release_kind": "unknown"
         },
         {
+          "title": "巨神的遗址",
+          "platforms": [
+            "PC"
+          ],
+          "provider": "heybox",
+          "provider_id": "pc:3374060",
+          "title_zh": "巨神的遗址",
+          "steam_appid": "3374060",
+          "store_url": "https://store.steampowered.com/app/3374060/",
+          "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799078400&filter_hot=hot&filter_platform=pc",
+          "release_kind": "full-release",
+          "title_en": "Ruins of The Titan",
+          "steam_checked_at": "2026-12-29"
+        },
+        {
           "title": "橘香仲夏",
           "platforms": [
             "PC"
@@ -13841,7 +13856,7 @@
           "store_url": "https://store.steampowered.com/app/5693470/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799078400&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         }
       ]
     },
@@ -13858,7 +13873,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "5",
@@ -13956,7 +13971,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "26",
@@ -14246,7 +14261,7 @@
           "store_url": "https://store.steampowered.com/app/4555310/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799251200&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "贴纸挑选者",
@@ -14314,7 +14329,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "13",
@@ -14408,7 +14423,7 @@
           "store_url": "https://store.steampowered.com/app/3470500/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799337600&filter_hot=hot&filter_platform=pc",
           "release_kind": "early-access",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "余烬之镇 Emberville",
@@ -14437,7 +14452,7 @@
           "store_url": "https://store.steampowered.com/app/5193490/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799337600&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "囚生症",
@@ -14452,7 +14467,7 @@
           "store_url": "https://store.steampowered.com/app/3126170/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799337600&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "恋爱，初次见面",
@@ -14467,7 +14482,7 @@
           "store_url": "https://store.steampowered.com/app/5443780/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799337600&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "荷莱Horae",
@@ -14509,7 +14524,7 @@
           "store_url": "https://store.steampowered.com/app/5461580/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799337600&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         }
       ]
     },
@@ -14526,7 +14541,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/4836110/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -14556,7 +14571,7 @@
           "store_url": "https://store.steampowered.com/app/4836110/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799424000&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         }
       ]
     },
@@ -14573,7 +14588,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/5175020/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -14602,7 +14617,7 @@
           "store_url": "https://store.steampowered.com/app/5175020/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799510400&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         }
       ]
     },
@@ -14619,7 +14634,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -14661,7 +14676,7 @@
           "store_url": "https://store.steampowered.com/app/4172090/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799596800&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         }
       ]
     },
@@ -14678,7 +14693,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "7",
@@ -14782,7 +14797,7 @@
           "store_url": "https://store.steampowered.com/app/4944410/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799683200&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         }
       ]
     },
@@ -14799,7 +14814,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "11",
@@ -14852,7 +14867,7 @@
           "store_url": "https://store.steampowered.com/app/4965150/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799769600&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "Lucky Luke: The Lonesome Cowboy Collection",
@@ -14965,25 +14980,25 @@
       "year": 2027,
       "timezone": "Asia/Shanghai",
       "time_kind": "date",
-      "name": "13Z: 生肖试炼 等 36 款发售",
-      "name_en": "13Z: The Zodiac Trials + 35 more releases",
-      "description": "当天发售：13Z: 生肖试炼、Nezori、NNF、Outbreak Z、Paddle Trouble、Spellwire、Sturmjäger、Terranigma、Time Commando、Untangle The Internet、主神的游戏 Game of Rebirth、主神的游戏 Game of Rebirth、僵尸驾到 BreathBound、兔子维修站：维加斯狂飙、努比的数字工厂、华夏风云：三国、君王之塔、大海捞针模拟器、小小港湾、手艺人幸存者、打牌地牢、打牌地牢、拉莱耶的重生、时空游侠、暗影帮派：零、灵劫变（抢先体验）、灾变时代（抢先体验）、猫猫钓游记、莫科岛：最后的回合、西瓜、超级枪弹辩驳２×２、超级枪弹辩驳２×２、超级枪弹辩驳２×２ 数字豪华版应用程序、风暴猎人、魔法世界、魔法师与怪物2",
-      "description_en": "Releases this day: 13Z: The Zodiac Trials, Nezori, Nubby's Number Factory, Outbreak Z, Paddle Trouble, Spellwire, Sturmjäger, Terranigma, Time Commando, Untangle The Internet, Game of Rebirth, Game console:900223927, BreathBound, Bunny Pit Stop: Vegas Rush, Nubby's Number Factory, Seres Universalis:Three Kingdoms, Sovereign Tower, Needle In A Haystack Simulator, Tiny Harbor, Crafty Survivors, Deck of Robin Hood, Game console:900222202, Remnants of R'lyeh, Time Commando, Game console:900225239, Game pc:4382480 (Early Access), Cataclysm Era (Early Access), Fischer's Fishing Journey, Moko Island: The Last Rally, Watermelon, Danganronpa 2x2, Game console:900220900, Danganronpa 2x2 Digital Deluxe App, Sturmjäger, Game console:900218587, Mage & Monsters II.",
+      "name": "13Z: 生肖试炼 等 37 款发售",
+      "name_en": "13Z: The Zodiac Trials + 36 more releases",
+      "description": "当天发售：13Z: 生肖试炼、Nezori、NNF、Outbreak Z、Paddle Trouble、Spellwire、Sturmjäger、Terranigma、Time Commando、Untangle The Internet、主神的游戏 Game of Rebirth、主神的游戏 Game of Rebirth、僵尸驾到 BreathBound、兔子维修站：维加斯狂飙、努比的数字工厂、华夏风云：三国、君王之塔、哀悼潮汐、大海捞针模拟器、小小港湾、手艺人幸存者、打牌地牢、打牌地牢、拉莱耶的重生、时空游侠、暗影帮派：零、灵劫变（抢先体验）、灾变时代（抢先体验）、猫猫钓游记、莫科岛：最后的回合、西瓜、超级枪弹辩驳２×２、超级枪弹辩驳２×２、超级枪弹辩驳２×２ 数字豪华版应用程序、风暴猎人、魔法世界、魔法师与怪物2",
+      "description_en": "Releases this day: 13Z: The Zodiac Trials, Nezori, Nubby's Number Factory, Outbreak Z, Paddle Trouble, Spellwire, Sturmjäger, Terranigma, Time Commando, Untangle The Internet, Game of Rebirth, Game console:900223927, BreathBound, Bunny Pit Stop: Vegas Rush, Nubby's Number Factory, Seres Universalis:Three Kingdoms, Sovereign Tower, Mourning Tide, Needle In A Haystack Simulator, Tiny Harbor, Crafty Survivors, Deck of Robin Hood, Game console:900222202, Remnants of R'lyeh, Time Commando, Game console:900225239, Game pc:4382480 (Early Access), Cataclysm Era (Early Access), Fischer's Fishing Journey, Moko Island: The Last Rally, Watermelon, Danganronpa 2x2, Game console:900220900, Danganronpa 2x2 Digital Deluxe App, Sturmjäger, Game console:900218587, Mage & Monsters II.",
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
-        "游戏数量": "36",
-        "发售游戏": "13Z: 生肖试炼、Nezori、NNF、Outbreak Z、Paddle Trouble、Spellwire、Sturmjäger、Terranigma、Time Commando、Untangle The Internet、主神的游戏 Game of Rebirth、主神的游戏 Game of Rebirth、僵尸驾到 BreathBound、兔子维修站：维加斯狂飙、努比的数字工厂、华夏风云：三国、君王之塔、大海捞针模拟器、小小港湾、手艺人幸存者、打牌地牢、打牌地牢、拉莱耶的重生、时空游侠、暗影帮派：零、灵劫变（抢先体验）、灾变时代（抢先体验）、猫猫钓游记、莫科岛：最后的回合、西瓜、超级枪弹辩驳２×２、超级枪弹辩驳２×２、超级枪弹辩驳２×２ 数字豪华版应用程序、风暴猎人、魔法世界、魔法师与怪物2",
+        "游戏数量": "37",
+        "发售游戏": "13Z: 生肖试炼、Nezori、NNF、Outbreak Z、Paddle Trouble、Spellwire、Sturmjäger、Terranigma、Time Commando、Untangle The Internet、主神的游戏 Game of Rebirth、主神的游戏 Game of Rebirth、僵尸驾到 BreathBound、兔子维修站：维加斯狂飙、努比的数字工厂、华夏风云：三国、君王之塔、哀悼潮汐、大海捞针模拟器、小小港湾、手艺人幸存者、打牌地牢、打牌地牢、拉莱耶的重生、时空游侠、暗影帮派：零、灵劫变（抢先体验）、灾变时代（抢先体验）、猫猫钓游记、莫科岛：最后的回合、西瓜、超级枪弹辩驳２×２、超级枪弹辩驳２×２、超级枪弹辩驳２×２ 数字豪华版应用程序、风暴猎人、魔法世界、魔法师与怪物2",
         "平台": "PC / Switch / Xbox",
         "数据来源": "小黑盒",
         "来源链接": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799856000&filter_hot=hot&filter_platform=pc\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799856000&filter_hot=all&filter_platform=switch\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799856000&filter_hot=all&filter_platform=xbox"
       },
       "details_en": {
-        "Game count": "36",
-        "Games": "13Z: The Zodiac Trials, Nezori, Nubby's Number Factory, Outbreak Z, Paddle Trouble, Spellwire, Sturmjäger, Terranigma, Time Commando, Untangle The Internet, Game of Rebirth, Game console:900223927, BreathBound, Bunny Pit Stop: Vegas Rush, Nubby's Number Factory, Seres Universalis:Three Kingdoms, Sovereign Tower, Needle In A Haystack Simulator, Tiny Harbor, Crafty Survivors, Deck of Robin Hood, Game console:900222202, Remnants of R'lyeh, Time Commando, Game console:900225239, Game pc:4382480 (Early Access), Cataclysm Era (Early Access), Fischer's Fishing Journey, Moko Island: The Last Rally, Watermelon, Danganronpa 2x2, Game console:900220900, Danganronpa 2x2 Digital Deluxe App, Sturmjäger, Game console:900218587, Mage & Monsters II",
+        "Game count": "37",
+        "Games": "13Z: The Zodiac Trials, Nezori, Nubby's Number Factory, Outbreak Z, Paddle Trouble, Spellwire, Sturmjäger, Terranigma, Time Commando, Untangle The Internet, Game of Rebirth, Game console:900223927, BreathBound, Bunny Pit Stop: Vegas Rush, Nubby's Number Factory, Seres Universalis:Three Kingdoms, Sovereign Tower, Mourning Tide, Needle In A Haystack Simulator, Tiny Harbor, Crafty Survivors, Deck of Robin Hood, Game console:900222202, Remnants of R'lyeh, Time Commando, Game console:900225239, Game pc:4382480 (Early Access), Cataclysm Era (Early Access), Fischer's Fishing Journey, Moko Island: The Last Rally, Watermelon, Danganronpa 2x2, Game console:900220900, Danganronpa 2x2 Digital Deluxe App, Sturmjäger, Game console:900218587, Mage & Monsters II",
         "Platforms": "PC / Switch / Xbox",
         "Data source": "Heybox",
         "Source links": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799856000&filter_hot=hot&filter_platform=pc\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799856000&filter_hot=all&filter_platform=switch\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799856000&filter_hot=all&filter_platform=xbox"
@@ -15154,7 +15169,7 @@
           "store_url": "https://store.steampowered.com/app/5000870/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799856000&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "兔子维修站：维加斯狂飙",
@@ -15211,6 +15226,19 @@
           "release_kind": "unknown"
         },
         {
+          "title": "哀悼潮汐",
+          "platforms": [
+            "Xbox"
+          ],
+          "provider": "heybox",
+          "provider_id": "console:900225127",
+          "title_en": "Mourning Tide",
+          "title_zh": "哀悼潮汐",
+          "store_url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900225127&game_type=console",
+          "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799856000&filter_hot=all&filter_platform=xbox",
+          "release_kind": "unknown"
+        },
+        {
           "title": "大海捞针模拟器",
           "platforms": [
             "PC"
@@ -15223,7 +15251,7 @@
           "store_url": "https://store.steampowered.com/app/5159870/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799856000&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "小小港湾",
@@ -15328,7 +15356,7 @@
           "store_url": "https://store.steampowered.com/app/4382480/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799856000&filter_hot=hot&filter_platform=pc",
           "release_kind": "early-access",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "灾变时代",
@@ -15343,7 +15371,7 @@
           "store_url": "https://store.steampowered.com/app/2265170/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799856000&filter_hot=hot&filter_platform=pc",
           "release_kind": "early-access",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "猫猫钓游记",
@@ -15475,7 +15503,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "12",
@@ -15516,7 +15544,7 @@
           "store_url": "https://store.steampowered.com/app/4364270/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799942400&filter_hot=hot&filter_platform=pc",
           "release_kind": "early-access",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "HELLMART",
@@ -15662,7 +15690,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/3082660/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -15691,7 +15719,7 @@
           "store_url": "https://store.steampowered.com/app/3082660/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800028800&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         }
       ]
     },
@@ -15701,42 +15729,30 @@
       "year": 2027,
       "timezone": "Asia/Shanghai",
       "time_kind": "date",
-      "name": "Gospodar's Tales 等 5 款发售",
-      "name_en": "Gospodar's Tales + 4 more releases",
-      "description": "当天发售：Gospodar's Tales、地狱铸造 Hellforged（抢先体验）、崛起力量: 沃尼米尔、崛起力量：沃尼米尔、血色鹿影",
-      "description_en": "Releases this day: Gospodar's Tales, Hellforged (Early Access), Arisen Force: Vonimir, Game console:900222630, Game console:900222710.",
+      "name": "地狱铸造 Hellforged（抢先体验） 等 4 款发售",
+      "name_en": "Hellforged (Early Access) + 3 more releases",
+      "description": "当天发售：地狱铸造 Hellforged（抢先体验）、崛起力量: 沃尼米尔、崛起力量：沃尼米尔、血色鹿影",
+      "description_en": "Releases this day: Hellforged (Early Access), Arisen Force: Vonimir, Game console:900222630, Game console:900222710.",
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
-        "游戏数量": "5",
-        "发售游戏": "Gospodar's Tales、地狱铸造 Hellforged（抢先体验）、崛起力量: 沃尼米尔、崛起力量：沃尼米尔、血色鹿影",
+        "游戏数量": "4",
+        "发售游戏": "地狱铸造 Hellforged（抢先体验）、崛起力量: 沃尼米尔、崛起力量：沃尼米尔、血色鹿影",
         "平台": "PC / PlayStation",
         "数据来源": "小黑盒",
-        "来源链接": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800201600&filter_hot=all&filter_platform=ps4\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800201600&filter_hot=hot&filter_platform=pc"
+        "来源链接": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800201600&filter_hot=hot&filter_platform=pc\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800201600&filter_hot=all&filter_platform=ps4"
       },
       "details_en": {
-        "Game count": "5",
-        "Games": "Gospodar's Tales, Hellforged (Early Access), Arisen Force: Vonimir, Game console:900222630, Game console:900222710",
+        "Game count": "4",
+        "Games": "Hellforged (Early Access), Arisen Force: Vonimir, Game console:900222630, Game console:900222710",
         "Platforms": "PC / PlayStation",
         "Data source": "Heybox",
-        "Source links": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800201600&filter_hot=all&filter_platform=ps4\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800201600&filter_hot=hot&filter_platform=pc"
+        "Source links": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800201600&filter_hot=hot&filter_platform=pc\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800201600&filter_hot=all&filter_platform=ps4"
       },
       "games": [
-        {
-          "title": "Gospodar's Tales",
-          "platforms": [
-            "PlayStation"
-          ],
-          "provider": "heybox",
-          "provider_id": "console:900223829",
-          "title_en": "Gospodar's Tales",
-          "store_url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900223829&game_type=console",
-          "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800201600&filter_hot=all&filter_platform=ps4",
-          "release_kind": "unknown"
-        },
         {
           "title": "地狱铸造 Hellforged",
           "platforms": [
@@ -15806,7 +15822,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "14",
@@ -15950,7 +15966,7 @@
           "store_url": "https://store.steampowered.com/app/2744160/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800288000&filter_hot=hot&filter_platform=pc",
           "release_kind": "early-access",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "沉默大陆",
@@ -15993,7 +16009,7 @@
           "store_url": "https://store.steampowered.com/app/3581910/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800288000&filter_hot=hot&filter_platform=pc",
           "release_kind": "early-access",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "血色鹿影",
@@ -16022,7 +16038,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "11",
@@ -16140,7 +16156,7 @@
           "store_url": "https://store.steampowered.com/app/3956640/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800374400&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "尼特罗小子",
@@ -16200,7 +16216,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "30",
@@ -16277,7 +16293,7 @@
           "store_url": "https://store.steampowered.com/app/5072600/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800460800&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "Find My Frogs: Branches",
@@ -16545,7 +16561,7 @@
           "store_url": "https://store.steampowered.com/app/3253930/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800460800&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "诡域深行",
@@ -16617,7 +16633,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "13",
@@ -16779,7 +16795,7 @@
           "store_url": "https://store.steampowered.com/app/4395460/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800547200&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "莱露",
@@ -16809,7 +16825,7 @@
           "store_url": "https://store.steampowered.com/app/2837690/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800547200&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         }
       ]
     },
@@ -16826,7 +16842,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -16869,7 +16885,7 @@
           "store_url": "https://store.steampowered.com/app/5501560/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800633600&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         }
       ]
     },
@@ -16886,7 +16902,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -16947,7 +16963,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "8",
@@ -17037,7 +17053,7 @@
           "store_url": "https://store.steampowered.com/app/3530630/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800892800&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "废村少女 ～魅惑迷离的笼之乡～",
@@ -17084,7 +17100,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "5",
@@ -17181,7 +17197,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "37",
@@ -17310,7 +17326,7 @@
           "store_url": "https://store.steampowered.com/app/4555210/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1801065600&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "ONI II 隐忍传说",
@@ -17619,7 +17635,7 @@
           "store_url": "https://store.steampowered.com/app/3738890/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1801065600&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "萌卡收纳师",
@@ -17686,7 +17702,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "5",
@@ -17773,7 +17789,7 @@
           "store_url": "https://store.steampowered.com/app/4402330/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1801152000&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         }
       ]
     },
@@ -17790,7 +17806,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "5",
@@ -17890,7 +17906,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "5",
@@ -17934,7 +17950,7 @@
           "store_url": "https://store.steampowered.com/app/3065710/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1801497600&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "洪荒之刷宝成圣",
@@ -17993,7 +18009,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "6",
@@ -18105,7 +18121,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "7",
@@ -18224,7 +18240,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "7",
@@ -18323,7 +18339,7 @@
           "store_url": "https://store.steampowered.com/app/4253770/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1801756800&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "蚁巢：荒野帝国",
@@ -18355,7 +18371,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/4430020/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -18401,7 +18417,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/2849490/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -18448,7 +18464,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/2409660/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -18495,7 +18511,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/5523250/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -18524,7 +18540,7 @@
           "store_url": "https://store.steampowered.com/app/5523250/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1802188800&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         }
       ]
     },
@@ -18541,7 +18557,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "9",
@@ -18682,30 +18698,42 @@
       "year": 2027,
       "timezone": "Asia/Shanghai",
       "time_kind": "date",
-      "name": "古墓丽影：亚特兰蒂斯遗迹 等 2 款发售",
-      "name_en": "Game console:900208907 + 1 more releases",
-      "description": "当天发售：古墓丽影：亚特兰蒂斯遗迹、古墓丽影：亚特兰蒂斯遗迹",
-      "description_en": "Releases this day: Game console:900208907, Game console:900215841.",
+      "name": "Gospodar's Tales 等 3 款发售",
+      "name_en": "Gospodar's Tales + 2 more releases",
+      "description": "当天发售：Gospodar's Tales、古墓丽影：亚特兰蒂斯遗迹、古墓丽影：亚特兰蒂斯遗迹",
+      "description_en": "Releases this day: Gospodar's Tales, Game console:900208907, Game console:900215841.",
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
-        "游戏数量": "2",
-        "发售游戏": "古墓丽影：亚特兰蒂斯遗迹、古墓丽影：亚特兰蒂斯遗迹",
+        "游戏数量": "3",
+        "发售游戏": "Gospodar's Tales、古墓丽影：亚特兰蒂斯遗迹、古墓丽影：亚特兰蒂斯遗迹",
         "平台": "PlayStation / Xbox",
         "数据来源": "小黑盒",
-        "来源链接": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1802361600&filter_hot=all&filter_platform=xbox\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1802361600&filter_hot=all&filter_platform=ps4"
+        "来源链接": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1802361600&filter_hot=all&filter_platform=ps4\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1802361600&filter_hot=all&filter_platform=xbox"
       },
       "details_en": {
-        "Game count": "2",
-        "Games": "Game console:900208907, Game console:900215841",
+        "Game count": "3",
+        "Games": "Gospodar's Tales, Game console:900208907, Game console:900215841",
         "Platforms": "PlayStation / Xbox",
         "Data source": "Heybox",
-        "Source links": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1802361600&filter_hot=all&filter_platform=xbox\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1802361600&filter_hot=all&filter_platform=ps4"
+        "Source links": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1802361600&filter_hot=all&filter_platform=ps4\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1802361600&filter_hot=all&filter_platform=xbox"
       },
       "games": [
+        {
+          "title": "Gospodar's Tales",
+          "platforms": [
+            "PlayStation"
+          ],
+          "provider": "heybox",
+          "provider_id": "console:900223829",
+          "title_en": "Gospodar's Tales",
+          "store_url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900223829&game_type=console",
+          "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1802361600&filter_hot=all&filter_platform=ps4",
+          "release_kind": "unknown"
+        },
         {
           "title": "古墓丽影：亚特兰蒂斯遗迹",
           "platforms": [
@@ -18745,7 +18773,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/3558670/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -18792,7 +18820,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -18848,7 +18876,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "4",
@@ -18890,7 +18918,7 @@
           "store_url": "https://store.steampowered.com/app/2168390/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1802707200&filter_hot=hot&filter_platform=pc",
           "release_kind": "early-access",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "浪漫沙加3 错综宿命",
@@ -18934,7 +18962,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "5",
@@ -19033,7 +19061,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "4",
@@ -19117,7 +19145,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -19175,7 +19203,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -19232,7 +19260,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "4",
@@ -19315,7 +19343,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "6",
@@ -19351,12 +19379,12 @@
           ],
           "provider": "heybox",
           "provider_id": "pc:2513270",
+          "title_en": "UvsU: You vs You",
           "title_zh": "UvsU：你对抗你",
           "steam_appid": "2513270",
           "store_url": "https://store.steampowered.com/app/2513270/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1803484800&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "title_en": "UvsU: You vs You",
           "steam_checked_at": "2026-12-28"
         },
         {
@@ -19426,7 +19454,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/5105050/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -19456,7 +19484,7 @@
           "store_url": "https://store.steampowered.com/app/5105050/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1803571200&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         }
       ]
     },
@@ -19473,7 +19501,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -19531,7 +19559,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "12",
@@ -19724,7 +19752,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -19754,7 +19782,7 @@
           "store_url": "https://store.steampowered.com/app/3802140/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1804176000&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "GUNDAM 异轨征途",
@@ -19786,7 +19814,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -19843,7 +19871,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -19902,7 +19930,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "3",
@@ -19977,7 +20005,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "6",
@@ -20085,7 +20113,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "6",
@@ -20170,7 +20198,7 @@
           "store_url": "https://store.steampowered.com/app/2917940/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1804780800&filter_hot=hot&filter_platform=pc",
           "release_kind": "early-access",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "精准弹道：模拟器",
@@ -20202,7 +20230,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/2581850/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -20232,7 +20260,7 @@
           "store_url": "https://store.steampowered.com/app/2581850/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1805126400&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         }
       ]
     },
@@ -20249,7 +20277,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -20305,7 +20333,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "3",
@@ -20378,7 +20406,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900225199&game_type=console",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -20422,7 +20450,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "3",
@@ -20496,7 +20524,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -20555,7 +20583,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/3699910/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -20585,7 +20613,7 @@
           "store_url": "https://store.steampowered.com/app/3699910/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1806422400&filter_hot=hot&filter_platform=pc",
           "release_kind": "early-access",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         }
       ]
     },
@@ -20602,7 +20630,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900224371&game_type=console",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -20646,7 +20674,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -20705,7 +20733,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/3211720/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -20735,7 +20763,7 @@
           "store_url": "https://store.steampowered.com/app/3211720/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1806681600&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         }
       ]
     },
@@ -20752,7 +20780,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/1602300/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -20799,7 +20827,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900223564&game_type=console",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -20843,7 +20871,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "4",
@@ -20929,7 +20957,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/3600740/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -20976,7 +21004,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/2153760/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21023,7 +21051,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/4113000/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21065,11 +21093,11 @@
       "name": "ROCKMAN: Dual Override 等 3 款发售",
       "name_en": "Mega Man: Dual Override + 2 more releases",
       "description": "当天发售：ROCKMAN: Dual Override、ROCKMAN: Dual Override、魔筑时光",
-      "description_en": "Releases this day: Mega Man: Dual Override, ROCKMAN: Dual Override, Design and Conjure.",
+      "description_en": "Releases this day: Mega Man: Dual Override, Mega Man: Dual Override, Design and Conjure.",
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "3",
@@ -21080,7 +21108,7 @@
       },
       "details_en": {
         "Game count": "3",
-        "Games": "Mega Man: Dual Override, ROCKMAN: Dual Override, Design and Conjure",
+        "Games": "Mega Man: Dual Override, Mega Man: Dual Override, Design and Conjure",
         "Platforms": "PC / Switch",
         "Data source": "Heybox",
         "Source links": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1808409600&filter_hot=all&filter_platform=switch\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1808409600&filter_hot=hot&filter_platform=pc"
@@ -21105,12 +21133,12 @@
           ],
           "provider": "heybox",
           "provider_id": "pc:4223290",
-          "title_en": "ROCKMAN: Dual Override",
+          "title_en": "Mega Man: Dual Override",
           "steam_appid": "4223290",
           "store_url": "https://store.steampowered.com/app/4223290/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1808409600&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "魔筑时光",
@@ -21142,7 +21170,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900223565&game_type=console",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21186,7 +21214,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -21245,7 +21273,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -21275,7 +21303,7 @@
           "store_url": "https://store.steampowered.com/app/4266320/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1808841600&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "小马岛2：熊猫马戏团",
@@ -21307,7 +21335,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900223561&game_type=console",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21351,7 +21379,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900199547&game_type=pc",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21395,7 +21423,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/3233860/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21442,7 +21470,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "3",
@@ -21484,7 +21512,7 @@
           "store_url": "https://store.steampowered.com/app/4900380/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1810137600&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "我想成为影之强者！Phantom Echoes",
@@ -21514,7 +21542,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900220101&game_type=console",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21558,7 +21586,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900219901&game_type=console",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21602,7 +21630,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900219263&game_type=console",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21646,7 +21674,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "2",
@@ -21676,7 +21704,7 @@
           "store_url": "https://store.steampowered.com/app/4454130/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1811433600&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         },
         {
           "title": "喋血复仇2",
@@ -21691,7 +21719,7 @@
           "store_url": "https://store.steampowered.com/app/2411680/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1811433600&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         }
       ]
     },
@@ -21708,7 +21736,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900221240&game_type=console",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21753,7 +21781,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/2573060/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21799,7 +21827,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/4107780/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21846,7 +21874,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/4045720/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21875,7 +21903,7 @@
           "store_url": "https://store.steampowered.com/app/4045720/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1814371200&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "steam_checked_at": "2026-12-22"
+          "steam_checked_at": "2026-12-29"
         }
       ]
     },
@@ -21892,7 +21920,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/3254990/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21938,7 +21966,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://store.steampowered.com/app/1687540/",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
@@ -21985,7 +22013,7 @@
       "type": "event",
       "status": "planned",
       "url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900220863&game_type=console",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
         "游戏数量": "1",
