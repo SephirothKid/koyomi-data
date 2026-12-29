@@ -13431,25 +13431,25 @@
       "year": 2026,
       "timezone": "Asia/Shanghai",
       "time_kind": "date",
-      "name": "Overhours 等 2 款发售",
-      "name_en": "Overhours + 1 more releases",
-      "description": "当天发售：Overhours、幽灵守护者",
-      "description_en": "Releases this day: Overhours, Ghost Keeper.",
+      "name": "Overhours 等 3 款发售",
+      "name_en": "Overhours + 2 more releases",
+      "description": "当天发售：Overhours、哀悼潮汐、幽灵守护者",
+      "description_en": "Releases this day: Overhours, Mourning Tide, Ghost Keeper.",
       "type": "event",
       "status": "active",
       "url": "https://www.xiaoheihe.cn/",
       "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
-        "游戏数量": "2",
-        "发售游戏": "Overhours、幽灵守护者",
+        "游戏数量": "3",
+        "发售游戏": "Overhours、哀悼潮汐、幽灵守护者",
         "平台": "Xbox",
         "数据来源": "小黑盒",
         "来源链接": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798473600&filter_hot=all&filter_platform=xbox"
       },
       "details_en": {
-        "Game count": "2",
-        "Games": "Overhours, Ghost Keeper",
+        "Game count": "3",
+        "Games": "Overhours, Mourning Tide, Ghost Keeper",
         "Platforms": "Xbox",
         "Data source": "Heybox",
         "Source links": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798473600&filter_hot=all&filter_platform=xbox"
@@ -13464,6 +13464,19 @@
           "provider_id": "console:900225231",
           "title_en": "Overhours",
           "store_url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900225231&game_type=console",
+          "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798473600&filter_hot=all&filter_platform=xbox",
+          "release_kind": "unknown"
+        },
+        {
+          "title": "哀悼潮汐",
+          "platforms": [
+            "Xbox"
+          ],
+          "provider": "heybox",
+          "provider_id": "console:900225127",
+          "title_en": "Mourning Tide",
+          "title_zh": "哀悼潮汐",
+          "store_url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900225127&game_type=console",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1798473600&filter_hot=all&filter_platform=xbox",
           "release_kind": "unknown"
         },
@@ -13821,12 +13834,12 @@
           ],
           "provider": "heybox",
           "provider_id": "pc:3374060",
+          "title_en": "Ruins of The Titan",
           "title_zh": "巨神的遗址",
           "steam_appid": "3374060",
           "store_url": "https://store.steampowered.com/app/3374060/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799078400&filter_hot=hot&filter_platform=pc",
           "release_kind": "full-release",
-          "title_en": "Ruins of The Titan",
           "steam_checked_at": "2026-12-29"
         },
         {
@@ -14982,8 +14995,8 @@
       "time_kind": "date",
       "name": "13Z: 生肖试炼 等 37 款发售",
       "name_en": "13Z: The Zodiac Trials + 36 more releases",
-      "description": "当天发售：13Z: 生肖试炼、Nezori、NNF、Outbreak Z、Paddle Trouble、Spellwire、Sturmjäger、Terranigma、Time Commando、Untangle The Internet、主神的游戏 Game of Rebirth、主神的游戏 Game of Rebirth、僵尸驾到 BreathBound、兔子维修站：维加斯狂飙、努比的数字工厂、华夏风云：三国、君王之塔、哀悼潮汐、大海捞针模拟器、小小港湾、手艺人幸存者、打牌地牢、打牌地牢、拉莱耶的重生、时空游侠、暗影帮派：零、灵劫变（抢先体验）、灾变时代（抢先体验）、猫猫钓游记、莫科岛：最后的回合、西瓜、超级枪弹辩驳２×２、超级枪弹辩驳２×２、超级枪弹辩驳２×２ 数字豪华版应用程序、风暴猎人、魔法世界、魔法师与怪物2",
-      "description_en": "Releases this day: 13Z: The Zodiac Trials, Nezori, Nubby's Number Factory, Outbreak Z, Paddle Trouble, Spellwire, Sturmjäger, Terranigma, Time Commando, Untangle The Internet, Game of Rebirth, Game console:900223927, BreathBound, Bunny Pit Stop: Vegas Rush, Nubby's Number Factory, Seres Universalis:Three Kingdoms, Sovereign Tower, Mourning Tide, Needle In A Haystack Simulator, Tiny Harbor, Crafty Survivors, Deck of Robin Hood, Game console:900222202, Remnants of R'lyeh, Time Commando, Game console:900225239, Game pc:4382480 (Early Access), Cataclysm Era (Early Access), Fischer's Fishing Journey, Moko Island: The Last Rally, Watermelon, Danganronpa 2x2, Game console:900220900, Danganronpa 2x2 Digital Deluxe App, Sturmjäger, Game console:900218587, Mage & Monsters II.",
+      "description": "当天发售：13Z: 生肖试炼、Nezori、NNF、Outbreak Z、Paddle Trouble、Spellwire、Sturmjäger、Terranigma、Time Commando、Untangle The Internet、主神的游戏 Game of Rebirth、主神的游戏 Game of Rebirth、僵尸驾到 BreathBound、兔子维修站：维加斯狂飙、努比的数字工厂、华夏风云：三国、君王之塔、大海捞针模拟器、小小港湾、手艺人幸存者、打牌地牢、打牌地牢、拉莱耶的重生、时空游侠、暗影帮派：零、灵劫变（抢先体验）、灾变时代（抢先体验）、猫猫钓游记、莫科岛：最后的回合、西瓜、超级枪弹辩驳２×２、超级枪弹辩驳２×２、超级枪弹辩驳２×２ 数字豪华版应用程序、键盘农场、风暴猎人、魔法世界、魔法师与怪物2",
+      "description_en": "Releases this day: 13Z: The Zodiac Trials, Nezori, Nubby's Number Factory, Outbreak Z, Paddle Trouble, Spellwire, Sturmjäger, Terranigma, Time Commando, Untangle The Internet, Game of Rebirth, Game console:900223927, BreathBound, Bunny Pit Stop: Vegas Rush, Nubby's Number Factory, Seres Universalis:Three Kingdoms, Sovereign Tower, Needle In A Haystack Simulator, Tiny Harbor, Crafty Survivors, Deck of Robin Hood, Game console:900222202, Remnants of R'lyeh, Time Commando, Game console:900225239, Game pc:4382480 (Early Access), Cataclysm Era (Early Access), Fischer's Fishing Journey, Moko Island: The Last Rally, Watermelon, Danganronpa 2x2, Game console:900220900, Danganronpa 2x2 Digital Deluxe App, Game pc:4364880, Sturmjäger, Game console:900218587, Mage & Monsters II.",
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
@@ -14991,14 +15004,14 @@
       "verified_by": "auto",
       "details": {
         "游戏数量": "37",
-        "发售游戏": "13Z: 生肖试炼、Nezori、NNF、Outbreak Z、Paddle Trouble、Spellwire、Sturmjäger、Terranigma、Time Commando、Untangle The Internet、主神的游戏 Game of Rebirth、主神的游戏 Game of Rebirth、僵尸驾到 BreathBound、兔子维修站：维加斯狂飙、努比的数字工厂、华夏风云：三国、君王之塔、哀悼潮汐、大海捞针模拟器、小小港湾、手艺人幸存者、打牌地牢、打牌地牢、拉莱耶的重生、时空游侠、暗影帮派：零、灵劫变（抢先体验）、灾变时代（抢先体验）、猫猫钓游记、莫科岛：最后的回合、西瓜、超级枪弹辩驳２×２、超级枪弹辩驳２×２、超级枪弹辩驳２×２ 数字豪华版应用程序、风暴猎人、魔法世界、魔法师与怪物2",
+        "发售游戏": "13Z: 生肖试炼、Nezori、NNF、Outbreak Z、Paddle Trouble、Spellwire、Sturmjäger、Terranigma、Time Commando、Untangle The Internet、主神的游戏 Game of Rebirth、主神的游戏 Game of Rebirth、僵尸驾到 BreathBound、兔子维修站：维加斯狂飙、努比的数字工厂、华夏风云：三国、君王之塔、大海捞针模拟器、小小港湾、手艺人幸存者、打牌地牢、打牌地牢、拉莱耶的重生、时空游侠、暗影帮派：零、灵劫变（抢先体验）、灾变时代（抢先体验）、猫猫钓游记、莫科岛：最后的回合、西瓜、超级枪弹辩驳２×２、超级枪弹辩驳２×２、超级枪弹辩驳２×２ 数字豪华版应用程序、键盘农场、风暴猎人、魔法世界、魔法师与怪物2",
         "平台": "PC / Switch / Xbox",
         "数据来源": "小黑盒",
         "来源链接": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799856000&filter_hot=hot&filter_platform=pc\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799856000&filter_hot=all&filter_platform=switch\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799856000&filter_hot=all&filter_platform=xbox"
       },
       "details_en": {
         "Game count": "37",
-        "Games": "13Z: The Zodiac Trials, Nezori, Nubby's Number Factory, Outbreak Z, Paddle Trouble, Spellwire, Sturmjäger, Terranigma, Time Commando, Untangle The Internet, Game of Rebirth, Game console:900223927, BreathBound, Bunny Pit Stop: Vegas Rush, Nubby's Number Factory, Seres Universalis:Three Kingdoms, Sovereign Tower, Mourning Tide, Needle In A Haystack Simulator, Tiny Harbor, Crafty Survivors, Deck of Robin Hood, Game console:900222202, Remnants of R'lyeh, Time Commando, Game console:900225239, Game pc:4382480 (Early Access), Cataclysm Era (Early Access), Fischer's Fishing Journey, Moko Island: The Last Rally, Watermelon, Danganronpa 2x2, Game console:900220900, Danganronpa 2x2 Digital Deluxe App, Sturmjäger, Game console:900218587, Mage & Monsters II",
+        "Games": "13Z: The Zodiac Trials, Nezori, Nubby's Number Factory, Outbreak Z, Paddle Trouble, Spellwire, Sturmjäger, Terranigma, Time Commando, Untangle The Internet, Game of Rebirth, Game console:900223927, BreathBound, Bunny Pit Stop: Vegas Rush, Nubby's Number Factory, Seres Universalis:Three Kingdoms, Sovereign Tower, Needle In A Haystack Simulator, Tiny Harbor, Crafty Survivors, Deck of Robin Hood, Game console:900222202, Remnants of R'lyeh, Time Commando, Game console:900225239, Game pc:4382480 (Early Access), Cataclysm Era (Early Access), Fischer's Fishing Journey, Moko Island: The Last Rally, Watermelon, Danganronpa 2x2, Game console:900220900, Danganronpa 2x2 Digital Deluxe App, Game pc:4364880, Sturmjäger, Game console:900218587, Mage & Monsters II",
         "Platforms": "PC / Switch / Xbox",
         "Data source": "Heybox",
         "Source links": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799856000&filter_hot=hot&filter_platform=pc\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799856000&filter_hot=all&filter_platform=switch\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799856000&filter_hot=all&filter_platform=xbox"
@@ -15226,19 +15239,6 @@
           "release_kind": "unknown"
         },
         {
-          "title": "哀悼潮汐",
-          "platforms": [
-            "Xbox"
-          ],
-          "provider": "heybox",
-          "provider_id": "console:900225127",
-          "title_en": "Mourning Tide",
-          "title_zh": "哀悼潮汐",
-          "store_url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900225127&game_type=console",
-          "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799856000&filter_hot=all&filter_platform=xbox",
-          "release_kind": "unknown"
-        },
-        {
           "title": "大海捞针模拟器",
           "platforms": [
             "PC"
@@ -15451,6 +15451,20 @@
           "release_kind": "unknown"
         },
         {
+          "title": "键盘农场",
+          "platforms": [
+            "PC"
+          ],
+          "provider": "heybox",
+          "provider_id": "pc:4364880",
+          "title_zh": "键盘农场",
+          "steam_appid": "4364880",
+          "store_url": "https://store.steampowered.com/app/4364880/",
+          "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799856000&filter_hot=hot&filter_platform=pc",
+          "release_kind": "full-release",
+          "steam_checked_at": "2026-12-29"
+        },
+        {
           "title": "风暴猎人",
           "platforms": [
             "Switch"
@@ -15496,25 +15510,25 @@
       "year": 2027,
       "timezone": "Asia/Shanghai",
       "time_kind": "date",
-      "name": "Bring It 等 12 款发售",
-      "name_en": "Bring It + 11 more releases",
-      "description": "当天发售：Bring It、CardForge（抢先体验）、HELLMART、Instant Farmer、Soulburst Survivors: Slayer of the Demons、健身拳击\n刀剑乱舞 -出阵！锻炼本丸-、坦克狂途 TankRat、异于天堂、无限大、泰坦之旅2、生物机械地狱、霓虹深处",
-      "description_en": "Releases this day: Bring It, CardForge (Early Access), HELLMART, Instant Farmer, Soulburst Survivors: Slayer of the Demons, Game console:900219239, TankRat, STRANGER THAN HEAVEN, Game console:900222876, Titan Quest II, Biomech Hell, Neon Depth.",
+      "name": "Bring It 等 13 款发售",
+      "name_en": "Bring It + 12 more releases",
+      "description": "当天发售：Bring It、CardForge（抢先体验）、HELLMART、Instant Farmer、OctaRace、Soulburst Survivors: Slayer of the Demons、健身拳击\n刀剑乱舞 -出阵！锻炼本丸-、坦克狂途 TankRat、异于天堂、无限大、泰坦之旅2、生物机械地狱、霓虹深处",
+      "description_en": "Releases this day: Bring It, CardForge (Early Access), HELLMART, Instant Farmer, OctaRace, Soulburst Survivors: Slayer of the Demons, Game console:900219239, TankRat, STRANGER THAN HEAVEN, Game console:900222876, Titan Quest II, Biomech Hell, Neon Depth.",
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
       "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
-        "游戏数量": "12",
-        "发售游戏": "Bring It、CardForge（抢先体验）、HELLMART、Instant Farmer、Soulburst Survivors: Slayer of the Demons、健身拳击\n刀剑乱舞 -出阵！锻炼本丸-、坦克狂途 TankRat、异于天堂、无限大、泰坦之旅2、生物机械地狱、霓虹深处",
+        "游戏数量": "13",
+        "发售游戏": "Bring It、CardForge（抢先体验）、HELLMART、Instant Farmer、OctaRace、Soulburst Survivors: Slayer of the Demons、健身拳击\n刀剑乱舞 -出阵！锻炼本丸-、坦克狂途 TankRat、异于天堂、无限大、泰坦之旅2、生物机械地狱、霓虹深处",
         "平台": "PC / PlayStation / Switch / Xbox",
         "数据来源": "小黑盒",
         "来源链接": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799942400&filter_hot=all&filter_platform=ps4\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799942400&filter_hot=hot&filter_platform=pc\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799942400&filter_hot=all&filter_platform=xbox\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799942400&filter_hot=all&filter_platform=switch"
       },
       "details_en": {
-        "Game count": "12",
-        "Games": "Bring It, CardForge (Early Access), HELLMART, Instant Farmer, Soulburst Survivors: Slayer of the Demons, Game console:900219239, TankRat, STRANGER THAN HEAVEN, Game console:900222876, Titan Quest II, Biomech Hell, Neon Depth",
+        "Game count": "13",
+        "Games": "Bring It, CardForge (Early Access), HELLMART, Instant Farmer, OctaRace, Soulburst Survivors: Slayer of the Demons, Game console:900219239, TankRat, STRANGER THAN HEAVEN, Game console:900222876, Titan Quest II, Biomech Hell, Neon Depth",
         "Platforms": "PC / PlayStation / Switch / Xbox",
         "Data source": "Heybox",
         "Source links": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799942400&filter_hot=all&filter_platform=ps4\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799942400&filter_hot=hot&filter_platform=pc\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799942400&filter_hot=all&filter_platform=xbox\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799942400&filter_hot=all&filter_platform=switch"
@@ -15568,6 +15582,18 @@
           "title_en": "Instant Farmer",
           "store_url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900225071&game_type=console",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799942400&filter_hot=all&filter_platform=xbox",
+          "release_kind": "unknown"
+        },
+        {
+          "title": "OctaRace",
+          "platforms": [
+            "Switch"
+          ],
+          "provider": "heybox",
+          "provider_id": "console:900225350",
+          "title_en": "OctaRace",
+          "store_url": "https://api.xiaoheihe.cn/game/share_game_detail?appid=900225350&game_type=console",
+          "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799942400&filter_hot=all&filter_platform=switch",
           "release_kind": "unknown"
         },
         {
@@ -19253,30 +19279,44 @@
       "year": 2027,
       "timezone": "Asia/Shanghai",
       "time_kind": "date",
-      "name": "STARFALL™: HEARTS BEFORE WAR 等 4 款发售",
-      "name_en": "STARFALL™: HEARTS BEFORE WAR + 3 more releases",
-      "description": "当天发售：STARFALL™: HEARTS BEFORE WAR、The Detectorist Guild、卡莉亚的炼金工房 ～夜之王国与追忆之道标～、神鬼寓言",
-      "description_en": "Releases this day: STARFALL™: HEARTS BEFORE WAR, The Detectorist Guild, Game console:900221720, Fable.",
+      "name": "ARIA BLUE I. NATSUOTO 等 5 款发售",
+      "name_en": "ARIA BLUE I. NATSUOTO + 4 more releases",
+      "description": "当天发售：ARIA BLUE I. NATSUOTO、STARFALL™: HEARTS BEFORE WAR、The Detectorist Guild、卡莉亚的炼金工房 ～夜之王国与追忆之道标～、神鬼寓言",
+      "description_en": "Releases this day: ARIA BLUE I. NATSUOTO, STARFALL™: HEARTS BEFORE WAR, The Detectorist Guild, Game console:900221720, Fable.",
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
       "last_verified": "2026-12-29",
       "verified_by": "auto",
       "details": {
-        "游戏数量": "4",
-        "发售游戏": "STARFALL™: HEARTS BEFORE WAR、The Detectorist Guild、卡莉亚的炼金工房 ～夜之王国与追忆之道标～、神鬼寓言",
+        "游戏数量": "5",
+        "发售游戏": "ARIA BLUE I. NATSUOTO、STARFALL™: HEARTS BEFORE WAR、The Detectorist Guild、卡莉亚的炼金工房 ～夜之王国与追忆之道标～、神鬼寓言",
         "平台": "PC / PlayStation",
         "数据来源": "小黑盒",
-        "来源链接": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1803398400&filter_hot=all&filter_platform=ps4\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1803398400&filter_hot=hot&filter_platform=pc"
+        "来源链接": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1803398400&filter_hot=hot&filter_platform=pc\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1803398400&filter_hot=all&filter_platform=ps4"
       },
       "details_en": {
-        "Game count": "4",
-        "Games": "STARFALL™: HEARTS BEFORE WAR, The Detectorist Guild, Game console:900221720, Fable",
+        "Game count": "5",
+        "Games": "ARIA BLUE I. NATSUOTO, STARFALL™: HEARTS BEFORE WAR, The Detectorist Guild, Game console:900221720, Fable",
         "Platforms": "PC / PlayStation",
         "Data source": "Heybox",
-        "Source links": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1803398400&filter_hot=all&filter_platform=ps4\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1803398400&filter_hot=hot&filter_platform=pc"
+        "Source links": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1803398400&filter_hot=hot&filter_platform=pc\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1803398400&filter_hot=all&filter_platform=ps4"
       },
       "games": [
+        {
+          "title": "ARIA BLUE I. NATSUOTO",
+          "platforms": [
+            "PC"
+          ],
+          "provider": "heybox",
+          "provider_id": "pc:5206840",
+          "title_en": "ARIA BLUE I. NATSUOTO",
+          "steam_appid": "5206840",
+          "store_url": "https://store.steampowered.com/app/5206840/",
+          "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1803398400&filter_hot=hot&filter_platform=pc",
+          "release_kind": "full-release",
+          "steam_checked_at": "2026-12-29"
+        },
         {
           "title": "STARFALL™: HEARTS BEFORE WAR",
           "platforms": [
@@ -21093,7 +21133,7 @@
       "name": "ROCKMAN: Dual Override 等 3 款发售",
       "name_en": "Mega Man: Dual Override + 2 more releases",
       "description": "当天发售：ROCKMAN: Dual Override、ROCKMAN: Dual Override、魔筑时光",
-      "description_en": "Releases this day: Mega Man: Dual Override, Mega Man: Dual Override, Design and Conjure.",
+      "description_en": "Releases this day: Mega Man: Dual Override, ROCKMAN: Dual Override, Design and Conjure.",
       "type": "event",
       "status": "planned",
       "url": "https://www.xiaoheihe.cn/",
@@ -21108,7 +21148,7 @@
       },
       "details_en": {
         "Game count": "3",
-        "Games": "Mega Man: Dual Override, Mega Man: Dual Override, Design and Conjure",
+        "Games": "Mega Man: Dual Override, ROCKMAN: Dual Override, Design and Conjure",
         "Platforms": "PC / Switch",
         "Data source": "Heybox",
         "Source links": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1808409600&filter_hot=all&filter_platform=switch\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1808409600&filter_hot=hot&filter_platform=pc"
@@ -21133,7 +21173,7 @@
           ],
           "provider": "heybox",
           "provider_id": "pc:4223290",
-          "title_en": "Mega Man: Dual Override",
+          "title_en": "ROCKMAN: Dual Override",
           "steam_appid": "4223290",
           "store_url": "https://store.steampowered.com/app/4223290/",
           "source_url": "https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1808409600&filter_hot=hot&filter_platform=pc",
@@ -22045,5 +22085,5 @@
       ]
     }
   ],
-  "last_updated": "2026-12-28"
+  "last_updated": "2026-12-29"
 }
