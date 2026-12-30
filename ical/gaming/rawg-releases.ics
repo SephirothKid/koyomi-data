@@ -1243,40 +1243,42 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2026-12-31@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
-SUMMARY:Flavouride 等 10 款发售
+SUMMARY:Flavouride 等 11 款发售
 DESCRIPTION:当天发售：Flavouride、Flavouride、Flavouride、Reloadia
- n、SWAT Commander Simulator、Toy Machines: Playroom Rally、奥伦与水
- 晶洞窟、我们的大学：求学生涯（抢先体验）、挂机王
- 座、越界恋人!!\n\n当天发售：\n1. Flavouride (Xbox)\n2. Flavouri
- de (Xbox)\n3. Flavouride (Xbox)\n4. Reloadian (PlayStation)\n5. SWAT Comma
- nder Simulator (PlayStation)\n6. Toy Machines: Playroom Rally (Switch)\n7.
-  奥伦与水晶洞窟 (Switch)\n8. 我们的大学：求学生涯（抢
- 先体验） (PC)\n9. 挂机王座 (PC)\n10. 越界恋人!! (PC)\n\n游戏
- 数量: 10\n发售游戏: Flavouride、Flavouride、Flavouride、Reloadian
- 、SWAT Commander Simulator、Toy Machines: Playroom Rally、奥伦与水
- 晶洞窟、我们的大学：求学生涯（抢先体验）、挂机王
- 座、越界恋人!!\n平台: PC / PlayStation / Switch / Xbox\n数据来
- 源: 小黑盒\n来源链接: https://api.xiaoheihe.cn/game/release_calend
- ar/game_list/single_day?day_timestamp=1798646400&filter_hot=all&filter_pla
- tform=xbox\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/singl
- e_day?day_timestamp=1798646400&filter_hot=all&filter_platform=ps4\nhttps:/
- /api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp
- =1798646400&filter_hot=all&filter_platform=switch\nhttps://api.xiaoheihe.c
- n/game/release_calendar/game_list/single_day?day_timestamp=1798646400&filt
- er_hot=hot&filter_platform=pc\n\n来源: https://www.xiaoheihe.cn/
+ n、SWAT Commander Simulator、奥伦与水晶洞窟、我们的大学：
+ 求学生涯（抢先体验）、挂机王座、街机档案：功夫大
+ 君、街机档案2 功夫大君、越界恋人!!\n\n当天发售：\n1. F
+ lavouride (Xbox)\n2. Flavouride (Xbox)\n3. Flavouride (Xbox)\n4. Reloadian
+  (PlayStation)\n5. SWAT Commander Simulator (PlayStation)\n6. 奥伦与水
+ 晶洞窟 (Switch)\n7. 我们的大学：求学生涯（抢先体验） (P
+ C)\n8. 挂机王座 (PC)\n9. 街机档案：功夫大君 (Switch)\n10. 街
+ 机档案2 功夫大君 (Switch)\n11. 越界恋人!! (PC)\n\n游戏数量:
+  11\n发售游戏: Flavouride、Flavouride、Flavouride、Reloadian、SWAT
+  Commander Simulator、奥伦与水晶洞窟、我们的大学：求学生
+ 涯（抢先体验）、挂机王座、街机档案：功夫大君、街
+ 机档案2 功夫大君、越界恋人!!\n平台: PC / PlayStation / Switc
+ h / Xbox\n数据来源: 小黑盒\n来源链接: https://api.xiaoheihe.cn/
+ game/release_calendar/game_list/single_day?day_timestamp=1798646400&filter
+ _hot=all&filter_platform=xbox\nhttps://api.xiaoheihe.cn/game/release_calen
+ dar/game_list/single_day?day_timestamp=1798646400&filter_hot=all&filter_pl
+ atform=ps4\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/singl
+ e_day?day_timestamp=1798646400&filter_hot=all&filter_platform=switch\nhttp
+ s://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timest
+ amp=1798646400&filter_hot=hot&filter_platform=pc\n\n来源: https://www.xi
+ aoheihe.cn/
 CATEGORIES:游戏发售日历
 URL;VALUE=URI:https://www.xiaoheihe.cn/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-01-01@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -1295,9 +1297,29 @@ URL;VALUE=URI:https://www.xiaoheihe.cn/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:rawg-releases-rawg-releases-2027-01-04@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20261231T000000
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:Kitchen Wars 发售
+DESCRIPTION:当天发售：Kitchen Wars\n\n当天发售：\n1. Kitchen War
+ s (Xbox)\n\n游戏数量: 1\n发售游戏: Kitchen Wars\n平台: Xbox\n数
+ 据来源: 小黑盒\n来源链接: https://api.xiaoheihe.cn/game/release_
+ calendar/game_list/single_day?day_timestamp=1798992000&filter_hot=all&filt
+ er_platform=xbox\n\n来源: https://api.xiaoheihe.cn/game/share_game_detai
+ l?appid=900225374&game_type=console
+CATEGORIES:游戏发售日历
+URL;VALUE=URI:https://api.xiaoheihe.cn/game/share_game_detail?appid=900225
+ 374&game_type=console
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-01-05@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -1323,7 +1345,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-01-06@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -1349,7 +1371,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-01-07@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -1399,7 +1421,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-01-08@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -1435,7 +1457,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-01-09@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -1455,7 +1477,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-01-10@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -1474,7 +1496,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-01-11@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -1495,7 +1517,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-01-12@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -1525,7 +1547,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-01-13@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -1564,7 +1586,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-01-14@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -1621,36 +1643,37 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-01-15@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
-SUMMARY:Bring It 等 13 款发售
-DESCRIPTION:当天发售：Bring It、CardForge（抢先体验）、HELLMA
+SUMMARY:Bounce Rush 跟你爆了 等 15 款发售
+DESCRIPTION:当天发售：Bounce Rush 跟你爆了、Bring It、CardForge
+ （抢先体验）、HELLMART、Instant Farmer、OctaRace、Soulburst Surv
+ ivors: Slayer of the Demons、健身拳击\n刀剑乱舞 -出阵！锻炼
+ 本丸-、坦克狂途 TankRat、异于天堂、无限大、泰坦之旅2
+ 、生物机械地狱、谎画连篇、霓虹深处\n\n当天发售：\n1.
+  Bounce Rush 跟你爆了 (PC)\n2. Bring It (PlayStation)\n3. CardForge（
+ 抢先体验） (PC)\n4. HELLMART (Xbox)\n5. Instant Farmer (Xbox)\n6. Oct
+ aRace (Switch)\n7. Soulburst Survivors: Slayer of the Demons (Switch)\n8. 
+ 健身拳击\n刀剑乱舞 -出阵！锻炼本丸- (Switch)\n9. 坦克狂
+ 途 TankRat (PC)\n10. 异于天堂 (PC)\n11. 无限大 (PlayStation)\n12. 
+ 泰坦之旅2 (PlayStation)\n13. 生物机械地狱 (Switch)\n14. 谎画
+ 连篇 (PC)\n15. 霓虹深处 (Switch)\n\n游戏数量: 15\n发售游戏: 
+ Bounce Rush 跟你爆了、Bring It、CardForge（抢先体验）、HELLMA
  RT、Instant Farmer、OctaRace、Soulburst Survivors: Slayer of the Demons
  、健身拳击\n刀剑乱舞 -出阵！锻炼本丸-、坦克狂途 TankR
- at、异于天堂、无限大、泰坦之旅2、生物机械地狱、霓
- 虹深处\n\n当天发售：\n1. Bring It (PlayStation)\n2. CardForge（
- 抢先体验） (PC)\n3. HELLMART (Xbox)\n4. Instant Farmer (Xbox)\n5. Oct
- aRace (Switch)\n6. Soulburst Survivors: Slayer of the Demons (Switch)\n7. 
- 健身拳击\n刀剑乱舞 -出阵！锻炼本丸- (Switch)\n8. 坦克狂
- 途 TankRat (PC)\n9. 异于天堂 (PC)\n10. 无限大 (PlayStation)\n11. 
- 泰坦之旅2 (PlayStation)\n12. 生物机械地狱 (Switch)\n13. 霓虹
- 深处 (Switch)\n\n游戏数量: 13\n发售游戏: Bring It、CardForge（
- 抢先体验）、HELLMART、Instant Farmer、OctaRace、Soulburst Survivo
- rs: Slayer of the Demons、健身拳击\n刀剑乱舞 -出阵！锻炼本
- 丸-、坦克狂途 TankRat、异于天堂、无限大、泰坦之旅2、
- 生物机械地狱、霓虹深处\n平台: PC / PlayStation / Switch / Xbo
- x\n数据来源: 小黑盒\n来源链接: https://api.xiaoheihe.cn/game/re
- lease_calendar/game_list/single_day?day_timestamp=1799942400&filter_hot=al
- l&filter_platform=ps4\nhttps://api.xiaoheihe.cn/game/release_calendar/game
- _list/single_day?day_timestamp=1799942400&filter_hot=hot&filter_platform=p
- c\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day
- _timestamp=1799942400&filter_hot=all&filter_platform=xbox\nhttps://api.xia
- oheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1799942
- 400&filter_hot=all&filter_platform=switch\n\n来源: https://www.xiaoheihe
- .cn/
+ at、异于天堂、无限大、泰坦之旅2、生物机械地狱、谎
+ 画连篇、霓虹深处\n平台: PC / PlayStation / Switch / Xbox\n数据
+ 来源: 小黑盒\n来源链接: https://api.xiaoheihe.cn/game/release_cal
+ endar/game_list/single_day?day_timestamp=1799942400&filter_hot=hot&filter_
+ platform=pc\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/sing
+ le_day?day_timestamp=1799942400&filter_hot=all&filter_platform=ps4\nhttps:
+ //api.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestam
+ p=1799942400&filter_hot=all&filter_platform=xbox\nhttps://api.xiaoheihe.cn
+ /game/release_calendar/game_list/single_day?day_timestamp=1799942400&filte
+ r_hot=all&filter_platform=switch\n\n来源: https://www.xiaoheihe.cn/
 CATEGORIES:游戏发售日历
 URL;VALUE=URI:https://www.xiaoheihe.cn/
 STATUS:TENTATIVE
@@ -1658,7 +1681,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-01-16@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -1677,24 +1700,25 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-01-18@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
-SUMMARY:地狱铸造 Hellforged（抢先体验） 等 4 款发售
+SUMMARY:地狱铸造 Hellforged（抢先体验） 等 5 款发售
 DESCRIPTION:当天发售：地狱铸造 Hellforged（抢先体验）、崛
- 起力量: 沃尼米尔、崛起力量：沃尼米尔、血色鹿影\n\n
- 当天发售：\n1. 地狱铸造 Hellforged（抢先体验） (PC)\n2. 崛
- 起力量: 沃尼米尔 (PC)\n3. 崛起力量：沃尼米尔 (PlayStation)
- \n4. 血色鹿影 (PlayStation)\n\n游戏数量: 4\n发售游戏: 地狱
- 铸造 Hellforged（抢先体验）、崛起力量: 沃尼米尔、崛起
- 力量：沃尼米尔、血色鹿影\n平台: PC / PlayStation\n数据来
- 源: 小黑盒\n来源链接: https://api.xiaoheihe.cn/game/release_calend
- ar/game_list/single_day?day_timestamp=1800201600&filter_hot=hot&filter_pla
- tform=pc\nhttps://api.xiaoheihe.cn/game/release_calendar/game_list/single_
- day?day_timestamp=1800201600&filter_hot=all&filter_platform=ps4\n\n来源:
-  https://www.xiaoheihe.cn/
+ 起力量: 沃尼米尔、崛起力量：沃尼米尔、挖穿地球、血
+ 色鹿影\n\n当天发售：\n1. 地狱铸造 Hellforged（抢先体验）
+  (PC)\n2. 崛起力量: 沃尼米尔 (PC)\n3. 崛起力量：沃尼米尔 
+ (PlayStation)\n4. 挖穿地球 (PC)\n5. 血色鹿影 (PlayStation)\n\n游
+ 戏数量: 5\n发售游戏: 地狱铸造 Hellforged（抢先体验）、
+ 崛起力量: 沃尼米尔、崛起力量：沃尼米尔、挖穿地球、
+ 血色鹿影\n平台: PC / PlayStation\n数据来源: 小黑盒\n来源链
+ 接: https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?d
+ ay_timestamp=1800201600&filter_hot=hot&filter_platform=pc\nhttps://api.xia
+ oheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1800201
+ 600&filter_hot=all&filter_platform=ps4\n\n来源: https://www.xiaoheihe.cn
+ /
 CATEGORIES:游戏发售日历
 URL;VALUE=URI:https://www.xiaoheihe.cn/
 STATUS:TENTATIVE
@@ -1702,7 +1726,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-01-19@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -1737,7 +1761,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-01-20@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -1773,7 +1797,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-01-21@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -1827,7 +1851,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-01-22@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -1862,7 +1886,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-01-23@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -1881,27 +1905,25 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-01-25@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
-SUMMARY:Loot List: 小偷模拟器（抢先体验） 等 5 款发售
-DESCRIPTION:当天发售：Loot List: 小偷模拟器（抢先体验）、
- Nighthold（抢先体验）、Sports Card Shop、Sports Card Shop Simulato
- r、灾变时代（抢先体验）\n\n当天发售：\n1. Loot List: 小
- 偷模拟器（抢先体验） (PC)\n2. Nighthold（抢先体验） (PC)\n
- 3. Sports Card Shop (Xbox)\n4. Sports Card Shop Simulator (PlayStation)\n5
- . 灾变时代（抢先体验） (PC)\n\n游戏数量: 5\n发售游戏: Lo
- ot List: 小偷模拟器（抢先体验）、Nighthold（抢先体验）
- 、Sports Card Shop、Sports Card Shop Simulator、灾变时代（抢先
- 体验）\n平台: PC / PlayStation / Xbox\n数据来源: 小黑盒\n来
- 源链接: https://api.xiaoheihe.cn/game/release_calendar/game_list/single
- _day?day_timestamp=1800806400&filter_hot=hot&filter_platform=pc\nhttps://a
- pi.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1
- 800806400&filter_hot=all&filter_platform=xbox\nhttps://api.xiaoheihe.cn/ga
- me/release_calendar/game_list/single_day?day_timestamp=1800806400&filter_h
- ot=all&filter_platform=ps4\n\n来源: https://www.xiaoheihe.cn/
+SUMMARY:Game Store Chronicle 等 5 款发售
+DESCRIPTION:当天发售：Game Store Chronicle、Loot List: 小偷模拟
+ 器（抢先体验）、Nighthold（抢先体验）、Sports Card Shop、
+ 灾变时代（抢先体验）\n\n当天发售：\n1. Game Store Chronicle
+  (Xbox)\n2. Loot List: 小偷模拟器（抢先体验） (PC)\n3. Nighthol
+ d（抢先体验） (PC)\n4. Sports Card Shop (Xbox)\n5. 灾变时代（
+ 抢先体验） (PC)\n\n游戏数量: 5\n发售游戏: Game Store Chronicl
+ e、Loot List: 小偷模拟器（抢先体验）、Nighthold（抢先体
+ 验）、Sports Card Shop、灾变时代（抢先体验）\n平台: PC / X
+ box\n数据来源: 小黑盒\n来源链接: https://api.xiaoheihe.cn/game/
+ release_calendar/game_list/single_day?day_timestamp=1800806400&filter_hot=
+ all&filter_platform=xbox\nhttps://api.xiaoheihe.cn/game/release_calendar/g
+ ame_list/single_day?day_timestamp=1800806400&filter_hot=hot&filter_platfor
+ m=pc\n\n来源: https://www.xiaoheihe.cn/
 CATEGORIES:游戏发售日历
 URL;VALUE=URI:https://www.xiaoheihe.cn/
 STATUS:TENTATIVE
@@ -1909,7 +1931,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-01-26@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -1940,7 +1962,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-01-27@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -1967,7 +1989,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-01-28@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2032,7 +2054,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-01-29@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2057,9 +2079,30 @@ URL;VALUE=URI:https://www.xiaoheihe.cn/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:rawg-releases-rawg-releases-2027-01-31@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20261231T000000
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:Minimal Chroma Enigma 发售
+DESCRIPTION:当天发售：Minimal Chroma Enigma\n\n当天发售：\n1. Mi
+ nimal Chroma Enigma (PlayStation)\n\n游戏数量: 1\n发售游戏: Minima
+ l Chroma Enigma\n平台: PlayStation\n数据来源: 小黑盒\n来源链
+ 接: https://api.xiaoheihe.cn/game/release_calendar/game_list/single_day?d
+ ay_timestamp=1801324800&filter_hot=all&filter_platform=ps4\n\n来源: http
+ s://api.xiaoheihe.cn/game/share_game_detail?appid=900225261&game_type=cons
+ ole
+CATEGORIES:游戏发售日历
+URL;VALUE=URI:https://api.xiaoheihe.cn/game/share_game_detail?appid=900225
+ 261&game_type=console
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-02-01@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2085,7 +2128,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-02-02@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2109,7 +2152,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-02-03@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2136,7 +2179,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-02-04@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2164,7 +2207,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-02-05@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2193,7 +2236,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-02-06@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2211,7 +2254,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-02-08@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2231,7 +2274,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-02-09@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2250,7 +2293,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-02-10@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2269,7 +2312,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-02-11@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2300,7 +2343,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-02-12@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2324,7 +2367,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-02-13@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2343,7 +2386,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-02-15@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2362,7 +2405,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-02-16@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2388,7 +2431,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-02-17@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2413,7 +2456,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-02-18@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2438,7 +2481,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-02-19@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2460,7 +2503,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-02-23@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2481,7 +2524,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-02-24@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2508,7 +2551,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-02-25@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2542,7 +2585,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-02-26@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2560,7 +2603,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-03-03@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2582,7 +2625,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-03-04@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2618,7 +2661,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-03-05@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2638,7 +2681,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-03-08@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2659,29 +2702,26 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-03-09@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
-SUMMARY:CLUTCH 离合：红线 等 2 款发售
-DESCRIPTION:当天发售：CLUTCH 离合：红线、异形：火力精英2
- \n\n当天发售：\n1. CLUTCH 离合：红线 (PC)\n2. 异形：火力精
- 英2 (Switch)\n\n游戏数量: 2\n发售游戏: CLUTCH 离合：红线、
- 异形：火力精英2\n平台: PC / Switch\n数据来源: 小黑盒\n来
- 源链接: https://api.xiaoheihe.cn/game/release_calendar/game_list/single
- _day?day_timestamp=1804521600&filter_hot=hot&filter_platform=pc\nhttps://a
- pi.xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1
- 804521600&filter_hot=all&filter_platform=switch\n\n来源: https://www.xia
- oheihe.cn/
+SUMMARY:CLUTCH 离合：红线 发售
+DESCRIPTION:当天发售：CLUTCH 离合：红线\n\n当天发售：\n1. C
+ LUTCH 离合：红线 (PC)\n\n游戏数量: 1\n发售游戏: CLUTCH 离合
+ ：红线\n平台: PC\n数据来源: 小黑盒\n来源链接: https://api.
+ xiaoheihe.cn/game/release_calendar/game_list/single_day?day_timestamp=1804
+ 521600&filter_hot=hot&filter_platform=pc\n\n来源: https://store.steampow
+ ered.com/app/3061930/
 CATEGORIES:游戏发售日历
-URL;VALUE=URI:https://www.xiaoheihe.cn/
+URL;VALUE=URI:https://store.steampowered.com/app/3061930/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-03-10@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2703,7 +2743,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-03-11@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2735,7 +2775,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-03-12@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2761,7 +2801,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-03-16@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2779,7 +2819,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-03-17@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2800,7 +2840,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-03-18@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2823,7 +2863,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-03-19@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2843,7 +2883,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-03-24@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2866,7 +2906,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-03-25@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2887,7 +2927,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-03-31@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2907,7 +2947,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-04-01@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2927,7 +2967,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-04-02@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2949,7 +2989,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-04-03@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2968,7 +3008,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-04-05@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -2986,7 +3026,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-04-07@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -3006,7 +3046,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-04-08@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -3031,7 +3071,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-04-16@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -3049,7 +3089,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-04-20@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -3068,7 +3108,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-04-22@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -3087,7 +3127,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-04-23@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -3109,7 +3149,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-04-26@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -3129,7 +3169,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-04-27@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -3151,7 +3191,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-04-28@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -3171,7 +3211,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-04-29@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -3192,7 +3232,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-04-30@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -3212,7 +3252,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-05-03@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -3231,7 +3271,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-05-13@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -3258,7 +3298,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-05-18@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -3278,7 +3318,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-05-19@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -3298,7 +3338,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-05-20@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -3319,7 +3359,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-05-28@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -3339,7 +3379,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-05-31@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -3359,7 +3399,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-06-02@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -3377,7 +3417,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-06-30@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -3395,7 +3435,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-07-01@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -3413,7 +3453,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-07-23@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270724
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -3432,7 +3472,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-10-28@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271029
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -3451,7 +3491,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rawg-releases-rawg-releases-2027-11-30@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261230T000000
+DTSTAMP:20261231T000000
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE

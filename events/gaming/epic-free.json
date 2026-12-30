@@ -21,7 +21,7 @@
   "subscriber_count": 30160,
   "rating": 4.4,
   "rating_count": 460,
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "events": [
     {
       "id": "epic-free-2026-w21",
@@ -1246,8 +1246,8 @@
     },
     {
       "id": "epic-free-2026-w53",
-      "name": "本周免费游戏即将揭晓",
-      "name_en": "Mystery game(s) to be revealed",
+      "name": "Another Crab's Treasure",
+      "name_en": "Another Crab's Treasure",
       "date": "2026-12-31",
       "time": "00:00",
       "end_date": "2027-01-01",
@@ -1256,17 +1256,17 @@
       "timezone": "Asia/Shanghai",
       "type": "range",
       "year": 2026,
-      "description": "本周 Epic 免费游戏即将揭晓",
-      "description_en": "This week's Epic free game(s) to be revealed",
+      "description": "本周免费游戏：Another Crab's Treasure",
+      "description_en": "This week's free games: Another Crab's Treasure",
       "url": "https://store.epicgames.com/zh-CN/free-games",
-      "status": "confirmed",
-      "last_verified": "2026-12-29",
+      "status": "active",
+      "last_verified": "2026-12-30",
       "verified_by": "auto",
       "details": {
         "领取方式": "Epic Games Store 客户端/网页",
         "领取条件": "免费注册账号即可",
         "注意事项": "每周四 23:00 更新，领取后永久拥有",
-        "本周游戏": "Mystery Game 15 - Holiday Sale 2026"
+        "本周游戏": "Another Crab's Treasure"
       },
       "details_en": {
         "Catalogue source": "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-CN&country=CN&allowCountries=CN",
@@ -1274,10 +1274,49 @@
       },
       "games": [
         {
-          "title": "Mystery Game 15 - Holiday Sale 2026",
-          "title_en": "Mystery Game 15 - Holiday Sale 2026",
-          "description": "Mystery Game 15 - Holiday Sale 2026",
-          "description_en": "Mystery Game 15 - Holiday Sale 2026",
+          "title": "Another Crab's Treasure",
+          "title_en": "Another Crab's Treasure",
+          "description": "Another Crab's Treasure",
+          "description_en": "Another Crab's Treasure",
+          "cover_url": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-1n70t.jpg",
+          "store_url": "https://store.epicgames.com/zh-CN/p/another-crabs-treasure-643c46"
+        }
+      ]
+    },
+    {
+      "id": "epic-free-2027-w53",
+      "name": "本周免费游戏即将揭晓",
+      "name_en": "Mystery game(s) to be revealed",
+      "date": "2027-01-01",
+      "time": "00:00",
+      "end_date": "2027-01-08",
+      "end_time": "00:00",
+      "time_kind": "datetime_range",
+      "timezone": "Asia/Shanghai",
+      "type": "range",
+      "year": 2027,
+      "description": "本周 Epic 免费游戏即将揭晓",
+      "description_en": "This week's Epic free game(s) to be revealed",
+      "url": "https://store.epicgames.com/zh-CN/free-games",
+      "status": "confirmed",
+      "last_verified": "2026-12-30",
+      "verified_by": "auto",
+      "details": {
+        "领取方式": "Epic Games Store 客户端/网页",
+        "领取条件": "免费注册账号即可",
+        "注意事项": "每周四 23:00 更新，领取后永久拥有",
+        "本周游戏": "Mystery Game 16 - Holiday Sale 2026"
+      },
+      "details_en": {
+        "Catalogue source": "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-CN&country=CN&allowCountries=CN",
+        "English title sources": "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=en-US&country=CN&allowCountries=CN"
+      },
+      "games": [
+        {
+          "title": "Mystery Game 16 - Holiday Sale 2026",
+          "title_en": "Mystery Game 16 - Holiday Sale 2026",
+          "description": "Mystery Game 16 - Holiday Sale 2026",
+          "description_en": "Mystery Game 16 - Holiday Sale 2026",
           "cover_url": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-1200x1600_1200x1600-a148525911534c89b68b79a95df09121",
           "store_url": "https://store.epicgames.com/zh-CN/free-games"
         }
