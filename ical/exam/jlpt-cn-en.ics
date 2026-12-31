@@ -9,20 +9,6 @@ X-WR-CALDESC:JLPT registration, payment, admission-ticket and exam dates f
 TIMEZONE-ID:Asia/Shanghai
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:jlpt-cn-jlpt-cn-2026-m12-admission-ticket@koyomi.cast
-SEQUENCE:0
-DTSTAMP:20261217T000000
-DTSTART;TZID=Asia/Shanghai:20261130T140000
-DTEND;TZID=Asia/Shanghai:20261130T150000
-SUMMARY:JLPT (Mainland China) · Admission tickets available
-DESCRIPTION:Mainland China schedule. See your admission ticket for your as
- signed session.\n\nSource: https://hwks.ntu.edu.cn/2026/0820/c6211a297328/
- page.htm
-CATEGORIES:JLPT (Mainland China)
-URL;VALUE=URI:https://hwks.ntu.edu.cn/2026/0820/c6211a297328/page.htm
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:jlpt-cn-jlpt-cn-2026-m12-exam@koyomi.cast
 SEQUENCE:0
 DTSTAMP:20261217T000000
