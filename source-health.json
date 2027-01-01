@@ -128,47 +128,51 @@
     },
     "nba": {
       "category": "sports",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "updated"
     },
     "seriea": {
       "category": "sports",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "australian-open": {
       "category": "sports",
       "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "WTA: missing identity or wrong annual calendar"
     },
     "roland-garros": {
       "category": "sports",
       "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "WTA: missing identity or wrong annual calendar"
     },
     "us-open": {
       "category": "sports",
       "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "WTA: missing identity or wrong annual calendar"
     },
     "wimbledon": {
       "category": "sports",
       "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "WTA: missing identity or wrong annual calendar"
     },
     "ucl": {
       "category": "sports",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "uecl": {
       "category": "sports",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "uel": {
       "category": "sports",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "worldcup": {
@@ -429,11 +433,12 @@
     "ittf-majors": {
       "category": "sports",
       "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "Table tennis: no dated ittf-majors competitions"
     },
     "wtt": {
       "category": "sports",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "bwf-majors": {
@@ -454,26 +459,28 @@
     "wec": {
       "category": "sports",
       "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "HTTP 404: https://www.fiawec.com/en/season/2028"
     },
     "snooker-majors": {
       "category": "sports",
-      "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "checked_at": "2027-01-01",
+      "outcome": "updated"
     },
     "wta": {
       "category": "sports",
       "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "WTA: missing identity or wrong annual calendar"
     },
     "vnl-men": {
       "category": "sports",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "vnl-women": {
       "category": "sports",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "atp": {
@@ -513,18 +520,18 @@
     },
     "snooker-masters": {
       "category": "sports",
-      "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "checked_at": "2027-01-01",
+      "outcome": "updated"
     },
     "snooker-uk-championship": {
       "category": "sports",
-      "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "checked_at": "2027-01-01",
+      "outcome": "updated"
     },
     "snooker-world-championship": {
       "category": "sports",
-      "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "checked_at": "2027-01-01",
+      "outcome": "updated"
     },
     "hkdse": {
       "category": "exam",
