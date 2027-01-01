@@ -16440,7 +16440,7 @@
       "description_en": "Hero JiuJing vs Team WE — Stage 1 Group 3 (CST)",
       "description_zh": "Hero JiuJing vs Team WE — Stage 1 Group 3（北京时间）",
       "url": "https://www.twitch.tv/hok_esports_kpl",
-      "status": "active",
+      "status": "completed",
       "last_verified": "2027-01-01",
       "verified_by": "official",
       "teams": {
@@ -16460,10 +16460,10 @@
         }
       },
       "result": {
-        "away_score": 1,
+        "away_score": 3,
         "home_score": 2,
-        "winner": "home",
-        "status": "active"
+        "winner": "away",
+        "status": "completed"
       },
       "details": {
         "赛事": "King Pro League",
@@ -16478,7 +16478,7 @@
       "name_en": "Stage 1 Group 3 · KSG vs DYG",
       "name_zh": "第1阶段3组 · KSG vs DYG",
       "date": "2027-01-01",
-      "time": "17:00",
+      "time": "17:10",
       "timezone": "Asia/Shanghai",
       "type": "event",
       "year": 2027,
@@ -16486,7 +16486,7 @@
       "description_en": "Kuaishou Gaming vs Douyu Gaming — Stage 1 Group 3 (CST)",
       "description_zh": "Kuaishou Gaming vs Douyu Gaming — Stage 1 Group 3（北京时间）",
       "url": "https://www.twitch.tv/hok_esports_kpl",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2027-01-01",
       "verified_by": "official",
       "teams": {
@@ -16505,6 +16505,12 @@
           "image_url": "https://cdn-api.pandascore.co/images/team/image/129031/164px_douyu_gaming_logo.png"
         }
       },
+      "result": {
+        "away_score": 3,
+        "home_score": 0,
+        "winner": "away",
+        "status": "completed"
+      },
       "details": {
         "赛事": "King Pro League",
         "赛季": "Spring 2027",
@@ -16518,7 +16524,7 @@
       "name_en": "Stage 1 Group 1 · TTG vs RNG.M",
       "name_zh": "第1阶段1组 · TTG vs RNG.M",
       "date": "2027-01-01",
-      "time": "20:00",
+      "time": "20:08",
       "timezone": "Asia/Shanghai",
       "type": "event",
       "year": 2027,
@@ -16526,7 +16532,7 @@
       "description_en": "Talent Gaming vs Royal Never Give Up — Stage 1 Group 1 (CST)",
       "description_zh": "Talent Gaming vs Royal Never Give Up — Stage 1 Group 1（北京时间）",
       "url": "https://www.twitch.tv/hok_esports_kpl",
-      "status": "confirmed",
+      "status": "completed",
       "last_verified": "2027-01-01",
       "verified_by": "official",
       "teams": {
@@ -16544,6 +16550,12 @@
           "name_en": "Royal Never Give Up",
           "image_url": "https://cdn-api.pandascore.co/images/team/image/129040/190px_rng_logo.png"
         }
+      },
+      "result": {
+        "away_score": 3,
+        "home_score": 1,
+        "winner": "away",
+        "status": "completed"
       },
       "details": {
         "赛事": "King Pro League",
