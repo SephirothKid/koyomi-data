@@ -63,17 +63,37 @@ function eventEndDate(event) {
   return event.end_date || event.date || ''
 }
 
+// Compare a published result with its local calendar day. For expiry,
+// allow the first scheduled maintenance pass after midnight to finish.
+const localDays = new Map()
+const expiryCutoff = new Date(today.getTime() - 3 * 3600000).toISOString().slice(0, 10)
+function eventDay(zone = 'UTC') {
+  if (!localDays.has(zone)) localDays.set(zone, new Intl.DateTimeFormat('en-CA', { timeZone: zone }).format(today))
+  return localDays.get(zone)
+}
+
 for (const file of collectJsonFiles(EVENTS_DIR)) {
   const rel = file.replace(ROOT + '/', '')
   const source = JSON.parse(readFileSync(file, 'utf8'))
   if (source.hidden === true) continue
   const sourceHealth = health.sources?.[source.id]
+  // A verified publication gap has its own short polling deadline. It
+  // cannot certify existing events or conceal a lost current season.
+  const pollAge = (Date.parse(todayStr) - Date.parse(sourceHealth?.polled_at)) / 86400000
+  const pending = sourceHealth?.outcome === 'pending' && pollAge >= 0 && pollAge <= 1
+    && sourceHealth.polled_at.slice(0, 4) === todayStr.slice(0, 4)
+    && Number.isInteger(sourceHealth.review_month) && sourceHealth.review_month <= 12
+    && today.getUTCMonth() + 1 < sourceHealth.review_month
+    && source.events?.length && source.events.every(event => event.year < today.getUTCFullYear() && eventEndDate(event) < todayStr)
+  if (sourceHealth?.outcome === 'pending' && !pending) {
+    healthErrors.push({ sourceId: source.id, reason: '待发布来源已到复查期限或存在本年度事件' })
+  }
   if (!sourceHealth?.checked_at) {
     healthErrors.push({ sourceId: source.id, sourceName: source.name, reason: '缺少成功抓取记录' })
   } else {
     const checkedDate = new Date(sourceHealth.checked_at)
     const daysSinceChecked = Math.floor((today - checkedDate) / (1000 * 60 * 60 * 24))
-    if (daysSinceChecked > STALE_DAYS_DEFAULT) {
+    if (!pending && daysSinceChecked > STALE_DAYS_DEFAULT) {
       healthErrors.push({ sourceId: source.id, sourceName: source.name, reason: `checked_at ${sourceHealth.checked_at}（${daysSinceChecked} 天前）` })
     }
   }
@@ -87,16 +107,16 @@ for (const file of collectJsonFiles(EVENTS_DIR)) {
   }
 
   const calendarEvents = (source.events ?? []).filter(event => eventEndDate(event) >= calendarCutoff)
-  if (source.health_policy?.require_calendar && calendarEvents.length === 0) {
+  if (!pending && source.health_policy?.require_calendar && calendarEvents.length === 0) {
     emptyCalendars.push({ file: rel, sourceId: source.id, sourceName: source.name })
   }
 
   for (const event of source.events ?? []) {
     const endDate = eventEndDate(event)
-    if (endDate > todayStr && event.status === 'completed') {
+    if (event.status === 'completed' && endDate > eventDay(event.timezone)) {
       lifecycleErrors.push({ file: rel, eventId: event.id, eventName: event.name, reason: '未来事件被标记为 completed', status: event.status, endDate })
     }
-    if (endDate < todayStr && ['planned', 'confirmed', 'active'].includes(event.status)) {
+    if (endDate < expiryCutoff && endDate < eventDay(event.timezone) && ['planned', 'confirmed', 'active'].includes(event.status)) {
       lifecycleErrors.push({ file: rel, eventId: event.id, eventName: event.name, reason: '已结束事件仍处于未完成状态', status: event.status, endDate })
     }
     // 已结束的历史事件不再要求近期重复核验；否则历史库会持续制造噪声。

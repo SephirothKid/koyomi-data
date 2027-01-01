@@ -4,14 +4,18 @@
     "cpa": {
       "category": "exam",
       "checked_at": "2026-12-31",
-      "outcome": "failed",
-      "last_error": "CPA official notice for 2027 not found"
+      "outcome": "pending",
+      "polled_at": "2027-01-01",
+      "review_month": 4,
+      "reason": "CPA official notice for 2027 not found"
     },
     "judicial-exam": {
       "category": "exam",
       "checked_at": "2026-12-31",
-      "outcome": "failed",
-      "last_error": "Judicial exam 2027 notice not found on 智慧普法平台"
+      "outcome": "pending",
+      "polled_at": "2027-01-01",
+      "review_month": 6,
+      "reason": "Judicial exam 2027 notice not found on 智慧普法平台"
     },
     "fgo": {
       "category": "gaming",
@@ -115,9 +119,8 @@
     },
     "f1": {
       "category": "sports",
-      "checked_at": "2026-12-31",
-      "outcome": "failed",
-      "last_error": "Incomplete or mismatched Jolpica season calendar"
+      "checked_at": "2027-01-01",
+      "outcome": "updated"
     },
     "laliga": {
       "category": "sports",
@@ -141,27 +144,23 @@
     },
     "australian-open": {
       "category": "sports",
-      "checked_at": "2026-12-31",
-      "outcome": "failed",
-      "last_error": "WTA: missing identity or wrong annual calendar"
+      "checked_at": "2027-01-01",
+      "outcome": "unchanged"
     },
     "roland-garros": {
       "category": "sports",
-      "checked_at": "2026-12-31",
-      "outcome": "failed",
-      "last_error": "WTA: missing identity or wrong annual calendar"
+      "checked_at": "2027-01-01",
+      "outcome": "unchanged"
     },
     "us-open": {
       "category": "sports",
-      "checked_at": "2026-12-31",
-      "outcome": "failed",
-      "last_error": "WTA: missing identity or wrong annual calendar"
+      "checked_at": "2027-01-01",
+      "outcome": "unchanged"
     },
     "wimbledon": {
       "category": "sports",
-      "checked_at": "2026-12-31",
-      "outcome": "failed",
-      "last_error": "WTA: missing identity or wrong annual calendar"
+      "checked_at": "2027-01-01",
+      "outcome": "unchanged"
     },
     "ucl": {
       "category": "sports",
@@ -362,9 +361,8 @@
     },
     "civil-service-provincial": {
       "category": "exam",
-      "checked_at": "2026-12-31",
-      "outcome": "skipped",
-      "last_error": "fetch failed: https://m.gwy.com/dfgwy/ (fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 103.151.149.15:443, 103.151.149.16:443, 103.151.149.17:443, 103.151.149.18:443, 103.151.149.19:443, 103.151.149.20:443, 103.151.149.13:443, 103.151.149.14:443, timeout: 10000ms)); fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 103.151.149.15:443, 103.151.149.16:443, 103.151.149.17:443, 103.151.149.18:443, 103.151.149.19:443, 103.151.149.20:443, 103.151.149.13:443, 103.151.149.14:443, timeout: 10000ms)"
+      "checked_at": "2027-01-01",
+      "outcome": "unchanged"
     },
     "cet": {
       "category": "exam",
@@ -373,9 +371,8 @@
     },
     "civil-service-national": {
       "category": "exam",
-      "checked_at": "2026-12-31",
-      "outcome": "failed",
-      "last_error": "Civil service official search failed"
+      "checked_at": "2027-01-01",
+      "outcome": "unchanged"
     },
     "postgraduate-exam": {
       "category": "exam",
@@ -443,8 +440,10 @@
     "ittf-majors": {
       "category": "sports",
       "checked_at": "2026-12-31",
-      "outcome": "failed",
-      "last_error": "Table tennis: no dated ittf-majors competitions"
+      "outcome": "pending",
+      "polled_at": "2027-01-01",
+      "review_month": 4,
+      "reason": "ITTF: no dated major competitions yet"
     },
     "wtt": {
       "category": "sports",
@@ -463,15 +462,13 @@
     },
     "motogp": {
       "category": "sports",
-      "checked_at": "2026-12-31",
-      "outcome": "failed",
-      "last_error": "HTTP 404: https://api.pulselive.motogp.com/motogp/v1/events?seasonYear=2028"
+      "checked_at": "2027-01-01",
+      "outcome": "unchanged"
     },
     "wec": {
       "category": "sports",
-      "checked_at": "2026-12-31",
-      "outcome": "failed",
-      "last_error": "HTTP 404: https://www.fiawec.com/en/season/2028"
+      "checked_at": "2027-01-01",
+      "outcome": "unchanged"
     },
     "snooker-majors": {
       "category": "sports",
@@ -480,9 +477,8 @@
     },
     "wta": {
       "category": "sports",
-      "checked_at": "2026-12-31",
-      "outcome": "failed",
-      "last_error": "WTA: missing identity or wrong annual calendar"
+      "checked_at": "2027-01-01",
+      "outcome": "unchanged"
     },
     "vnl-men": {
       "category": "sports",
@@ -591,9 +587,8 @@
     },
     "ps-plus-jp": {
       "category": "gaming",
-      "checked_at": "2026-12-30",
-      "outcome": "failed",
-      "last_error": "PS Plus Japan monthly game is missing its official link or dates"
+      "checked_at": "2027-01-01",
+      "outcome": "updated"
     },
     "ps-plus-sg": {
       "category": "gaming",

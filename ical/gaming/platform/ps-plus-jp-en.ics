@@ -9,7 +9,7 @@ X-WR-CALDESC:Claim dates and deadlines for PlayStation Plus monthly games
 BEGIN:VEVENT
 UID:ps-plus-jp-ps-plus-jp-2026-m12-claim-deadline@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261214T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270105T000000Z
 SUMMARY:PS Plus Monthly Games (Japan) · December monthly games claim dead
  line
@@ -22,6 +22,44 @@ DESCRIPTION:Monthly games:\n1. Tony Hawk's™ Pro Skater™ 3 + 4 (PS5 / P
  om/2026/11/26/20261126-psplus-freeplay-o/
 CATEGORIES:PS Plus Monthly Games (Japan)
 URL;VALUE=URI:https://blog.ja.playstation.com/2026/11/26/20261126-psplus-f
+ reeplay-o/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ps-plus-jp-ps-plus-jp-2027-m01-claim-opens@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:PS Plus Monthly Games (Japan) · January monthly games available
+DESCRIPTION:PlayStation Plus monthly games in Japan.\n\nSource: https://bl
+ og.ja.playstation.com/2026/12/31/20261231-psplus-freeplay-o/
+CATEGORIES:PS Plus Monthly Games (Japan)
+URL;VALUE=URI:https://blog.ja.playstation.com/2026/12/31/20261231-psplus-f
+ reeplay-o/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ps-plus-jp-ps-plus-jp-2027-m01-claim-deadline@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:PS Plus Monthly Games (Japan) · January monthly games claim deadl
+ ine
+DESCRIPTION:Monthly games:\n1. Game (PS5)\nhttps://www.playstation.com/ja-
+ jp/games/ghost-of-yotei/legends/\n2. Kena: Bridge of Spirits (PS5 / PS4)\n
+ https://store.playstation.com/ja-jp/concept/10001235/\n3. Party Animals (P
+ S5)\nhttps://store.playstation.com/ja-jp/concept/10010023\n4. Tails of Iro
+ n 2: Whiskers of Winter (PS5 / PS4)\nhttps://store.playstation.com/ja-jp/c
+ oncept/10009898\n\nSource: https://blog.ja.playstation.com/2026/12/31/2026
+ 1231-psplus-freeplay-o/
+CATEGORIES:PS Plus Monthly Games (Japan)
+URL;VALUE=URI:https://blog.ja.playstation.com/2026/12/31/20261231-psplus-f
  reeplay-o/
 STATUS:CONFIRMED
 END:VEVENT
