@@ -10,7 +10,7 @@ X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
 UID:bwf-world-tour-french-open-bwf-world-tour-2027-e5969@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261231T000000
+DTSTAMP:20270101T000000
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271011
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -21,6 +21,22 @@ DESCRIPTION:Paris\, France\n\nSource: https://bwfworldtour.bwfbadminton.co
 CATEGORIES:French Open
 URL;VALUE=URI:https://bwfworldtour.bwfbadminton.com/tournament/5969/french
  -open-2027/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bwf-world-tour-french-open-bwf-world-tour-2028-e5956@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20270101T000000
+DTSTART;VALUE=DATE:20281003
+DTEND;VALUE=DATE:20281009
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:French Open · French Open 2028
+DESCRIPTION:Paris\, France\n\nSource: https://bwfworldtour.bwfbadminton.co
+ m/tournament/5956/french-open-2028/
+CATEGORIES:French Open
+URL;VALUE=URI:https://bwfworldtour.bwfbadminton.com/tournament/5956/french
+ -open-2028/
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

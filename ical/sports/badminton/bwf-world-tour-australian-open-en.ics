@@ -10,7 +10,7 @@ X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
 UID:bwf-world-tour-australian-open-bwf-world-tour-2027-e5975@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261231T000000
+DTSTAMP:20270101T000000
 DTSTART;VALUE=DATE:20271116
 DTEND;VALUE=DATE:20271122
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -21,6 +21,22 @@ DESCRIPTION:Sydney\, Australia\n\nSource: https://bwfworldtour.bwfbadminto
 CATEGORIES:Australian Open
 URL;VALUE=URI:https://bwfworldtour.bwfbadminton.com/tournament/5975/austra
  lian-badminton-open-2027/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bwf-world-tour-australian-open-bwf-world-tour-2028-e5953@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20270101T000000
+DTSTART;VALUE=DATE:20281031
+DTEND;VALUE=DATE:20281106
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:Australian Open · Australian Badminton Open 2028
+DESCRIPTION:Sydney\, Australia\n\nSource: https://bwfworldtour.bwfbadminto
+ n.com/tournament/5953/australian-badminton-open-2028/
+CATEGORIES:Australian Open
+URL;VALUE=URI:https://bwfworldtour.bwfbadminton.com/tournament/5953/austra
+ lian-badminton-open-2028/
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

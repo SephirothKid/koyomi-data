@@ -10,7 +10,7 @@ X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
 UID:bwf-world-tour-japan-open-bwf-world-tour-2027-e5985@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261231T000000
+DTSTAMP:20270101T000000
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270830
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -21,6 +21,22 @@ DESCRIPTION:Tokyo\, Japan\n\nSource: https://bwfworldtour.bwfbadminton.com
 CATEGORIES:Japan Open
 URL;VALUE=URI:https://bwfworldtour.bwfbadminton.com/tournament/5985/japan-
  open-2027/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bwf-world-tour-japan-open-bwf-world-tour-2028-e5942@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20270101T000000
+DTSTART;VALUE=DATE:20280822
+DTEND;VALUE=DATE:20280828
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:Japan Open · Japan Open 2028
+DESCRIPTION:Tokyo\, Japan\n\nSource: https://bwfworldtour.bwfbadminton.com
+ /tournament/5942/japan-open-2028/
+CATEGORIES:Japan Open
+URL;VALUE=URI:https://bwfworldtour.bwfbadminton.com/tournament/5942/japan-
+ open-2028/
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

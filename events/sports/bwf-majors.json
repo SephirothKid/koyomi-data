@@ -89,7 +89,7 @@
       "description_en": "Beijing, China",
       "url": "https://bwfbadminton.com/tournament/6091/bwf-sudirman-cup-finals-2027",
       "status": "confirmed",
-      "last_verified": "2026-12-14",
+      "last_verified": "2027-01-01",
       "verified_by": "official",
       "details": {
         "bwf_series_id": "sudirman-cup",
@@ -118,7 +118,7 @@
       "description_en": "Mississauga, Canada",
       "url": "https://bwfworldchampionships.bwfbadminton.com/results/6144/bwf-world-championships-2027",
       "status": "confirmed",
-      "last_verified": "2026-12-14",
+      "last_verified": "2027-01-01",
       "verified_by": "official",
       "details": {
         "bwf_series_id": "world-championships",
@@ -132,9 +132,38 @@
         "bwf_has_times": "false",
         "bwf_schedule_state": "calendar_only"
       }
+    },
+    {
+      "id": "bwf-majors-2028-e6145",
+      "name": "汤姆斯杯 / 尤伯杯羽毛球团体锦标赛",
+      "name_en": "BWF Thomas & Uber Cup Finals 2028",
+      "date": "2028-04-19",
+      "end_date": "2028-04-30",
+      "timezone": "Asia/Shanghai",
+      "time_kind": "date_range",
+      "type": "range",
+      "year": 2028,
+      "description": "New Delhi, India",
+      "description_en": "New Delhi, India",
+      "url": "https://bwfthomasubercups.bwfbadminton.com/results/6145/bwf-thomas-uber-cup-finals-2028",
+      "status": "confirmed",
+      "last_verified": "2027-01-01",
+      "verified_by": "official",
+      "details": {
+        "bwf_series_id": "thomas-uber-cup",
+        "bwf_series_name": "汤姆斯杯 / 尤伯杯羽毛球团体锦标赛",
+        "bwf_series_name_en": "Thomas Uber Cup",
+        "bwf_code": "7E05C613-3FC9-4F38-BF50-BF45C7840EC9",
+        "bwf_level": "World Championships",
+        "bwf_results_url": "https://bwfworldtour.bwfbadminton.com/tournament/6145/bwf-thomas-uber-cup-finals-2028/results/",
+        "bwf_draws_url": "https://bwfworldtour.bwfbadminton.com/tournament/6145/bwf-thomas-uber-cup-finals-2028/draws/",
+        "bwf_match_count": "0",
+        "bwf_has_times": "false",
+        "bwf_schedule_state": "calendar_only"
+      }
     }
   ],
-  "last_updated": "2026-12-14",
+  "last_updated": "2027-01-01",
   "sports_schedules": {
     "bwf-majors-2026-e5600": {
       "version": 2,
@@ -25212,6 +25241,13 @@
       "draws": []
     },
     "bwf-majors-2027-e6144": {
+      "version": 2,
+      "checked_at": null,
+      "complete": false,
+      "days": [],
+      "draws": []
+    },
+    "bwf-majors-2028-e6145": {
       "version": 2,
       "checked_at": null,
       "complete": false,

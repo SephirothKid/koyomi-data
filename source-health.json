@@ -4,17 +4,19 @@
     "cpa": {
       "category": "exam",
       "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "CPA official notice for 2027 not found"
     },
     "judicial-exam": {
       "category": "exam",
       "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "Judicial exam 2027 notice not found on 智慧普法平台"
     },
     "fgo": {
       "category": "gaming",
-      "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "checked_at": "2027-01-01",
+      "outcome": "updated"
     },
     "tw-public-holidays": {
       "category": "holidays",
@@ -93,37 +95,38 @@
     },
     "bundesliga": {
       "category": "sports",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "cba": {
       "category": "sports",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "csl": {
       "category": "sports",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "epl": {
       "category": "sports",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "f1": {
       "category": "sports",
       "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "Incomplete or mismatched Jolpica season calendar"
     },
     "laliga": {
       "category": "sports",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "ligue1": {
       "category": "sports",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "nba": {
@@ -182,28 +185,30 @@
     },
     "arknights": {
       "category": "gaming",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "updated"
     },
     "cs2-tournaments": {
       "category": "gaming",
       "checked_at": "2026-12-31",
-      "outcome": "updated"
+      "outcome": "failed",
+      "last_error": "PandaScore returned no CS2 matches; refusing to publish an empty calendar"
     },
     "epic-free": {
       "category": "gaming",
-      "checked_at": "2026-12-31",
-      "outcome": "updated"
+      "checked_at": "2027-01-01",
+      "outcome": "unchanged"
     },
     "kpl": {
       "category": "gaming",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "updated"
     },
     "lpl": {
       "category": "gaming",
       "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "adapter returned an empty event payload; refusing to retain stale data"
     },
     "console-showcases": {
       "category": "gaming",
@@ -212,37 +217,37 @@
     },
     "genshin-impact": {
       "category": "gaming",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "honkai-star-rail": {
       "category": "gaming",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "zenless-zone-zero": {
       "category": "gaming",
-      "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "checked_at": "2027-01-01",
+      "outcome": "updated"
     },
     "rawg-releases": {
       "category": "gaming",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "updated"
     },
     "steam-sales": {
       "category": "gaming",
-      "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "checked_at": "2027-01-01",
+      "outcome": "updated"
     },
     "wuthering-waves": {
       "category": "gaming",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "accounting-qualification": {
       "category": "exam",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "adult-gaokao": {
@@ -302,7 +307,7 @@
     },
     "ncre": {
       "category": "exam",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "patent-agent": {
@@ -312,7 +317,7 @@
     },
     "pets": {
       "category": "exam",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "physician-qualification": {
@@ -352,27 +357,29 @@
     },
     "tax-agent": {
       "category": "exam",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "civil-service-provincial": {
       "category": "exam",
       "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "outcome": "skipped",
+      "last_error": "fetch failed: https://m.gwy.com/dfgwy/ (fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 103.151.149.15:443, 103.151.149.16:443, 103.151.149.17:443, 103.151.149.18:443, 103.151.149.19:443, 103.151.149.20:443, 103.151.149.13:443, 103.151.149.14:443, timeout: 10000ms)); fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 103.151.149.15:443, 103.151.149.16:443, 103.151.149.17:443, 103.151.149.18:443, 103.151.149.19:443, 103.151.149.20:443, 103.151.149.13:443, 103.151.149.14:443, timeout: 10000ms)"
     },
     "cet": {
       "category": "exam",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "civil-service-national": {
       "category": "exam",
       "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "Civil service official search failed"
     },
     "postgraduate-exam": {
       "category": "exam",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "ruankao": {
@@ -382,7 +389,7 @@
     },
     "teacher-qualification": {
       "category": "exam",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "astronomical-events": {
@@ -392,28 +399,31 @@
     },
     "beijing-marathon": {
       "category": "sports",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "shanghai-marathon": {
       "category": "sports",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "dota2-esports": {
       "category": "gaming",
       "checked_at": "2026-12-31",
-      "outcome": "updated"
+      "outcome": "failed",
+      "last_error": "PandaScore: no dated dota2-esports main-event matches returned"
     },
     "lol-international": {
       "category": "gaming",
       "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "PandaScore: no dated lol-international main-event matches returned"
     },
     "valorant-esports": {
       "category": "gaming",
       "checked_at": "2026-12-31",
-      "outcome": "updated"
+      "outcome": "failed",
+      "last_error": "PandaScore: no dated valorant-esports main-event matches returned"
     },
     "mo-public-holidays": {
       "category": "holidays",
@@ -443,18 +453,19 @@
     },
     "bwf-majors": {
       "category": "sports",
-      "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "checked_at": "2027-01-01",
+      "outcome": "updated"
     },
     "bwf-world-tour": {
       "category": "sports",
-      "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "checked_at": "2027-01-01",
+      "outcome": "updated"
     },
     "motogp": {
       "category": "sports",
       "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "HTTP 404: https://api.pulselive.motogp.com/motogp/v1/events?seasonYear=2028"
     },
     "wec": {
       "category": "sports",
@@ -465,7 +476,7 @@
     "snooker-majors": {
       "category": "sports",
       "checked_at": "2027-01-01",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "wta": {
       "category": "sports",
@@ -485,32 +496,32 @@
     },
     "atp": {
       "category": "sports",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "shenzhen-marathon": {
       "category": "sports",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "xiamen-marathon": {
       "category": "sports",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "final-fantasy-xiv": {
       "category": "gaming",
-      "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "checked_at": "2027-01-01",
+      "outcome": "updated"
     },
     "love-and-deepspace": {
       "category": "gaming",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "reverse1999": {
       "category": "gaming",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "updated"
     },
     "worldcup-qualifiers-afc": {
@@ -521,61 +532,61 @@
     "snooker-masters": {
       "category": "sports",
       "checked_at": "2027-01-01",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "snooker-uk-championship": {
       "category": "sports",
       "checked_at": "2027-01-01",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "snooker-world-championship": {
       "category": "sports",
       "checked_at": "2027-01-01",
-      "outcome": "updated"
+      "outcome": "unchanged"
     },
     "hkdse": {
       "category": "exam",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "macao-jae": {
       "category": "exam",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "updated"
     },
     "sat": {
       "category": "exam",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "tw-ast": {
       "category": "exam",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "tw-gsat": {
       "category": "exam",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "jlpt-cn": {
       "category": "exam",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "ps-plus-hk": {
       "category": "gaming",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "guangzhou-marathon": {
       "category": "sports",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "hangzhou-marathon": {
       "category": "sports",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "ps-plus-jp": {
@@ -586,52 +597,52 @@
     },
     "ps-plus-sg": {
       "category": "gaming",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "ps-plus-tw": {
       "category": "gaming",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "ps-plus-us": {
       "category": "gaming",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "arknights-endfield": {
       "category": "gaming",
-      "checked_at": "2026-12-31",
-      "outcome": "updated"
+      "checked_at": "2027-01-01",
+      "outcome": "unchanged"
     },
     "infinity-nikki": {
       "category": "gaming",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "neverness-to-everness": {
       "category": "gaming",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     },
     "nikke-cn": {
       "category": "gaming",
-      "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "checked_at": "2027-01-01",
+      "outcome": "updated"
     },
     "honkai-impact-3rd": {
       "category": "gaming",
-      "checked_at": "2026-12-31",
-      "outcome": "unchanged"
+      "checked_at": "2027-01-01",
+      "outcome": "updated"
     },
     "pc-game-pass": {
       "category": "gaming",
-      "checked_at": "2026-12-31",
-      "outcome": "updated"
+      "checked_at": "2027-01-01",
+      "outcome": "unchanged"
     },
     "vct-cn": {
       "category": "gaming",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "outcome": "unchanged"
     }
   }
