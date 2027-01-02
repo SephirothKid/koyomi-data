@@ -190,8 +190,10 @@
     "cs2-tournaments": {
       "category": "gaming",
       "checked_at": "2026-12-31",
-      "outcome": "failed",
-      "last_error": "PandaScore returned no CS2 matches; refusing to publish an empty calendar"
+      "outcome": "pending",
+      "polled_at": "2027-01-02",
+      "review_month": 2,
+      "reason": "PandaScore: no CS2 fixtures yet"
     },
     "epic-free": {
       "category": "gaming",
@@ -206,8 +208,10 @@
     "lpl": {
       "category": "gaming",
       "checked_at": "2026-12-31",
-      "outcome": "failed",
-      "last_error": "adapter returned an empty event payload; refusing to retain stale data"
+      "outcome": "pending",
+      "polled_at": "2027-01-02",
+      "review_month": 2,
+      "reason": "PandaScore: no LPL fixtures yet"
     },
     "console-showcases": {
       "category": "gaming",
@@ -407,20 +411,26 @@
     "dota2-esports": {
       "category": "gaming",
       "checked_at": "2026-12-31",
-      "outcome": "failed",
-      "last_error": "PandaScore: no dated dota2-esports main-event matches returned"
+      "outcome": "pending",
+      "polled_at": "2027-01-02",
+      "review_month": 4,
+      "reason": "PandaScore: no dota2-esports main-event fixtures yet"
     },
     "lol-international": {
       "category": "gaming",
       "checked_at": "2026-12-31",
-      "outcome": "failed",
-      "last_error": "PandaScore: no dated lol-international main-event matches returned"
+      "outcome": "pending",
+      "polled_at": "2027-01-02",
+      "review_month": 4,
+      "reason": "PandaScore: no lol-international main-event fixtures yet"
     },
     "valorant-esports": {
       "category": "gaming",
       "checked_at": "2026-12-31",
-      "outcome": "failed",
-      "last_error": "PandaScore: no dated valorant-esports main-event matches returned"
+      "outcome": "pending",
+      "polled_at": "2027-01-02",
+      "review_month": 4,
+      "reason": "PandaScore: no valorant-esports main-event fixtures yet"
     },
     "mo-public-holidays": {
       "category": "holidays",
