@@ -366,7 +366,8 @@
     "civil-service-provincial": {
       "category": "exam",
       "checked_at": "2027-01-02",
-      "outcome": "unchanged"
+      "outcome": "skipped",
+      "last_error": "fetch failed: https://m.gwy.com/dfgwy/ (fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 124.14.23.16:443, 124.14.23.17:443, 124.14.23.18:443, 124.14.23.19:443, 124.14.23.20:443, 124.14.23.21:443, 124.14.23.22:443, 124.14.23.15:443, timeout: 10000ms)); fetch failed; UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 124.14.23.16:443, 124.14.23.17:443, 124.14.23.18:443, 124.14.23.19:443, 124.14.23.20:443, 124.14.23.21:443, 124.14.23.22:443, 124.14.23.15:443, timeout: 10000ms)"
     },
     "cet": {
       "category": "exam",
