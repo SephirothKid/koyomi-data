@@ -24,77 +24,79 @@
     },
     "tw-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-28",
+      "checked_at": "2027-01-02",
       "outcome": "unchanged"
     },
     "cn-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-28",
-      "outcome": "unchanged"
+      "checked_at": "2027-01-02",
+      "outcome": "updated"
     },
     "au-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-28",
+      "checked_at": "2027-01-02",
       "outcome": "updated"
     },
     "br-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-28",
-      "outcome": "unchanged"
+      "checked_at": "2027-01-02",
+      "outcome": "updated"
     },
     "ca-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-28",
-      "outcome": "unchanged"
+      "checked_at": "2027-01-02",
+      "outcome": "updated"
     },
     "de-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-28",
-      "outcome": "unchanged"
+      "checked_at": "2027-01-02",
+      "outcome": "updated"
     },
     "fr-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-28",
-      "outcome": "unchanged"
+      "checked_at": "2027-01-02",
+      "outcome": "updated"
     },
     "gb-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-28",
+      "checked_at": "2027-01-02",
       "outcome": "updated"
     },
     "hk-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-28",
+      "checked_at": "2027-01-02",
       "outcome": "unchanged"
     },
     "id-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-28",
+      "checked_at": "2027-01-02",
       "outcome": "unchanged"
     },
     "jp-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-28",
+      "checked_at": "2027-01-02",
       "outcome": "unchanged"
     },
     "kr-public-holidays": {
       "category": "holidays",
       "checked_at": "2026-12-28",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "Missing English KASI holiday name: 국회의원선거일"
     },
     "sg-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-28",
-      "outcome": "unchanged"
+      "checked_at": "2027-01-02",
+      "outcome": "updated"
     },
     "us-public-holidays": {
       "category": "holidays",
       "checked_at": "2026-12-28",
-      "outcome": "unchanged"
+      "outcome": "failed",
+      "last_error": "Unexpected response for US 2028: [{\"date\":\"2027-12-31\",\"localName\":\"New Year's Day\",\"name\":\"New Year's Day\",\"countryCode\":\"US\",\"fixed\":false,\"global\":true,\"counties\":null,\"launchYear\":null,\"types\":[\"Public\",\"Bank\"]},{\"date\":\"2028-01-"
     },
     "vn-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-28",
+      "checked_at": "2027-01-02",
       "outcome": "unchanged"
     },
     "bundesliga": {
@@ -435,18 +437,18 @@
     },
     "mo-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-28",
+      "checked_at": "2027-01-02",
       "outcome": "unchanged"
     },
     "nz-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-28",
+      "checked_at": "2027-01-02",
       "outcome": "updated"
     },
     "ph-public-holidays": {
       "category": "holidays",
-      "checked_at": "2026-12-28",
-      "outcome": "unchanged"
+      "checked_at": "2027-01-02",
+      "outcome": "updated"
     },
     "ittf-majors": {
       "category": "sports",

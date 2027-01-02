@@ -12,7 +12,7 @@ BEGIN:VEVENT
 UID:sg-public-holidays-sg-holiday-2026-christmas-day-12-25-public@koyomi.c
  ast
 SEQUENCE:0
-DTSTAMP:20261116T000000
+DTSTAMP:20270102T000000
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -29,7 +29,7 @@ BEGIN:VEVENT
 UID:sg-public-holidays-sg-holiday-2027-new-years-day-01-01-public@koyomi.c
  ast
 SEQUENCE:0
-DTSTAMP:20261116T000000
+DTSTAMP:20270102T000000
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -46,7 +46,7 @@ BEGIN:VEVENT
 UID:sg-public-holidays-sg-holiday-2027-chinese-new-year-02-06-public@koyom
  i.cast
 SEQUENCE:0
-DTSTAMP:20261116T000000
+DTSTAMP:20270102T000000
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -63,7 +63,7 @@ BEGIN:VEVENT
 UID:sg-public-holidays-sg-holiday-2027-chinese-new-year-02-08-public@koyom
  i.cast
 SEQUENCE:0
-DTSTAMP:20261116T000000
+DTSTAMP:20270102T000000
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -80,7 +80,7 @@ BEGIN:VEVENT
 UID:sg-public-holidays-sg-holiday-2027-hari-raya-puasa-03-10-public@koyomi
  .cast
 SEQUENCE:0
-DTSTAMP:20261116T000000
+DTSTAMP:20270102T000000
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -97,7 +97,7 @@ BEGIN:VEVENT
 UID:sg-public-holidays-sg-holiday-2027-good-friday-03-26-public@koyomi.cas
  t
 SEQUENCE:0
-DTSTAMP:20261116T000000
+DTSTAMP:20270102T000000
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -113,7 +113,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sg-public-holidays-sg-holiday-2027-labour-day-05-01-public@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261116T000000
+DTSTAMP:20270102T000000
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -130,7 +130,7 @@ BEGIN:VEVENT
 UID:sg-public-holidays-sg-holiday-2027-hari-raya-haji-05-17-public@koyomi.
  cast
 SEQUENCE:0
-DTSTAMP:20261116T000000
+DTSTAMP:20270102T000000
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -146,7 +146,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sg-public-holidays-sg-holiday-2027-vesak-day-05-20-public@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261116T000000
+DTSTAMP:20270102T000000
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -163,7 +163,7 @@ BEGIN:VEVENT
 UID:sg-public-holidays-sg-holiday-2027-national-day-08-09-public@koyomi.ca
  st
 SEQUENCE:0
-DTSTAMP:20261116T000000
+DTSTAMP:20270102T000000
 DTSTART;VALUE=DATE:20270809
 DTEND;VALUE=DATE:20270810
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -179,7 +179,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sg-public-holidays-sg-holiday-2027-deepavali-10-28-public@koyomi.cast
 SEQUENCE:0
-DTSTAMP:20261116T000000
+DTSTAMP:20270102T000000
 DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271029
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -196,9 +196,127 @@ BEGIN:VEVENT
 UID:sg-public-holidays-sg-holiday-2027-christmas-day-12-25-public@koyomi.c
  ast
 SEQUENCE:0
-DTSTAMP:20261116T000000
+DTSTAMP:20270102T000000
 DTSTART;VALUE=DATE:20271225
 DTEND;VALUE=DATE:20271226
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:新加坡公众假期 · Christmas Day
+DESCRIPTION:Christmas Day（新加坡公众假期）\n\n假期类型: Publ
+ ic\n固定日期: 否\n全国通用: 是\n\n来源: https://www.mom.gov.sg
+ /employment-practices/public-holidays
+CATEGORIES:新加坡公众假期
+URL;VALUE=URI:https://www.mom.gov.sg/employment-practices/public-holidays
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-public-holidays-sg-holiday-2028-new-years-day-01-01-public@koyomi.c
+ ast
+SEQUENCE:0
+DTSTAMP:20270102T000000
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:新加坡公众假期 · New Year's Day
+DESCRIPTION:New Year's Day（新加坡公众假期）\n\n假期类型: Pub
+ lic\n固定日期: 否\n全国通用: 是\n\n来源: https://www.mom.gov.s
+ g/employment-practices/public-holidays
+CATEGORIES:新加坡公众假期
+URL;VALUE=URI:https://www.mom.gov.sg/employment-practices/public-holidays
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-public-holidays-sg-holiday-2028-chinese-new-year-01-26-public@koyom
+ i.cast
+SEQUENCE:0
+DTSTAMP:20270102T000000
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:新加坡公众假期 · Chinese New Year
+DESCRIPTION:Chinese New Year（新加坡公众假期）\n\n假期类型: P
+ ublic\n固定日期: 否\n全国通用: 是\n\n来源: https://www.mom.gov
+ .sg/employment-practices/public-holidays
+CATEGORIES:新加坡公众假期
+URL;VALUE=URI:https://www.mom.gov.sg/employment-practices/public-holidays
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-public-holidays-sg-holiday-2028-chinese-new-year-01-27-public@koyom
+ i.cast
+SEQUENCE:0
+DTSTAMP:20270102T000000
+DTSTART;VALUE=DATE:20280127
+DTEND;VALUE=DATE:20280128
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:新加坡公众假期 · Chinese New Year
+DESCRIPTION:Chinese New Year（新加坡公众假期）\n\n假期类型: P
+ ublic\n固定日期: 否\n全国通用: 是\n\n来源: https://www.mom.gov
+ .sg/employment-practices/public-holidays
+CATEGORIES:新加坡公众假期
+URL;VALUE=URI:https://www.mom.gov.sg/employment-practices/public-holidays
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-public-holidays-sg-holiday-2028-good-friday-04-14-public@koyomi.cas
+ t
+SEQUENCE:0
+DTSTAMP:20270102T000000
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:新加坡公众假期 · Good Friday
+DESCRIPTION:Good Friday（新加坡公众假期）\n\n假期类型: Public
+ \n固定日期: 否\n全国通用: 是\n\n来源: https://www.mom.gov.sg/e
+ mployment-practices/public-holidays
+CATEGORIES:新加坡公众假期
+URL;VALUE=URI:https://www.mom.gov.sg/employment-practices/public-holidays
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-public-holidays-sg-holiday-2028-labour-day-05-01-public@koyomi.cast
+SEQUENCE:0
+DTSTAMP:20270102T000000
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:新加坡公众假期 · Labour Day
+DESCRIPTION:Labour Day（新加坡公众假期）\n\n假期类型: Public\
+ n固定日期: 否\n全国通用: 是\n\n来源: https://www.mom.gov.sg/em
+ ployment-practices/public-holidays
+CATEGORIES:新加坡公众假期
+URL;VALUE=URI:https://www.mom.gov.sg/employment-practices/public-holidays
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-public-holidays-sg-holiday-2028-national-day-08-09-public@koyomi.ca
+ st
+SEQUENCE:0
+DTSTAMP:20270102T000000
+DTSTART;VALUE=DATE:20280809
+DTEND;VALUE=DATE:20280810
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:新加坡公众假期 · National Day
+DESCRIPTION:National Day（新加坡公众假期）\n\n假期类型: Publi
+ c\n固定日期: 否\n全国通用: 是\n\n来源: https://www.mom.gov.sg/
+ employment-practices/public-holidays
+CATEGORIES:新加坡公众假期
+URL;VALUE=URI:https://www.mom.gov.sg/employment-practices/public-holidays
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-public-holidays-sg-holiday-2028-christmas-day-12-25-public@koyomi.c
+ ast
+SEQUENCE:0
+DTSTAMP:20270102T000000
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
 SUMMARY:新加坡公众假期 · Christmas Day
